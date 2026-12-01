@@ -36366,7 +36366,17 @@
               "description": "Ces bâtonnets d'encens HEM au parfum de jasmin offrent une fragrance florale douce et délicate qui embaume votre intérieur. En lithothérapie et aromathérapie, le jasmin est traditionnellement associé à la détente, à l'apaisement de l'esprit et à l'harmonie des émotions. Leur énergie subtile et relaxante convient parfaitement pour accompagner vos moments de méditation ou pour purifier l'atmosphère au quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-jasmin-encens-mx4taztqahcy.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/5kQ9AUdsm83Hgf67lD2a81a",
+              "stripeProductId": "prod_VjL2IQQLu18n6k",
+              "stripePriceId": "price_1UhsMbLOfCA5mATuAutSr4BY",
+              "stripeLinkId": "plink_1UhsMbLOfCA5mATucjeKZSBM",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum jasmin encens",
+              "stripeDesc": "Ces bâtonnets d'encens HEM au parfum de jasmin offrent une fragrance florale douce et délicate qui embaume votre intérieur. En lithothérapie et aromathérapie, le jasmin est traditionnellement associé à la détente, à l'apaisement de l'esprit et à l'harmonie des émotions. Leur énergie subtile et relaxante convient parfaitement pour accompagner vos moments de méditation ou pour purifier l'atmosphère au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

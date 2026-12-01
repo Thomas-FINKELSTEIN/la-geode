@@ -31123,7 +31123,17 @@
               "description": "Cette calcite optique aux reflets cristallins est une pierre naturelle d'une grande pureté. En lithothérapie, elle est traditionnellement associée à la clarté d'esprit, à l'apaisement et au renforcement de la concentration. Son énergie lumineuse en fait un compagnon idéal pour harmoniser le corps et l'esprit au quotidien.",
               "photo": "images/articles/calcite-optique-mx4ic5xaji7c.jpg",
               "prixBoutique": 176.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/7sY14ocoi97L4woaxP2a80y",
+              "stripeProductId": "prod_VjG5ko44roNnFx",
+              "stripePriceId": "price_1UhnZhLOfCA5mATulVsZWRlJ",
+              "stripeLinkId": "plink_1UhnZhLOfCA5mATu1Sr6PkJw",
+              "stripePrix": 183.11,
+              "stripeMode": "live",
+              "stripeNom": "Calcite optique",
+              "stripeDesc": "Cette calcite optique aux reflets cristallins est une pierre naturelle d'une grande pureté. En lithothérapie, elle est traditionnellement associée à la clarté d'esprit, à l'apaisement et au renforcement de la concentration. Son énergie lumineuse en fait un compagnon idéal pour harmoniser le corps et l'esprit au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

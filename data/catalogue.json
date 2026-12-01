@@ -38857,7 +38857,17 @@
               "description": "Cet ange blanc est une charmante statuette décorative aux délicates finitions et à l'allure apaisante. En lithothérapie, il est traditionnellement associé à la sérénité, à la protection et à l'harmonie émotionnelle. Son énergie douce en fait un objet idéal pour accompagner la méditation et embellir votre intérieur.",
               "photo": "images/articles/ange-blanc-6-cm-mx4jhhe7tmzc.jpg",
               "prixBoutique": 3.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/6oUaEY882abP9QIcFX2a80M",
+              "stripeProductId": "prod_VjGbk2jA0qzdLi",
+              "stripePriceId": "price_1Uho4bLOfCA5mATuQgTQ6FMV",
+              "stripeLinkId": "plink_1Uho4bLOfCA5mATuYUC6NPo1",
+              "stripePrix": 4.29,
+              "stripeMode": "live",
+              "stripeNom": "Ange blanc 6 cm",
+              "stripeDesc": "Cet ange blanc est une charmante statuette décorative aux délicates finitions et à l'allure apaisante. En lithothérapie, il est traditionnellement associé à la sérénité, à la protection et à l'harmonie émotionnelle. Son énergie douce en fait un objet idéal pour accompagner la méditation et embellir votre intérieur.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

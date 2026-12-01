@@ -36176,7 +36176,17 @@
               "description": "",
               "photo": "images/articles/encens-batonnets-hem-myrtille-mx4r62j3wrq8.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/bJecN65ZUes52og6hz2a80Y",
+              "stripeProductId": "prod_VjK5TKIOrhSw3U",
+              "stripePriceId": "price_1UhrQzLOfCA5mATu6dwCgEyp",
+              "stripeLinkId": "plink_1UhrR0LOfCA5mATuMX5v8yG7",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens batônnets HEM  myrtille",
+              "stripeDesc": "",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

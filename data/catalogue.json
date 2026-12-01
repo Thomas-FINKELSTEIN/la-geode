@@ -36290,7 +36290,17 @@
               "description": "Cet encens bâtonnets HEM kiwi diffuse un parfum fruité et vivifiant qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour stimuler la bonne humeur, purifier l'atmosphère et dissiper les ondes négatives. Son énergie fraîche en fait un allié précieux pour un quotidien serein et harmonieux.",
               "photo": "images/articles/batonnets-hem-kiwi-encens-mx4t2qz5r0lo.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/9B628s9c63Nr6EwcFX2a816",
+              "stripeProductId": "prod_VjKw94rlick7m3",
+              "stripePriceId": "price_1UhsGbLOfCA5mATuPzNsP7MU",
+              "stripeLinkId": "plink_1UhsGbLOfCA5mATudgv1yoT3",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM kiwi encens",
+              "stripeDesc": "Cet encens bâtonnets HEM kiwi diffuse un parfum fruité et vivifiant qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour stimuler la bonne humeur, purifier l'atmosphère et dissiper les ondes négatives. Son énergie fraîche en fait un allié précieux pour un quotidien serein et harmonieux.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

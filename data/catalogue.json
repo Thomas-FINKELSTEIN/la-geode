@@ -35815,7 +35815,17 @@
               "description": "Cette rose de Jéricho se présente sous une forme végétale fascinante qui se déploie au contact de l'eau. Traditionnellement associée à la paix, au pouvoir et à l'abondance, elle est souvent utilisée pour purifier la maison et éloigner les mauvaises influences. Son énergie protectrice en fait un outil spirituel idéal pour attirer des ondes positives et harmoniser votre foyer.",
               "photo": "images/articles/priere-a-la-sainte-rose-de-jericho-mx4h8nvqqvea.jpg",
               "prixBoutique": 18,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/5kQ14odsmbfT4wo49r2a80q",
+              "stripeProductId": "prod_VjFaMXX4VJRWZ7",
+              "stripePriceId": "price_1Uhn5mLOfCA5mATupJVJJbYY",
+              "stripeLinkId": "plink_1Uhn5mLOfCA5mATuKqhE3hyJ",
+              "stripePrix": 18.87,
+              "stripeMode": "live",
+              "stripeNom": "Prière à la Sainte rose de Jéricho",
+              "stripeDesc": "Cette rose de Jéricho se présente sous une forme végétale fascinante qui se déploie au contact de l'eau. Traditionnellement associée à la paix, au pouvoir et à l'abondance, elle est souvent utilisée pour purifier la maison et éloigner les mauvaises influences. Son énergie protectrice en fait un outil spirituel idéal pour attirer des ondes positives et harmoniser votre foyer.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

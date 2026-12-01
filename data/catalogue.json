@@ -34592,7 +34592,17 @@
               "description": "Ce porte encens bouddha se compose d une base en forme de cascade noire et d une petite figurine de bouddha assise en méditation. Traditionnellement associe a la serenite et a la paix interieure, cet objet favorise une atmosphere propice a la relaxation et au recueillement. Il convient parfaitement aux personnes souhaitant instaurer un espace de calme et d harmonie dans leur lieu de vie.",
               "photo": "images/articles/porte-encens-bouddha-mx4ifpaexmg9.jpg",
               "prixBoutique": 15.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/7sY7sM1JE2Jn9QIfS92a80z",
+              "stripeProductId": "prod_VjG8727g1Bhrr0",
+              "stripePriceId": "price_1UhncBLOfCA5mATu4aolrVj8",
+              "stripeLinkId": "plink_1UhncBLOfCA5mATuWEo5fYd1",
+              "stripePrix": 16.7,
+              "stripeMode": "live",
+              "stripeNom": "Porte encens bouddha",
+              "stripeDesc": "Ce porte encens bouddha se compose d une base en forme de cascade noire et d une petite figurine de bouddha assise en méditation. Traditionnellement associe a la serenite et a la paix interieure, cet objet favorise une atmosphere propice a la relaxation et au recueillement. Il convient parfaitement aux personnes souhaitant instaurer un espace de calme et d harmonie dans leur lieu de vie.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

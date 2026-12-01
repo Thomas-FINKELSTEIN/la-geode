@@ -35758,7 +35758,17 @@
               "description": "Cette myrrhe noire en grains est une résine naturelle aux teintes sombres et profondes. En lithothérapie, elle est traditionnellement associée à la purification des espaces et à l'apaisement de l'esprit. Son parfum envoûtant en fait un allié précieux pour la méditation et le bien-être au quotidien.",
               "photo": "images/articles/encens-en-grains-myrrhe-noire-mx4grx2kz03q.jpg",
               "prixBoutique": 5.9,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/9B6aEY4VQ3Nr1kc8pH2a80n",
+              "stripeProductId": "prod_VjFNmQoNL6YJ1O",
+              "stripePriceId": "price_1UhmtCLOfCA5mATuB7gc6vRk",
+              "stripeLinkId": "plink_1UhmtDLOfCA5mATuCRzU7BOC",
+              "stripePrix": 6.36,
+              "stripeMode": "live",
+              "stripeNom": "Encens en grains Myrrhe noire",
+              "stripeDesc": "Cette myrrhe noire en grains est une résine naturelle aux teintes sombres et profondes. En lithothérapie, elle est traditionnellement associée à la purification des espaces et à l'apaisement de l'esprit. Son parfum envoûtant en fait un allié précieux pour la méditation et le bien-être au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

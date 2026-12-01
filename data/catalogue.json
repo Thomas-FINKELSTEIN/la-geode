@@ -38781,7 +38781,17 @@
               "description": "Cette statue bouddha Amithaba en laiton de 20 cm se distingue par une finition élégante et une posture empreinte de sagesse. Traditionnellement associée à la méditation et à la sérénité, elle est réputée pour apporter une énergie de paix profonde dans votre intérieur. Sa présence bienveillante est idéale pour ceux qui souhaitent cultiver un espace de calme et d harmonie chez eux.",
               "photo": "images/articles/statue-bouddha-amithaba-laiton-20-cm-mx4j5yw8dsat.jpg",
               "prixBoutique": 97.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/8x27sM5ZUabPfb221j2a80I",
+              "stripeProductId": "prod_VjGShs5wyQkAoz",
+              "stripePriceId": "price_1UhnvxLOfCA5mATuMEjfZb6m",
+              "stripeLinkId": "plink_1UhnvyLOfCA5mATubD1TMHXs",
+              "stripePrix": 101.04,
+              "stripeMode": "live",
+              "stripeNom": "Statue Bouddha Amithaba laiton 20 cm",
+              "stripeDesc": "Cette statue bouddha Amithaba en laiton de 20 cm se distingue par une finition élégante et une posture empreinte de sagesse. Traditionnellement associée à la méditation et à la sérénité, elle est réputée pour apporter une énergie de paix profonde dans votre intérieur. Sa présence bienveillante est idéale pour ceux qui souhaitent cultiver un espace de calme et d harmonie chez eux.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

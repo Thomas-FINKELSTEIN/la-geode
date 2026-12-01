@@ -36518,7 +36518,17 @@
               "description": "Cet encens batônnets KRISHAN parfum thé vert diffuse une fragrance fraîche et délicate qui embaume votre intérieur de notes végétales et apaisantes. Traditionnellement associé à la sérénité et à la relaxation, il est souvent utilisé pour purifier l'atmosphère et favoriser un état de bien-être au quotidien. Son parfum léger en fait un allié idéal pour accompagner vos moments de détente et créer une ambiance harmonieuse et sereine.",
               "photo": "images/articles/batonnets-krishan-parfum-the-vert-encens-mx4u5j84cn6k.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/eVqdRabke83HbYQ7lD2a81i",
+              "stripeProductId": "prod_VjLQqdokMy6UIz",
+              "stripePriceId": "price_1UhsjdLOfCA5mATu9L95lq3k",
+              "stripeLinkId": "plink_1UhsjdLOfCA5mATuJHyYGKW9",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN parfum thé vert encens",
+              "stripeDesc": "Cet encens batônnets KRISHAN parfum thé vert diffuse une fragrance fraîche et délicate qui embaume votre intérieur de notes végétales et apaisantes. Traditionnellement associé à la sérénité et à la relaxation, il est souvent utilisé pour purifier l'atmosphère et favoriser un état de bien-être au quotidien. Son parfum léger en fait un allié idéal pour accompagner vos moments de détente et créer une ambiance harmonieuse et sereine.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

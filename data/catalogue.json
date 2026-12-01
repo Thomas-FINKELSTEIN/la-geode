@@ -36461,7 +36461,17 @@
               "description": "Cet encens batonnets hem black opium diffuse un parfum envoûtant et chaleureux qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement utilisé pour favoriser la relaxation, apaiser l'esprit et créer une atmosphère propice au lâcher-prise. Sa fragrance relaxante en fait un allié précieux pour vos moments de détente et de bien-être au quotidien.",
               "photo": "images/articles/batonnets-hem-black-opium-encens-mx4tu8f8onng.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/9B65kEbkecjXd2U49r2a81f",
+              "stripeProductId": "prod_VjLH6oDFp6H9Vn",
+              "stripePriceId": "price_1UhsbFLOfCA5mATu5ovPKEtP",
+              "stripeLinkId": "plink_1UhsbFLOfCA5mATuqfxwFeDk",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM black opium encens",
+              "stripeDesc": "Cet encens batonnets hem black opium diffuse un parfum envoûtant et chaleureux qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement utilisé pour favoriser la relaxation, apaiser l'esprit et créer une atmosphère propice au lâcher-prise. Sa fragrance relaxante en fait un allié précieux pour vos moments de détente et de bien-être au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

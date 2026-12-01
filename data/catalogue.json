@@ -36651,7 +36651,17 @@
               "description": "Cet encens batônnets HEM fragrance diffuse un parfum subtil et envoûtant qui transforme instantanément votre interieur en un sanctuaire de paix. En lithothérapie et en aromatherapie, il est souvent utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser une profonde relaxation. Son energie delie les tensions et s'adresse a tous ceux qui cherchent a creer une ambiance chaleureuse et harmonieuse chez eux.",
               "photo": "images/articles/batonnets-hem-fragrance-encens-mx4z3gyf06le.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/cNi6oIgEyes53sk49r2a81q",
+              "stripeProductId": "prod_VjNeAh2BsnEx2F",
+              "stripePriceId": "price_1UhutaLOfCA5mATux6B2OQKs",
+              "stripeLinkId": "plink_1UhutaLOfCA5mATuRTEPt47X",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM fragrance encens",
+              "stripeDesc": "Cet encens batônnets HEM fragrance diffuse un parfum subtil et envoûtant qui transforme instantanément votre interieur en un sanctuaire de paix. En lithothérapie et en aromatherapie, il est souvent utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser une profonde relaxation. Son energie delie les tensions et s'adresse a tous ceux qui cherchent a creer une ambiance chaleureuse et harmonieuse chez eux.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

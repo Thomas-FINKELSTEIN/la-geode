@@ -43185,7 +43185,17 @@
               "description": "Ce carillon cloche Ganesh en bronze est un magnifique objet décoratif aux détails finement sculptés. En lithothérapie, il est traditionnellement associé à l'apaisement de l'esprit, à l'harmonisation de l'énergie et à la relaxation. Sa douce mélodie en fait un allié précieux pour instaurer une ambiance sereine et propice à la méditation au quotidien.",
               "photo": "images/articles/carillon-cloche-ganesh-en-bronze-mx4iv26y3p9c.jpg",
               "prixBoutique": 39.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/8x214obkefw98MEcFX2a80F",
+              "stripeProductId": "prod_VjGKVEDKAGTptz",
+              "stripePriceId": "price_1UhnnjLOfCA5mATufLSHF9eQ",
+              "stripeLinkId": "plink_1UhnnkLOfCA5mATu0XwbyZr0",
+              "stripePrix": 41.5,
+              "stripeMode": "live",
+              "stripeNom": "Carillon cloche Ganesh en bronze",
+              "stripeDesc": "Ce carillon cloche Ganesh en bronze est un magnifique objet décoratif aux détails finement sculptés. En lithothérapie, il est traditionnellement associé à l'apaisement de l'esprit, à l'harmonisation de l'énergie et à la relaxation. Sa douce mélodie en fait un allié précieux pour instaurer une ambiance sereine et propice à la méditation au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

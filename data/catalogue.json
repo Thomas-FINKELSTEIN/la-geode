@@ -36499,7 +36499,17 @@
               "description": "Ces bâtonnets d'encens au parfum forêt diffusent une senteur fraîche et boisée idéale pour créer une ambiance naturelle. En lithothérapie, ils sont souvent utilisés pour purifier l'atmosphère, favoriser l'ancrage et apporter un sentiment de calme profond. Leur parfum relaxant en fait un choix parfait pour accompagner vos moments de détente et de bien-être à la maison.",
               "photo": "images/articles/batonnets-hem-parfum-foret-encens-mx4u3koj63v9.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/dRmaEYbkegAd0g8cFX2a81h",
+              "stripeProductId": "prod_VjLOC462fqYUdf",
+              "stripePriceId": "price_1Uhsi9LOfCA5mATu7DyFVMNt",
+              "stripeLinkId": "plink_1Uhsi9LOfCA5mATuWXlXU1F4",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum fôret encens",
+              "stripeDesc": "Ces bâtonnets d'encens au parfum forêt diffusent une senteur fraîche et boisée idéale pour créer une ambiance naturelle. En lithothérapie, ils sont souvent utilisés pour purifier l'atmosphère, favoriser l'ancrage et apporter un sentiment de calme profond. Leur parfum relaxant en fait un choix parfait pour accompagner vos moments de détente et de bien-être à la maison.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

@@ -36613,7 +36613,17 @@
               "description": "Ces batônnets d'encens HEM parfum 4 saisons diffusent des fragrances enivrantes qui évoquent le cycle changeant de la nature. Traditionnellement associés au bien-être et à la purification de l'air, ils aident à instaurer une atmosphère relaxante et harmonieuse dans votre intérieur. Leur douce fumée parfumée convient parfaitement à tous ceux qui souhaitent créer un espace de détente propice à la sérénité.",
               "photo": "images/articles/batonnets-hem-parfum-4-saisons-encens-mx4ue75y87jy.jpg",
               "prixBoutique": 2.5,
-              "stock": 12
+              "stock": 12,
+              "stripe": "https://buy.stripe.com/4gM7sMfAu83H2ogaxP2a81n",
+              "stripeProductId": "prod_VjLX8V0CWGqYXQ",
+              "stripePriceId": "price_1UhsqBLOfCA5mATuaFBqoBbV",
+              "stripeLinkId": "plink_1UhsqBLOfCA5mATuRcTNB10q",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum 4 saisons encens",
+              "stripeDesc": "Ces batônnets d'encens HEM parfum 4 saisons diffusent des fragrances enivrantes qui évoquent le cycle changeant de la nature. Traditionnellement associés au bien-être et à la purification de l'air, ils aident à instaurer une atmosphère relaxante et harmonieuse dans votre intérieur. Leur douce fumée parfumée convient parfaitement à tous ceux qui souhaitent créer un espace de détente propice à la sérénité.",
+              "stripeStock": 12,
+              "epuise": false
             }
           ]
         }

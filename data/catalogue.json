@@ -34478,7 +34478,17 @@
               "description": "Ce porte encens jaune est un accessoire décoratif pratique et lumineux pour vos rituels parfumés. En lithothérapie, il apporte une énergie chaleureuse qui aide à purifier l'esprit et à instaurer une ambiance relaxante. Son format et son design convivial en font un objet idéal pour harmoniser votre intérieur.",
               "photo": "images/articles/porte-encens-jaune-en-bois-mx4hu9tbg9j8.jpg",
               "prixBoutique": 3.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/5kQ8wQbkedo17IA5dv2a80s",
+              "stripeProductId": "prod_VjFrgPkkqTDHDA",
+              "stripePriceId": "price_1UhnM3LOfCA5mATuABmg0OcK",
+              "stripeLinkId": "plink_1UhnM3LOfCA5mATuaJM48aWm",
+              "stripePrix": 3.88,
+              "stripeMode": "live",
+              "stripeNom": "Porte encens jaune en bois",
+              "stripeDesc": "Ce porte encens jaune est un accessoire décoratif pratique et lumineux pour vos rituels parfumés. En lithothérapie, il apporte une énergie chaleureuse qui aide à purifier l'esprit et à instaurer une ambiance relaxante. Son format et son design convivial en font un objet idéal pour harmoniser votre intérieur.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

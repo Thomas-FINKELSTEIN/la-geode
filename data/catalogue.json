@@ -36347,7 +36347,17 @@
               "description": "Cet encens batônnets HEM parfum jasmin diffuse une senteur florale douce et relaxante. En lithotherapie, il est souvent utilise pour apaiser le stress, purifier l'atmosphere et favoriser la detente. Son parfum chaleureux en fait un allie ideal pour harmoniser votre interieur et cultiver un bien-etre quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-jasmin-encens-mx4t8vp75u0m.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/4gMaEY1JEbfT6Ew0Xf2a819",
+              "stripeProductId": "prod_VjL1iAsfXwTPPn",
+              "stripePriceId": "price_1UhsL0LOfCA5mATuMF6oPx5J",
+              "stripeLinkId": "plink_1UhsL0LOfCA5mATuzEBs8xkL",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum jasmin encens",
+              "stripeDesc": "Cet encens batônnets HEM parfum jasmin diffuse une senteur florale douce et relaxante. En lithotherapie, il est souvent utilise pour apaiser le stress, purifier l'atmosphere et favoriser la detente. Son parfum chaleureux en fait un allie ideal pour harmoniser votre interieur et cultiver un bien-etre quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

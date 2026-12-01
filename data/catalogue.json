@@ -41732,7 +41732,17 @@
               "description": "Ce vase en aluminium se distingue par sa finition métallique élégante et ses lignes texturées qui apportent une touche moderne à votre intérieur. Bien qu'il s'agisse d'un objet décoratif, le travail du métal est souvent associé à une énergie de clarté, de réflexion et de renouveau. Cet objet raffiné convient parfaitement à ceux qui souhaitent embellir leur espace de vie avec un accessoire contemporain et harmonieux.",
               "photo": "images/articles/vase-en-aluminium-mx4hyq6nsrg6.jpg",
               "prixBoutique": 59.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/fZuaEYaga97L2og35n2a80u",
+              "stripeProductId": "prod_VjFvwhu9EVIR0U",
+              "stripePriceId": "price_1UhnPbLOfCA5mATuSJ451foj",
+              "stripeLinkId": "plink_1UhnPbLOfCA5mATuMPG4k1YO",
+              "stripePrix": 62.18,
+              "stripeMode": "live",
+              "stripeNom": "Vase en aluminium",
+              "stripeDesc": "Ce vase en aluminium se distingue par sa finition métallique élégante et ses lignes texturées qui apportent une touche moderne à votre intérieur. Bien qu'il s'agisse d'un objet décoratif, le travail du métal est souvent associé à une énergie de clarté, de réflexion et de renouveau. Cet objet raffiné convient parfaitement à ceux qui souhaitent embellir leur espace de vie avec un accessoire contemporain et harmonieux.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

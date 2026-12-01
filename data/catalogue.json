@@ -38876,7 +38876,17 @@
               "description": "Cet ange blanc incarne une présence pure et protectrice qui illumine votre intérieur avec douceur. Traditionnellement associé à la sérénité et à la paix de l'esprit, il est souvent utilisé pour favoriser l'apaisement et le réconfort au quotidien. Son allure élégante et bienveillante en fait un objet de décoration idéal pour créer un espace harmonieux et serein.",
               "photo": "images/articles/ange-blanc-6-cm-mx4jjfyz4zt1.jpg",
               "prixBoutique": 3.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/00weVe9c66ZD3sk0Xf2a80N",
+              "stripeProductId": "prod_VjGdXLcqXbwPvB",
+              "stripePriceId": "price_1Uho64LOfCA5mATuzTJcG4OB",
+              "stripeLinkId": "plink_1Uho65LOfCA5mATuskbbQ6wM",
+              "stripePrix": 4.29,
+              "stripeMode": "live",
+              "stripeNom": "Ange blanc 6 cm",
+              "stripeDesc": "Cet ange blanc incarne une présence pure et protectrice qui illumine votre intérieur avec douceur. Traditionnellement associé à la sérénité et à la paix de l'esprit, il est souvent utilisé pour favoriser l'apaisement et le réconfort au quotidien. Son allure élégante et bienveillante en fait un objet de décoration idéal pour créer un espace harmonieux et serein.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

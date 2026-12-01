@@ -36556,7 +36556,17 @@
               "description": "Cet encens de thé vert diffuse un parfum frais et délicat qui embaume agréablement votre intérieur. Traditionnellement associé à la relaxation et à la purification, il est souvent utilisé pour apaiser l'esprit et favoriser une ambiance sereine. Son aura légère en fait un choix idéal pour accompagner vos moments de détente au quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-the-vert-encens-mx4u969h9ecr.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/aFaeVeewq6ZD5As5dv2a81k",
+              "stripeProductId": "prod_VjLTRIVSv9aXZP",
+              "stripePriceId": "price_1UhsmOLOfCA5mATu0XAQDeOz",
+              "stripeLinkId": "plink_1UhsmOLOfCA5mATuksdIyYDm",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum thé vert encens",
+              "stripeDesc": "Cet encens de thé vert diffuse un parfum frais et délicat qui embaume agréablement votre intérieur. Traditionnellement associé à la relaxation et à la purification, il est souvent utilisé pour apaiser l'esprit et favoriser une ambiance sereine. Son aura légère en fait un choix idéal pour accompagner vos moments de détente au quotidien.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

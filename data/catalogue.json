@@ -36632,7 +36632,17 @@
               "description": "Cet encens batônnets KRISHAN parfum vanille orange diffuse une douce odeur chaleureuse et réconfortante dans votre intérieur. En lithothérapie et aromathérapie, il est souvent utilisé pour purifier l'atmosphère, détendre l'esprit et favoriser une ambiance propice à la relaxation. Son parfum gourmand en fait un allié précieux pour un moment de bien-être au quotidien.",
               "photo": "images/articles/batonnets-krishan-parfum-vanille-orange--mx4ug4fjdgkp.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/dRmfZi8824Rv8ME49r2a81o",
+              "stripeProductId": "prod_VjLYdalKuaZKAO",
+              "stripePriceId": "price_1UhsraLOfCA5mATuwUhGrqY4",
+              "stripeLinkId": "plink_1UhsraLOfCA5mATu3m07E6FV",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN parfum vanille orange encens",
+              "stripeDesc": "Cet encens batônnets KRISHAN parfum vanille orange diffuse une douce odeur chaleureuse et réconfortante dans votre intérieur. En lithothérapie et aromathérapie, il est souvent utilisé pour purifier l'atmosphère, détendre l'esprit et favoriser une ambiance propice à la relaxation. Son parfum gourmand en fait un allié précieux pour un moment de bien-être au quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

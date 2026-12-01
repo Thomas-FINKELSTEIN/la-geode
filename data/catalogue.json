@@ -36157,7 +36157,17 @@
               "description": "Cet encens en batônnets HEM ou KRISHAN parfum eucalyptus diffuse un parfum frais et vivifiant dans votre intérieur. En lithothérapie, il est souvent utilise pour purifier l'atmosphere, stimuler l'esprit et favoriser la concentration. Son parfum purifiant en fait un allie ideal pour le bien-etre au quotidien.",
               "photo": "images/articles/encens-en-batonnets-hem-ou-krishan-parfu-mx4r37p7wmiq.jpg",
               "prixBoutique": 2.5,
-              "stock": 12
+              "stock": 12,
+              "stripe": "https://buy.stripe.com/aFa6oI2NIes53sk35n2a80X",
+              "stripeProductId": "prod_VjK2LuWm6Cs3Lu",
+              "stripePriceId": "price_1UhrOmLOfCA5mATuqIj1QiiY",
+              "stripeLinkId": "plink_1UhrOmLOfCA5mATuULxnECLb",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens en batônnets HEM ou KRISHAN parfum eucalyptus",
+              "stripeDesc": "Cet encens en batônnets HEM ou KRISHAN parfum eucalyptus diffuse un parfum frais et vivifiant dans votre intérieur. En lithothérapie, il est souvent utilise pour purifier l'atmosphere, stimuler l'esprit et favoriser la concentration. Son parfum purifiant en fait un allie ideal pour le bien-etre au quotidien.",
+              "stripeStock": 12,
+              "epuise": false
             }
           ]
         }

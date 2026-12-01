@@ -34516,7 +34516,17 @@
               "description": "Ce porte encens tortue se distingue par ses couleurs vives et ses motifs pois qui apportent une touche de fantaisie à votre décoration. En lithothérapie, la tortue est traditionnellement un symbole de longévité, de protection et de patience, favorisant un sentiment de stabilité et de ancrage au quotidien. Cet objet charmant et utilitaire convient parfaitement aux personnes souhaitant instaurer une atmosphère apaisante tout en profitant de leurs encens favoris.",
               "photo": "images/articles/porte-encens-tortue-mx4i61gvo356.jpg",
               "prixBoutique": 4.5,
-              "stock": 14
+              "stock": 14,
+              "stripe": "https://buy.stripe.com/8x27sMdsm0Bf8MEeO52a80v",
+              "stripeProductId": "prod_VjG1EaxGumbLWR",
+              "stripePriceId": "price_1UhnV2LOfCA5mATu3z2WbZdz",
+              "stripeLinkId": "plink_1UhnV2LOfCA5mATu4lQtTzug",
+              "stripePrix": 4.91,
+              "stripeMode": "live",
+              "stripeNom": "Porte encens tortue",
+              "stripeDesc": "Ce porte encens tortue se distingue par ses couleurs vives et ses motifs pois qui apportent une touche de fantaisie à votre décoration. En lithothérapie, la tortue est traditionnellement un symbole de longévité, de protection et de patience, favorisant un sentiment de stabilité et de ancrage au quotidien. Cet objet charmant et utilitaire convient parfaitement aux personnes souhaitant instaurer une atmosphère apaisante tout en profitant de leurs encens favoris.",
+              "stripeStock": 14,
+              "epuise": false
             }
           ]
         },

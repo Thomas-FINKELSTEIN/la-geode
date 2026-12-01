@@ -31104,7 +31104,17 @@
               "description": "Ce cube d élévation transparent aux reflets lumineux est un objet décoratif aux lignes géométriques et épurées. En lithothérapie, il est traditionnellement associé à l harmonie des énergies, à la clarté d esprit et à l apaisement des émotions. Son esthétique élégante en fait un outil parfait pour harmoniser l espace et favoriser le bien-être au quotidien.",
               "photo": "images/articles/cube-d-elevation-mx4iaqie3c6c.jpg",
               "prixBoutique": 15.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/aFa00kdsm6ZD9QIfS92a80x",
+              "stripeProductId": "prod_VjG444E4214leA",
+              "stripePriceId": "price_1UhnYcLOfCA5mATu0CVuj2t5",
+              "stripeLinkId": "plink_1UhnYcLOfCA5mATuVYzUSx75",
+              "stripePrix": 16.7,
+              "stripeMode": "live",
+              "stripeNom": "Cube d ' élévation",
+              "stripeDesc": "Ce cube d élévation transparent aux reflets lumineux est un objet décoratif aux lignes géométriques et épurées. En lithothérapie, il est traditionnellement associé à l harmonie des énergies, à la clarté d esprit et à l apaisement des émotions. Son esthétique élégante en fait un outil parfait pour harmoniser l espace et favoriser le bien-être au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

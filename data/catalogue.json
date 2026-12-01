@@ -38800,7 +38800,17 @@
               "description": "Cette statue shiva en résine incarne une énergie puissante et une présence protectrice dans votre intérieur. En lithothérapie, elle est souvent associée à la transformation, à la force intérieure et à l'équilibre des énergies. Son allure détaillée et majestueuse en fait un objet de décoration idéal pour cultiver un espace de sérénité et de méditation.",
               "photo": "images/articles/statue-shiva-resine-mx4j8tljmb16.jpg",
               "prixBoutique": 107.95,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/fZu14o5ZU97L1kc49r2a80J",
+              "stripeProductId": "prod_VjGV6vIriHnyTX",
+              "stripePriceId": "price_1Uhny5LOfCA5mATufbp1TIdz",
+              "stripeLinkId": "plink_1Uhny5LOfCA5mATunrT3i9ZD",
+              "stripePrix": 111.84,
+              "stripeMode": "live",
+              "stripeNom": "Statue shiva résine",
+              "stripeDesc": "Cette statue shiva en résine incarne une énergie puissante et une présence protectrice dans votre intérieur. En lithothérapie, elle est souvent associée à la transformation, à la force intérieure et à l'équilibre des énergies. Son allure détaillée et majestueuse en fait un objet de décoration idéal pour cultiver un espace de sérénité et de méditation.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

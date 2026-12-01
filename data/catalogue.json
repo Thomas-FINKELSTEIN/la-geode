@@ -36024,7 +36024,17 @@
               "description": "Cet encens bâtonnet parfum café se présente dans un élégant étui aux teintes chaleureuses rappelant les grains torréfiés. Traditionnellement associé à la vitalité et à la stimulation, il est souvent utilisé pour dynamiser l'esprit et créer une ambiance stimulante. Son parfum envoûtant en fait un choix idéal pour dynamiser vos pauses et purifier l'air de votre intérieur.",
               "photo": "images/articles/batonnet-parfum-cafe-encens-mx4kj23kau7e.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/cNibJ20FAes51kc6hz2a80Q",
+              "stripeProductId": "prod_VjH5jJNILIbpoN",
+              "stripePriceId": "price_1UhoWrLOfCA5mATuViBSyFZM",
+              "stripeLinkId": "plink_1UhoWrLOfCA5mATumhXyRXhz",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Bâtonnet parfum café encens",
+              "stripeDesc": "Cet encens bâtonnet parfum café se présente dans un élégant étui aux teintes chaleureuses rappelant les grains torréfiés. Traditionnellement associé à la vitalité et à la stimulation, il est souvent utilisé pour dynamiser l'esprit et créer une ambiance stimulante. Son parfum envoûtant en fait un choix idéal pour dynamiser vos pauses et purifier l'air de votre intérieur.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

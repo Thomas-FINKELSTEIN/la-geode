@@ -36138,7 +36138,17 @@
               "description": "Cet encens batônnets HEM parfum lys diffuse une fragrance délicate et florale qui embaume délicatement votre intérieur. En lithothérapie, le parfum de lys est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'harmonie. Son atmosphère relaxante en fait un allié précieux pour la détente et le bien-être au quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-lys-encens-mx4qx3jnq782.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/eVq3cw9c6do1bYQ9tL2a80W",
+              "stripeProductId": "prod_VjJyugQgpToJDm",
+              "stripePriceId": "price_1UhrK6LOfCA5mATusYVEkby8",
+              "stripeLinkId": "plink_1UhrK6LOfCA5mATuVg29VQpN",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum lys encens",
+              "stripeDesc": "Cet encens batônnets HEM parfum lys diffuse une fragrance délicate et florale qui embaume délicatement votre intérieur. En lithothérapie, le parfum de lys est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'harmonie. Son atmosphère relaxante en fait un allié précieux pour la détente et le bien-être au quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

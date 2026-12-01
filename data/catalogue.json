@@ -36081,7 +36081,17 @@
               "description": "Cet encens en batônnets aloe vera hem ou krishan diffuse un parfum frais et délicat qui embaume votre intérieur. Traditionnellement associé à la purification et à la détente, il est souvent utilisé pour apaiser l'esprit et favoriser une atmosphère sereine. Son utilisation simple en fait un allié idéal pour un moment de bien-être au quotidien.",
               "photo": "images/articles/encens-en-batonnets-aloe-vera-hem-ou-kri-mx4kssaobe44.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/5kQcN64VQ0Bf4woeO52a80T",
+              "stripeProductId": "prod_VjHCZ7vbmfRuJg",
+              "stripePriceId": "price_1UhoeCLOfCA5mATuZMP7ffwg",
+              "stripeLinkId": "plink_1UhoeCLOfCA5mATuUwSz9I40",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens en batônnets Aloe Vera HEM ou KRISHAN",
+              "stripeDesc": "Cet encens en batônnets aloe vera hem ou krishan diffuse un parfum frais et délicat qui embaume votre intérieur. Traditionnellement associé à la purification et à la détente, il est souvent utilisé pour apaiser l'esprit et favoriser une atmosphère sereine. Son utilisation simple en fait un allié idéal pour un moment de bien-être au quotidien.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

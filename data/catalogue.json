@@ -43204,7 +43204,17 @@
               "description": "Ce mobile en bronze OM arbore de superbes clochettes suspendues au design traditionnel et spirituel. En lithothérapie, il est souvent utilise pour purifier l'atmosphere, diffuser des ondes apaisantes et favoriser la relaxation. Son doux tintement en fait un objet de decoration ideal pour harmoniser un espace de vie.",
               "photo": "images/articles/mobnile-en-bronze-om-mx4izu7d2kxy.jpg",
               "prixBoutique": 16.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/6oU3cwewq0Bf8MEaxP2a80G",
+              "stripeProductId": "prod_VjGOZVAP4Suhwp",
+              "stripePriceId": "price_1UhnrMLOfCA5mATuucDTvTWh",
+              "stripeLinkId": "plink_1UhnrNLOfCA5mATu0hhmF1K6",
+              "stripePrix": 17.32,
+              "stripeMode": "live",
+              "stripeNom": "Mobnile en bronze OM",
+              "stripeDesc": "Ce mobile en bronze OM arbore de superbes clochettes suspendues au design traditionnel et spirituel. En lithothérapie, il est souvent utilise pour purifier l'atmosphere, diffuser des ondes apaisantes et favoriser la relaxation. Son doux tintement en fait un objet de decoration ideal pour harmoniser un espace de vie.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

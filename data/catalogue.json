@@ -36537,7 +36537,17 @@
               "description": "Ces batônnets d'encens parfum pin diffusent une fragrance boisée et rafraîchissante qui embaume délicatement votre intérieur. Traditionnellement associés à la purification de l'air et à la vitalité, ils sont souvent utilisés pour insuffler une énergie naturelle et revigorante. Cet encens convient particulièrement à toutes les personnes qui souhaitent créer une ambiance chaleureuse, propice à la détente et au ressourcement.",
               "photo": "images/articles/batonnets-krishan-parfum-pin-encens-mx4u7ccfw100.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/fZudRa8821FjbYQ5dv2a81j",
+              "stripeProductId": "prod_VjLRRDgoA4zTFk",
+              "stripePriceId": "price_1UhskyLOfCA5mATuDtWolWCN",
+              "stripeLinkId": "plink_1UhskyLOfCA5mATuha1L9Puo",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN parfum pin encens",
+              "stripeDesc": "Ces batônnets d'encens parfum pin diffusent une fragrance boisée et rafraîchissante qui embaume délicatement votre intérieur. Traditionnellement associés à la purification de l'air et à la vitalité, ils sont souvent utilisés pour insuffler une énergie naturelle et revigorante. Cet encens convient particulièrement à toutes les personnes qui souhaitent créer une ambiance chaleureuse, propice à la détente et au ressourcement.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

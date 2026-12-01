@@ -36727,7 +36727,17 @@
               "description": "Cet encens batônnets KRISHAN forúat verte diffuse une fragrance boisée et naturelle qui procure une sensation immédiate de bien-étre. En lithothérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la relaxation au quotidien. Son parfum relaxant en fait un allé précieux pour créer une ambiance sereine et harmonieuse.",
               "photo": "images/articles/batonnets-krishan-foret-verte-encens-mx4zd3jvy4r7.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/28EcN64VQ4Rv3skdK12a81u",
+              "stripeProductId": "prod_VjNmpb1ZrUQcvW",
+              "stripePriceId": "price_1Uhv0iLOfCA5mATuTlreVvAm",
+              "stripeLinkId": "plink_1Uhv0jLOfCA5mATuaZ58tYT2",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN forêt verte encens",
+              "stripeDesc": "Cet encens batônnets KRISHAN forúat verte diffuse une fragrance boisée et naturelle qui procure une sensation immédiate de bien-étre. En lithothérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la relaxation au quotidien. Son parfum relaxant en fait un allé précieux pour créer une ambiance sereine et harmonieuse.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

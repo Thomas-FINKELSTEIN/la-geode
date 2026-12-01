@@ -31142,7 +31142,17 @@
               "description": "Cette fleur de lotus en cristal étincelant apporte une touche lumineuse et élégante à votre décoration. Elle symbolise la pureté, la sérénité et le renouveau, favorisant l'apaisement de l'esprit au quotidien. Elle convient parfaitement à tous ceux qui souhaitent cultiver une ambiance harmonieuse et zen dans leur intérieur.",
               "photo": "images/articles/fleur-de-lotus-mx4iimty261y.jpg",
               "prixBoutique": 46.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/5kQ5kE0FA5VzaUMeO52a80A",
+              "stripeProductId": "prod_VjGAjExwg389XG",
+              "stripePriceId": "price_1UhneMLOfCA5mATuMBYpMlb9",
+              "stripeLinkId": "plink_1UhneNLOfCA5mATuIPJILqr0",
+              "stripePrix": 48.33,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de lotus",
+              "stripeDesc": "Cette fleur de lotus en cristal étincelant apporte une touche lumineuse et élégante à votre décoration. Elle symbolise la pureté, la sérénité et le renouveau, favorisant l'apaisement de l'esprit au quotidien. Elle convient parfaitement à tous ceux qui souhaitent cultiver une ambiance harmonieuse et zen dans leur intérieur.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

@@ -35777,7 +35777,17 @@
               "description": "Ce fagot de romarin se compose de brins naturels séchés liés avec soin. Traditionnellement associé à la purification et à la protection, il est souvent utilisé pour nettoyer les énergies d'un espace. Son parfum herbacé convient parfaitement à ceux qui souhaitent instaurer une ambiance sereine.",
               "photo": "images/articles/fagot-de-romarin-mx4gvng5ziol.jpg",
               "prixBoutique": 9.9,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/8x2fZiaga4Rv1kc49r2a80o",
+              "stripeProductId": "prod_VjFQeCzHAl9Sib",
+              "stripePriceId": "price_1Uhmw0LOfCA5mATu3jO6qR3S",
+              "stripeLinkId": "plink_1Uhmw0LOfCA5mATurmlnybpx",
+              "stripePrix": 10.5,
+              "stripeMode": "live",
+              "stripeNom": "Fagot de romarin",
+              "stripeDesc": "Ce fagot de romarin se compose de brins naturels séchés liés avec soin. Traditionnellement associé à la purification et à la protection, il est souvent utilisé pour nettoyer les énergies d'un espace. Son parfum herbacé convient parfaitement à ceux qui souhaitent instaurer une ambiance sereine.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

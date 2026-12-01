@@ -36670,7 +36670,17 @@
               "description": "Cet encens au parfum de safran diffuse une fumée douce et chaleureuse qui embaume délicatement votre interieur. Traditionnellement associe a l'eveil de la spiritualite, il est souvent utilise pour favoriser la meditation et creer une ambiance propice a l'apaisement. Sa fragrance subtile et enveloppante convient parfaitement a toutes les personnes en quete de calme et de bien-etre au quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-safran-encens-mx4z5qdsg4tj.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/4gMaEY1JEabP1kcaxP2a81r",
+              "stripeProductId": "prod_VjNghv3ypPdjjq",
+              "stripePriceId": "price_1UhuvALOfCA5mATuLieIXyUY",
+              "stripeLinkId": "plink_1UhuvALOfCA5mATuGxq5ycmZ",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum safran encens",
+              "stripeDesc": "Cet encens au parfum de safran diffuse une fumée douce et chaleureuse qui embaume délicatement votre interieur. Traditionnellement associe a l'eveil de la spiritualite, il est souvent utilise pour favoriser la meditation et creer une ambiance propice a l'apaisement. Sa fragrance subtile et enveloppante convient parfaitement a toutes les personnes en quete de calme et de bien-etre au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

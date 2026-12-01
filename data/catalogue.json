@@ -36765,7 +36765,17 @@
               "description": "Ces batônnets d'encens HEM pomme verte diffusent un parfum délicieusement fruité et rafraîchissant. Traditionnellement associés à la détente et à la vitalité, ils sont souvent utilisés pour purifier l'atmosphère et dissiper les ondes négatives. Leur senteur tonique en fait un choix parfait pour dynamiser votre intérieur et retrouver le bien-être.",
               "photo": "images/articles/batonnets-hem-pomme-verte-encens-mx4zi3phm8jp.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/eVq5kEgEy5Vzd2U21j2a81w",
+              "stripeProductId": "prod_VjNqEmRy5t1dfF",
+              "stripePriceId": "price_1Uhv4VLOfCA5mATuTaC59y94",
+              "stripeLinkId": "plink_1Uhv4WLOfCA5mATubEmPElZv",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM pomme verte encens",
+              "stripeDesc": "Ces batônnets d'encens HEM pomme verte diffusent un parfum délicieusement fruité et rafraîchissant. Traditionnellement associés à la détente et à la vitalité, ils sont souvent utilisés pour purifier l'atmosphère et dissiper les ondes négatives. Leur senteur tonique en fait un choix parfait pour dynamiser votre intérieur et retrouver le bien-être.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

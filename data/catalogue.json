@@ -38819,7 +38819,17 @@
               "description": "Cet homme dénué en résine incarne une énergie apaisante et une présence élégante dans votre espace de vie. Traditionnellement associée à la force intérieure et à l'équilibre émotionnel, cette pièce est souvent utilisée pour favoriser la sérénité et la connexion à soi. Son allure artistique et raffinée en fait un objet décoratif idéal pour cultiver un environnement harmonieux et inspirant.",
               "photo": "images/articles/statue-homme-denude-en-resine-mx4jc53bstnu.jpg",
               "prixBoutique": 87.85,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/aFa28s73YbfTgf6eO52a80K",
+              "stripeProductId": "prod_VjGXPrm8T4H176",
+              "stripePriceId": "price_1Uho0ZLOfCA5mATu4CMCXRgM",
+              "stripeLinkId": "plink_1Uho0aLOfCA5mATu4R6FQFdJ",
+              "stripePrix": 91.06,
+              "stripeMode": "live",
+              "stripeNom": "Statue Homme dénudé en résine",
+              "stripeDesc": "Cet homme dénué en résine incarne une énergie apaisante et une présence élégante dans votre espace de vie. Traditionnellement associée à la force intérieure et à l'équilibre émotionnel, cette pièce est souvent utilisée pour favoriser la sérénité et la connexion à soi. Son allure artistique et raffinée en fait un objet décoratif idéal pour cultiver un environnement harmonieux et inspirant.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

@@ -36119,7 +36119,17 @@
               "description": "Cet encens batônnets HEM ou KRISHAN parfum lilas diffuse une fragrance florale douce et délicate qui embaume agréablement votre intérieur. Traditionnellement associé à la détente et à la relaxation, il est souvent utilisé pour purifier l'atmosphère et instaurer une ambiance propice à la sérénité. Son parfum envoûtant en fait un choix idéal pour toutes les personnes souhaitant créer un cocon de bien-être chez elles.",
               "photo": "images/articles/batonnets-hem-ou-krishan-parfum-lilas-en-mx4quzu9h1dl.jpg",
               "prixBoutique": 2.5,
-              "stock": 16
+              "stock": 16,
+              "stripe": "https://buy.stripe.com/fZu8wQ4VQfw90g88pH2a80V",
+              "stripeProductId": "prod_VjJwrn010gO3Ki",
+              "stripePriceId": "price_1UhrIYLOfCA5mATuvZi1c81n",
+              "stripeLinkId": "plink_1UhrIYLOfCA5mATuo7ccsouy",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM ou KRISHAN parfum lilas encens",
+              "stripeDesc": "Cet encens batônnets HEM ou KRISHAN parfum lilas diffuse une fragrance florale douce et délicate qui embaume agréablement votre intérieur. Traditionnellement associé à la détente et à la relaxation, il est souvent utilisé pour purifier l'atmosphère et instaurer une ambiance propice à la sérénité. Son parfum envoûtant en fait un choix idéal pour toutes les personnes souhaitant créer un cocon de bien-être chez elles.",
+              "stripeStock": 16,
+              "epuise": false
             }
           ]
         }

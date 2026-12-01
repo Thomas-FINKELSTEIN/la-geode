@@ -31871,7 +31871,17 @@
               "description": "Cette eponge loofah entier est une fibre naturelle végétale offrant une texture idéale pour le soin de la peau. Utilisée traditionnellement pour ses vertus exfoliantes, elle favorise la circulation sanguine et permet de purifier l'épiderme en douceur. Cet accessoire de bien-être est parfait pour les personnes souhaitant intégrer un rituel de soin naturel et écologique à leur routine quotidienne.",
               "photo": "images/articles/eponge-loofah-entier-mx4hgwgu2lwp.jpg",
               "prixBoutique": 14.9,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/3cIaEY3RM1Fjd2U8pH2a80r",
+              "stripeProductId": "prod_VjFhP6MB9NqGoD",
+              "stripePriceId": "price_1UhnByLOfCA5mATu4ZV8iatU",
+              "stripeLinkId": "plink_1UhnByLOfCA5mATuRhDfPsu5",
+              "stripePrix": 15.66,
+              "stripeMode": "live",
+              "stripeNom": "Eponge loofah entier",
+              "stripeDesc": "Cette eponge loofah entier est une fibre naturelle végétale offrant une texture idéale pour le soin de la peau. Utilisée traditionnellement pour ses vertus exfoliantes, elle favorise la circulation sanguine et permet de purifier l'épiderme en douceur. Cet accessoire de bien-être est parfait pour les personnes souhaitant intégrer un rituel de soin naturel et écologique à leur routine quotidienne.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         },

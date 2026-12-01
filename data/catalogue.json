@@ -36062,7 +36062,17 @@
               "description": "Cet encens bâtonnets Vetivert dégage un parfum boisé et terreux qui crée une atmosphère chaleureuse et relaxante. Traditionnellement associé à la sérénité et à l'ancrage, il est souvent utilisé pour purifier l'air et apaiser l'esprit. Son arôme enveloppant en fait un allié précieux pour les moments de détente et de bien-être au quotidien.",
               "photo": "images/articles/batonnets-vetivert-encens-mx4kp9vfm6li.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/8x214o3RMbfT9QIgWd2a80S",
+              "stripeProductId": "prod_VjH9zoCI5UhUB9",
+              "stripePriceId": "price_1UhobYLOfCA5mATua3NUXs0c",
+              "stripeLinkId": "plink_1UhobYLOfCA5mATuMGs4hJ3Z",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Vetivert encens",
+              "stripeDesc": "Cet encens bâtonnets Vetivert dégage un parfum boisé et terreux qui crée une atmosphère chaleureuse et relaxante. Traditionnellement associé à la sérénité et à l'ancrage, il est souvent utilisé pour purifier l'air et apaiser l'esprit. Son arôme enveloppant en fait un allié précieux pour les moments de détente et de bien-être au quotidien.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

@@ -36005,7 +36005,17 @@
               "description": "Cet encens bâtonnet au café diffuse un parfum chaud et stimulant qui embaume délicatement votre intérieur. Traditionnellement associé à l'énergie et à la vitalité, il est souvent utilisé pour chasser la fatigue et dynamiser l'esprit. Son ambiance chaleureuse en fait un choix idéal pour se motiver au quotidien.",
               "photo": "images/articles/batonnet-au-cafe-encens-mx4kg8nbufna.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/bJecN6agagAde6Y0Xf2a80P",
+              "stripeProductId": "prod_VjH2PzQ0ZXrkqe",
+              "stripePriceId": "price_1UhoUqLOfCA5mATuT1WoLnWk",
+              "stripeLinkId": "plink_1UhoUrLOfCA5mATuULURn2VS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Bâtonnet au café encens",
+              "stripeDesc": "Cet encens bâtonnet au café diffuse un parfum chaud et stimulant qui embaume délicatement votre intérieur. Traditionnellement associé à l'énergie et à la vitalité, il est souvent utilisé pour chasser la fatigue et dynamiser l'esprit. Son ambiance chaleureuse en fait un choix idéal pour se motiver au quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

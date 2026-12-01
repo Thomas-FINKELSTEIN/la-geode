@@ -43166,7 +43166,17 @@
               "description": "Ce carillon rouge est un objet décoratif aux multiples facettes. En lithothérapie, il est souvent utilisé pour purifier l'énergie d'un espace et apporter une ambiance apaisante. Il convient parfaitement pour orner un intérieur et favoriser une atmosphère sereine.",
               "photo": "images/articles/carillon-rouge-mx4irgo0kgom.jpg",
               "prixBoutique": 13.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/aFa9AU2NIdo1fb27lD2a80E",
+              "stripeProductId": "prod_VjGHdRPVwJQ78c",
+              "stripePriceId": "price_1UhnlGLOfCA5mATu1ZRydJgX",
+              "stripeLinkId": "plink_1UhnlGLOfCA5mATucyNli4X6",
+              "stripePrix": 14.22,
+              "stripeMode": "live",
+              "stripeNom": "Carillon rouge",
+              "stripeDesc": "Ce carillon rouge est un objet décoratif aux multiples facettes. En lithothérapie, il est souvent utilisé pour purifier l'énergie d'un espace et apporter une ambiance apaisante. Il convient parfaitement pour orner un intérieur et favoriser une atmosphère sereine.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

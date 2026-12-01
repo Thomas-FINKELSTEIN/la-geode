@@ -36480,7 +36480,17 @@
               "description": "Ces bâtonnets d'encens au parfum de citron diffusent une fragrance fraîche et tonique dans votre intérieur. En aromathérapie, cette senteur est souvent utilisée pour purifier l'atmosphère, chasser les énergies négatives et stimuler la clarté d'esprit. Leur parfum vivifiant en fait un choix idéal pour dynamiser vos pièces au quotidien.",
               "photo": "images/articles/batonnets-krishan-parfum-lemon-encens-mx4twoso6bz2.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/eVq28s3RMbfTe6YdK12a81g",
+              "stripeProductId": "prod_VjLKlCPc1PFs0p",
+              "stripePriceId": "price_1Uhse5LOfCA5mATuwM2XohJU",
+              "stripeLinkId": "plink_1Uhse6LOfCA5mATuFL61ZuLR",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN parfum lemon encens",
+              "stripeDesc": "Ces bâtonnets d'encens au parfum de citron diffusent une fragrance fraîche et tonique dans votre intérieur. En aromathérapie, cette senteur est souvent utilisée pour purifier l'atmosphère, chasser les énergies négatives et stimuler la clarté d'esprit. Leur parfum vivifiant en fait un choix idéal pour dynamiser vos pièces au quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

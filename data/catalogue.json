@@ -36575,7 +36575,17 @@
               "description": "Cet encens de romarin aux notes fraîches et herbacées est idéal pour purifier votre intérieur. Traditionnellement associé à la clarté d'esprit et à la vitalité, il aide à dissiper les énergies lourdes. Son parfum dynamisant en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-romarin-encens-mx4uam25z8ai.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/aFa4gA882fw9bYQ49r2a81l",
+              "stripeProductId": "prod_VjLUXvZP8qBC8J",
+              "stripePriceId": "price_1UhsnVLOfCA5mATu2w3Ftm5J",
+              "stripeLinkId": "plink_1UhsnWLOfCA5mATu54zT5ADb",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum romarin encens",
+              "stripeDesc": "Cet encens de romarin aux notes fraîches et herbacées est idéal pour purifier votre intérieur. Traditionnellement associé à la clarté d'esprit et à la vitalité, il aide à dissiper les énergies lourdes. Son parfum dynamisant en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

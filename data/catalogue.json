@@ -38838,7 +38838,17 @@
               "description": "Cet petit ange blanc incarne une énergie apaisante et une présence bienveillante dans votre espace. Traditionnellement associé à la sérénité et à l'équilibre émotionnel, il est souvent utilisé pour favoriser la paix intérieure et la protection au quotidien. Son allure douce et rassurante en fait un objet décoratif idéal pour cultiver un environnement harmonieux et chaleureux.",
               "photo": "images/articles/petit-ange-blanc-6-cm-mx4jfefpjvbf.jpg",
               "prixBoutique": 3.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/14A3cwcoifw93skdK12a80L",
+              "stripeProductId": "prod_VjGaIFRPJ5dSjH",
+              "stripePriceId": "price_1Uho34LOfCA5mATuLXtAceAK",
+              "stripeLinkId": "plink_1Uho34LOfCA5mATuqwFRpxPc",
+              "stripePrix": 4.29,
+              "stripeMode": "live",
+              "stripeNom": "Petit ange blanc 6 cm",
+              "stripeDesc": "Cet petit ange blanc incarne une énergie apaisante et une présence bienveillante dans votre espace. Traditionnellement associé à la sérénité et à l'équilibre émotionnel, il est souvent utilisé pour favoriser la paix intérieure et la protection au quotidien. Son allure douce et rassurante en fait un objet décoratif idéal pour cultiver un environnement harmonieux et chaleureux.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

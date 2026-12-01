@@ -34497,7 +34497,17 @@
               "description": "Ce porte encens en fer 7 chakras arbore un design élégant et symbolique inspiré des centres énergétiques du corps. En lithothérapie, il est souvent utilisé pour harmoniser les énergies, favoriser la circulation fluide du prana et purifier l'esprit. Son allure épurée et spirituelle en fait un accessoire idéal pour accompagner vos rituels de relaxation et de méditation.",
               "photo": "images/articles/porte-encens-en-fer-7-chakras-mx4hvt9b69cc.jpg",
               "prixBoutique": 17.95,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/7sYcN64VQ5Vz1kcgWd2a80t",
+              "stripeProductId": "prod_VjFtMMeDI71p4z",
+              "stripePriceId": "price_1UhnNELOfCA5mATuIq72JF30",
+              "stripeLinkId": "plink_1UhnNELOfCA5mATuQL3DB9gJ",
+              "stripePrix": 18.82,
+              "stripeMode": "live",
+              "stripeNom": "Porte encens en fer 7 chakras",
+              "stripeDesc": "Ce porte encens en fer 7 chakras arbore un design élégant et symbolique inspiré des centres énergétiques du corps. En lithothérapie, il est souvent utilisé pour harmoniser les énergies, favoriser la circulation fluide du prana et purifier l'esprit. Son allure épurée et spirituelle en fait un accessoire idéal pour accompagner vos rituels de relaxation et de méditation.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         },

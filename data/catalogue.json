@@ -36100,7 +36100,17 @@
               "description": "Cet encens batônnets cerise HEM diffuse un parfum fruité et chaleureux qui embaume délicatement votre intérieur. En lithothérapie, il est traditionnellement associé à la détente, à la purification de l'atmosphère et à l'apaisement des émotions. Son arôme doux et réconfortant en fait un choix idéal pour créer une ambiance sereine et propice à la relaxation au quotidien.",
               "photo": "images/articles/batonnets-cerise-hem-encens-mx4qruvckvz7.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/cNiaEY4VQes57IAeO52a80U",
+              "stripeProductId": "prod_VjJuqlLYkGrH6Q",
+              "stripePriceId": "price_1UhrGFLOfCA5mATucJ0tRUrB",
+              "stripeLinkId": "plink_1UhrGFLOfCA5mATugGHMe7MT",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets cerise HEM encens",
+              "stripeDesc": "Cet encens batônnets cerise HEM diffuse un parfum fruité et chaleureux qui embaume délicatement votre intérieur. En lithothérapie, il est traditionnellement associé à la détente, à la purification de l'atmosphère et à l'apaisement des émotions. Son arôme doux et réconfortant en fait un choix idéal pour créer une ambiance sereine et propice à la relaxation au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

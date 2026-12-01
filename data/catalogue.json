@@ -34535,7 +34535,17 @@
               "description": "Ce porte encens fleur arbore un design délicat et coloré qui apporte une touche naturelle à votre intérieur. En lithothérapie, il est souvent associé à la sérénité et à l'apaisement pour purifier l'atmosphère de votre espace de vie. Sa forme harmonieuse en fait un accessoire idéal pour accompagner vos rituels de relaxation et de méditation au quotidien.",
               "photo": "images/articles/porte-encens-fleur-mx4i8502cl6s.jpg",
               "prixBoutique": 4.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/7sY6oI5ZUfw98MEdK12a80w",
+              "stripeProductId": "prod_VjG2x8GuwW5ZK3",
+              "stripePriceId": "price_1UhnWbLOfCA5mATutAlRc4xl",
+              "stripeLinkId": "plink_1UhnWcLOfCA5mATukeFm8Sxb",
+              "stripePrix": 4.91,
+              "stripeMode": "live",
+              "stripeNom": "Porte encens fleur",
+              "stripeDesc": "Ce porte encens fleur arbore un design délicat et coloré qui apporte une touche naturelle à votre intérieur. En lithothérapie, il est souvent associé à la sérénité et à l'apaisement pour purifier l'atmosphère de votre espace de vie. Sa forme harmonieuse en fait un accessoire idéal pour accompagner vos rituels de relaxation et de méditation au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

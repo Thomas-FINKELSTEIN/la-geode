@@ -36043,7 +36043,17 @@
               "description": "Ce bâtonnet d'encens orange blossoms hem diffuse un parfum floral délicat et chaleureux dans votre intérieur. En aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et créer une ambiance propice à la détente. Sa fragrance douce et enivrante en fait un allié précieux pour harmoniser votre foyer au quotidien.",
               "photo": "images/articles/hem-batonnet-d-encens-orange-blossoms-mx4knpk0louu.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/8x2bJ23RM83H9QI49r2a80R",
+              "stripeProductId": "prod_VjH8Scc2256Ay6",
+              "stripePriceId": "price_1UhoaKLOfCA5mATupQqMvFM2",
+              "stripeLinkId": "plink_1UhoaKLOfCA5mATumhNxWhIx",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Hem Bâtonnet d'encens orange blossoms",
+              "stripeDesc": "Ce bâtonnet d'encens orange blossoms hem diffuse un parfum floral délicat et chaleureux dans votre intérieur. En aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et créer une ambiance propice à la détente. Sa fragrance douce et enivrante en fait un allié précieux pour harmoniser votre foyer au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

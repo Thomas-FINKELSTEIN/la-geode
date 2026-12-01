@@ -36309,7 +36309,17 @@
               "description": "Ces batonnets d'encens au doux parfum de coco diffusent une fumee parfumée et chaleureuse qui embaume agreablement toute la piece. En lithotherapie et en aromatherapie, cette fragrance exotique est traditionnellement associee a la relaxation, a l'evasion et a l'apaisement de l'esprit. Son utilisation reguliere convient parfaitement pour creer une atmosphere sereine, propice a la detente et au bien-etre au quotidien.",
               "photo": "images/articles/batonnets-krishan-parfum-coco-encens-mx4t4z098y6f.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/cNi9AU4VQ1Fj9QI21j2a817",
+              "stripeProductId": "prod_VjKxqEsmjxlu4X",
+              "stripePriceId": "price_1UhsI3LOfCA5mATu5ZAXbD6p",
+              "stripeLinkId": "plink_1UhsI4LOfCA5mATuw03nl8pb",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN parfum coco encens",
+              "stripeDesc": "Ces batonnets d'encens au doux parfum de coco diffusent une fumee parfumée et chaleureuse qui embaume agreablement toute la piece. En lithotherapie et en aromatherapie, cette fragrance exotique est traditionnellement associee a la relaxation, a l'evasion et a l'apaisement de l'esprit. Son utilisation reguliere convient parfaitement pour creer une atmosphere sereine, propice a la detente et au bien-etre au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

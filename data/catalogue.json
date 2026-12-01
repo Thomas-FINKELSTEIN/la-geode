@@ -35796,7 +35796,17 @@
               "description": "Ce grand fagot de Cèdre est un produit naturel aux arômes boisés et enveloppants. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère sereine. Il convient parfaitement pour des rituels de purification et pour apporter une sensation de calme et de bien-être dans votre espace.",
               "photo": "images/articles/grand-fagot-de-cedre-mx4h452o4lbr.jpg",
               "prixBoutique": 22.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/dRm7sMfAu5VzbYQ6hz2a80p",
+              "stripeProductId": "prod_VjFX5JhFpcexIp",
+              "stripePriceId": "price_1Uhn2TLOfCA5mATuS8G3FJaA",
+              "stripeLinkId": "plink_1Uhn2TLOfCA5mATuPsVQLvwz",
+              "stripePrix": 23.52,
+              "stripeMode": "live",
+              "stripeNom": "Grand fagot de Cèdre",
+              "stripeDesc": "Ce grand fagot de Cèdre est un produit naturel aux arômes boisés et enveloppants. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère sereine. Il convient parfaitement pour des rituels de purification et pour apporter une sensation de calme et de bien-être dans votre espace.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

@@ -39795,7 +39795,17 @@
               "description": "Cette boîte à bijou dorée et scintillante est ornée de strass brillants et de pierres colorées. En lithothérapie, elle est traditionnellement associée à la protection des objets précieux et à l'harmonisation des énergies du lieu. Son design élégant et raffiné en fait un bel accessoire de décoration pour sublimer votre intérieur.",
               "photo": "images/articles/boite-a-bijou-mx4ggn81nafj.jpg",
               "prixBoutique": 7.9,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/fZu7sM1JEes54woaxP2a80l",
+              "stripeProductId": "prod_VjFFyz24awHW7i",
+              "stripePriceId": "price_1UhmkfLOfCA5mATugQ0vqQc2",
+              "stripeLinkId": "plink_1UhmkfLOfCA5mATuGJURAayN",
+              "stripePrix": 8.43,
+              "stripeMode": "live",
+              "stripeNom": "Boîte à bijou",
+              "stripeDesc": "Cette boîte à bijou dorée et scintillante est ornée de strass brillants et de pierres colorées. En lithothérapie, elle est traditionnellement associée à la protection des objets précieux et à l'harmonisation des énergies du lieu. Son design élégant et raffiné en fait un bel accessoire de décoration pour sublimer votre intérieur.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         },

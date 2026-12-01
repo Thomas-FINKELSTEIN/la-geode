@@ -36708,7 +36708,17 @@
               "description": "Cet encens bâtonnets HEM parfum noix de coco diffuse un arôme délicieusement doux et exotique dans votre intérieur. En lithothérapie et en aromathérapie, son parfum est traditionnellement associé à la relaxation, à l'apaisement des émotions et à la création d'une atmosphère chaleureuse. Son énergie enveloppante convient parfaitement à tous ceux qui recherchent un moment de bien-être et de sérénité au quotidien.",
               "photo": "images/articles/batonnets-hem-parfum-noix-de-coco-encens-mx4zask0amfm.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/6oU14ocoicjXd2UdK12a81t",
+              "stripeProductId": "prod_VjNk0mWkUSRF0t",
+              "stripePriceId": "price_1UhuzJLOfCA5mATubS5Rthd5",
+              "stripeLinkId": "plink_1UhuzJLOfCA5mATuYUd6WWue",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM parfum noix de coco encens",
+              "stripeDesc": "Cet encens bâtonnets HEM parfum noix de coco diffuse un arôme délicieusement doux et exotique dans votre intérieur. En lithothérapie et en aromathérapie, son parfum est traditionnellement associé à la relaxation, à l'apaisement des émotions et à la création d'une atmosphère chaleureuse. Son énergie enveloppante convient parfaitement à tous ceux qui recherchent un moment de bien-être et de sérénité au quotidien.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

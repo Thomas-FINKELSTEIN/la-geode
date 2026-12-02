@@ -36974,7 +36974,17 @@
               "description": "Cet encens bâtonnets HEM rose dégage un parfum délicat et floral qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour apaiser les émotions, favoriser l'harmonie du cœur et créer une atmosphère propice à la détente. Son énergie douce et chaleureuse en fait un choix idéal pour toutes les personnes cherchant à instaurer un espace de bien-être et de sérénité au quotidien.",
               "photo": "images/articles/batonnets-hem-rose-encens-mx5u77cwgecq.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/3cI3cwbke3Nr5As49r2a81I",
+              "stripeProductId": "prod_VjbhjTuqklU3vv",
+              "stripePriceId": "price_1Ui8U9LOfCA5mATulAuqDoZZ",
+              "stripeLinkId": "plink_1Ui8UALOfCA5mATuHUGZ1H7z",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM rose encens",
+              "stripeDesc": "Cet encens bâtonnets HEM rose dégage un parfum délicat et floral qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour apaiser les émotions, favoriser l'harmonie du cœur et créer une atmosphère propice à la détente. Son énergie douce et chaleureuse en fait un choix idéal pour toutes les personnes cherchant à instaurer un espace de bien-être et de sérénité au quotidien.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

@@ -36917,7 +36917,17 @@
               "description": "Ces encens batônnets KRISHAN cerise diffusent un parfum fruité et chaleureux qui embaume délicatement votre intérieur. Traditionnellement associés à la détente et à la bonne humeur, ils sont souvent utilisés pour purifier l'atmosphère et créer une ambiance propice à la relaxation. Leur douce fragrance en fait un choix idéal pour toutes les personnes souhaitant apporter une touche de réconfort et de bien-être chez elles.",
               "photo": "images/articles/batonnets-krishan-cerise-encens-mx5txztv1y44.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/14AeVebke4Rv2og9tL2a81E",
+              "stripeProductId": "prod_VjbaTXODzjsX6H",
+              "stripePriceId": "price_1Ui8NDLOfCA5mATuArYk6uQ0",
+              "stripeLinkId": "plink_1Ui8NDLOfCA5mATuJgQy5Ggx",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN cerise encens",
+              "stripeDesc": "Ces encens batônnets KRISHAN cerise diffusent un parfum fruité et chaleureux qui embaume délicatement votre intérieur. Traditionnellement associés à la détente et à la bonne humeur, ils sont souvent utilisés pour purifier l'atmosphère et créer une ambiance propice à la relaxation. Leur douce fragrance en fait un choix idéal pour toutes les personnes souhaitant apporter une touche de réconfort et de bien-être chez elles.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

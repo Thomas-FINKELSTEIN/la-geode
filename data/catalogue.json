@@ -36879,7 +36879,17 @@
               "description": "Ces bâtonnets d'encens Krishan cerise diffusent un parfum fruité et chaleureux dans toute la pièce. En aromathérapie et en lithothérapie, ils sont souvent utilisés pour apaiser l'esprit, purifier l'atmosphère et créer une ambiance relaxante. Leur fragrance douce et sucrée convient parfaitement aux moments de détente et de bien-être à la maison.",
               "photo": "images/articles/batonnets-krishan-cerise-encens-mx5tuz45zlc8.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/dRm00k1JE0Bf7IA8pH2a81C",
+              "stripeProductId": "prod_VjbXSUs950N0ox",
+              "stripePriceId": "price_1Ui8KuLOfCA5mATucxeAnNYR",
+              "stripeLinkId": "plink_1Ui8KuLOfCA5mATuNyJET6gS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN cerise encens",
+              "stripeDesc": "Ces bâtonnets d'encens Krishan cerise diffusent un parfum fruité et chaleureux dans toute la pièce. En aromathérapie et en lithothérapie, ils sont souvent utilisés pour apaiser l'esprit, purifier l'atmosphère et créer une ambiance relaxante. Leur fragrance douce et sucrée convient parfaitement aux moments de détente et de bien-être à la maison.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

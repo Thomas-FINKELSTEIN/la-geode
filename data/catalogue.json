@@ -37297,7 +37297,17 @@
               "description": "Cet encens Satya Cannabis diffuse un parfum boisé et enveloppant aux notes authentiques. En lithothérapie et aromathérapie, il est souvent utilisé pour favoriser la détente profonde, apaiser l'esprit et créer une atmosphère de lâcher-prise. Son arôme relaxant en fait un choix idéal pour accompagner les moments de méditation ou pour instaurer un climat de bien-être chez soi.",
               "photo": "images/articles/satya-cannabis-encens-mx6c2wbhkt88.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/28E9AU3RM2Jn1kc0Xf2a827",
+              "stripeProductId": "prod_VjjmXovpFBTPET",
+              "stripePriceId": "price_1UiGIfLOfCA5mATuqVkMhWnI",
+              "stripeLinkId": "plink_1UiGIfLOfCA5mATuKczhobB8",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Cannabis encens",
+              "stripeDesc": "Cet encens Satya Cannabis diffuse un parfum boisé et enveloppant aux notes authentiques. En lithothérapie et aromathérapie, il est souvent utilisé pour favoriser la détente profonde, apaiser l'esprit et créer une atmosphère de lâcher-prise. Son arôme relaxant en fait un choix idéal pour accompagner les moments de méditation ou pour instaurer un climat de bien-être chez soi.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

@@ -37259,7 +37259,17 @@
               "description": "Cet encens Satya Masala chandan diffuse un parfum boisé et chaleureux qui invite à la détente et au recueillement. En lithothérapie et en aromathérapie traditionnelle, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation profonde. Son énergie douce et enveloppante en fait un allié précieux pour cultiver un intérieur serein et harmonieux.",
               "photo": "images/articles/satya-masala-chandan-encens-mx694dqkiwwn.jpg",
               "prixBoutique": 2.5,
-              "stock": 18
+              "stock": 18,
+              "stripe": "https://buy.stripe.com/3cI6oI882fw93skbBT2a824",
+              "stripeProductId": "prod_VjiRR8aDyjzN2p",
+              "stripePriceId": "price_1UiF0dLOfCA5mATuJTYk6mkF",
+              "stripeLinkId": "plink_1UiF0dLOfCA5mATuA6zfwdoi",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Masala chandan encens",
+              "stripeDesc": "Cet encens Satya Masala chandan diffuse un parfum boisé et chaleureux qui invite à la détente et au recueillement. En lithothérapie et en aromathérapie traditionnelle, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation profonde. Son énergie douce et enveloppante en fait un allié précieux pour cultiver un intérieur serein et harmonieux.",
+              "stripeStock": 18,
+              "epuise": false
             }
           ]
         }

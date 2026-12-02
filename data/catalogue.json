@@ -37202,7 +37202,17 @@
               "description": "Cet encens Arabian musk Satya diffuse un parfum boisé et envoûtant qui embaume délicatement votre intérieur. Traditionnellement associé à la détente et à la purification de l'esprit, il est souvent utilisé pour instaurer une atmosphère de sérénité et d'apaisement. Son arôme chaleureux et enveloppant en fait un allié idéal pour vos moments de relaxation et de bien-être au quotidien.",
               "photo": "images/articles/arabian-musk-satya-encens-mx68hif18jdt.jpg",
               "prixBoutique": 2.5,
-              "stock": 15
+              "stock": 15,
+              "stripe": "https://buy.stripe.com/eVq4gA1JE83Hfb26hz2a821",
+              "stripeProductId": "prod_Vji96DpclCofkE",
+              "stripePriceId": "price_1UiEjLLOfCA5mATuynoWSPhC",
+              "stripeLinkId": "plink_1UiEjLLOfCA5mATuBokdFi1Q",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Arabian musk Satya encens",
+              "stripeDesc": "Cet encens Arabian musk Satya diffuse un parfum boisé et envoûtant qui embaume délicatement votre intérieur. Traditionnellement associé à la détente et à la purification de l'esprit, il est souvent utilisé pour instaurer une atmosphère de sérénité et d'apaisement. Son arôme chaleureux et enveloppant en fait un allié idéal pour vos moments de relaxation et de bien-être au quotidien.",
+              "stripeStock": 15,
+              "epuise": false
             }
           ]
         }

@@ -37221,7 +37221,17 @@
               "description": "Cet encens Satya frankincense diffuse un parfum chaleureux, boisé et résineux qui crée une atmosphère propice à la relaxation. En lithothérapie et en aromathérapie traditionnelle, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation profonde. Son arôme enveloppant en fait un allié précieux pour instaurer le calme et la sérénité au quotidien.",
               "photo": "images/articles/satya-frankincense-encens-mx67beel9p4x.jpg",
               "prixBoutique": 2.5,
-              "stock": 18
+              "stock": 18,
+              "stripe": "https://buy.stripe.com/bJecN63RM3Nr9QIgWd2a81W",
+              "stripeProductId": "prod_VjhcK1zh2wJwp9",
+              "stripePriceId": "price_1UiEDTLOfCA5mATuFhOsRQef",
+              "stripeLinkId": "plink_1UiEDULOfCA5mATu9RoyfheJ",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya frankincense encens",
+              "stripeDesc": "Cet encens Satya frankincense diffuse un parfum chaleureux, boisé et résineux qui crée une atmosphère propice à la relaxation. En lithothérapie et en aromathérapie traditionnelle, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation profonde. Son arôme enveloppant en fait un allié précieux pour instaurer le calme et la sérénité au quotidien.",
+              "stripeStock": 18,
+              "epuise": false
             }
           ]
         }

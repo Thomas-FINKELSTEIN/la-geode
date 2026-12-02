@@ -37316,7 +37316,17 @@
               "description": "Cet encens Satya Neem forest diffuse un parfum boisé et purifiant qui invite à la détente. En aromathérapie et en lithothérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des tensions et à l'harmonisation de l'énergie de la maison. Son parfum doux et enveloppant convient parfaitement à toutes les personnes qui souhaitent créer une atmosphère sereine au quotidien.",
               "photo": "images/articles/satya-neem-forest-encens-mx6cktz22t5f.jpg",
               "prixBoutique": 2.5,
-              "stock": 16
+              "stock": 16,
+              "stripe": "https://buy.stripe.com/9B69AUcoi4Rv6Ew7lD2a828",
+              "stripeProductId": "prod_Vjk0QJIpK0sPC3",
+              "stripePriceId": "price_1UiGW2LOfCA5mATu8sufThd9",
+              "stripeLinkId": "plink_1UiGW3LOfCA5mATu7txA5xhr",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Neem forest encens",
+              "stripeDesc": "Cet encens Satya Neem forest diffuse un parfum boisé et purifiant qui invite à la détente. En aromathérapie et en lithothérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des tensions et à l'harmonisation de l'énergie de la maison. Son parfum doux et enveloppant convient parfaitement à toutes les personnes qui souhaitent créer une atmosphère sereine au quotidien.",
+              "stripeStock": 16,
+              "epuise": false
             }
           ]
         }

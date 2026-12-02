@@ -37012,7 +37012,17 @@
               "description": "Cet encens batônnets HEM magnolia diffuse un parfum floral délicat et raffiné qui embaume délicatement votre intérieur. En lithotherapie, il est traditionnellement utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser une ambiance propice a la relaxation. Son utilisation quotidienne en fait un compagnon ideal pour tous ceux qui recherchent harmonie et bien-etre.",
               "photo": "images/articles/batonnets-hem-magnolia-encens-mx5ucm0ij497.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/eVq3cwfAu97L8ME9tL2a81K",
+              "stripeProductId": "prod_VjblVmsTJ5IH0H",
+              "stripePriceId": "price_1Ui8YOLOfCA5mATuDOzHRyTW",
+              "stripeLinkId": "plink_1Ui8YPLOfCA5mATukXUIrn1o",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM magnolia encens",
+              "stripeDesc": "Cet encens batônnets HEM magnolia diffuse un parfum floral délicat et raffiné qui embaume délicatement votre intérieur. En lithotherapie, il est traditionnellement utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser une ambiance propice a la relaxation. Son utilisation quotidienne en fait un compagnon ideal pour tous ceux qui recherchent harmonie et bien-etre.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

@@ -37107,7 +37107,17 @@
               "description": "Cet encens batonnets HEM citronnelle dégage un parfum frais, vivifiant et subtilement acidulé. En lithothérapie, il est souvent utilisé pour purifier l'atmosphère, chasser les énergies négatives et favoriser la détente. Son parfum rafraîchissant convient parfaitement pour créer une ambiance sereine et agréable au quotidien.",
               "photo": "images/articles/batonnets-hem-citronnelle-encens-mx5uu8k1zmam.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/8x228sbke83H2og8pH2a81P",
+              "stripeProductId": "prod_VjbzSMB4wD7QFu",
+              "stripePriceId": "price_1Ui8lULOfCA5mATuZHAycjfm",
+              "stripeLinkId": "plink_1Ui8lVLOfCA5mATuDUt3TyqK",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM citronnelle encens",
+              "stripeDesc": "Cet encens batonnets HEM citronnelle dégage un parfum frais, vivifiant et subtilement acidulé. En lithothérapie, il est souvent utilisé pour purifier l'atmosphère, chasser les énergies négatives et favoriser la détente. Son parfum rafraîchissant convient parfaitement pour créer une ambiance sereine et agréable au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

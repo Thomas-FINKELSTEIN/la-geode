@@ -37183,7 +37183,17 @@
               "description": "Cet encens Namasté Satya diffuse un parfum subtil et délicat qui invite à la détente et au recueillement. En aromathérapie et en lithothérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation. Son usage quotidien convient particulièrement aux personnes en quête de sérénité et d'harmonie dans leur espace de vie.",
               "photo": "images/articles/namaste-satya-encens-mx676q8xs5wi.jpg",
               "prixBoutique": 2.5,
-              "stock": 29
+              "stock": 29,
+              "stripe": "https://buy.stripe.com/00wfZiaga0Bfd2U9tL2a81U",
+              "stripeProductId": "prod_VjhZ9uJfrF2gZq",
+              "stripePriceId": "price_1UiEA3LOfCA5mATul0eEsrlC",
+              "stripeLinkId": "plink_1UiEA3LOfCA5mATuQHMDtR0F",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Namasté Satya encens",
+              "stripeDesc": "Cet encens Namasté Satya diffuse un parfum subtil et délicat qui invite à la détente et au recueillement. En aromathérapie et en lithothérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation. Son usage quotidien convient particulièrement aux personnes en quête de sérénité et d'harmonie dans leur espace de vie.",
+              "stripeStock": 29,
+              "epuise": false
             }
           ]
         }

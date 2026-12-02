@@ -36784,7 +36784,17 @@
               "description": "Cet encens batônnet KRISHAN pêche diffuse un parfum fruité et délicat qui embaume délicatement votre intérieur. En lithothérapie, il est souvent utilisé pour apaiser l'esprit, chasser les énergies négatives et favoriser la détente. Sa fragrance douce en fait un allié précieux pour créer une atmosphère chaleureuse au quotidien.",
               "photo": "images/articles/batonnets-krishan-peche-encens-mx5tmc8xsmg8.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/5kQaEYfAu1Fj9QIcFX2a81x",
+              "stripeProductId": "prod_VjbR5YCmrqht8f",
+              "stripePriceId": "price_1Ui8EPLOfCA5mATucM8dRLyl",
+              "stripeLinkId": "plink_1Ui8EPLOfCA5mATu7leeZwfo",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN pêche encens",
+              "stripeDesc": "Cet encens batônnet KRISHAN pêche diffuse un parfum fruité et délicat qui embaume délicatement votre intérieur. En lithothérapie, il est souvent utilisé pour apaiser l'esprit, chasser les énergies négatives et favoriser la détente. Sa fragrance douce en fait un allié précieux pour créer une atmosphère chaleureuse au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

@@ -37202,7 +37202,17 @@
               "description": "Cet encens Satya Reiki se distingue par son parfum subtil et apaisant. En lithothérapie, il est souvent utilisé pour purifier l'air, favoriser la méditation et créer une atmosphère sereine. Il convient parfaitement aux personnes cherchant à se détendre et à harmoniser leur espace de vie.",
               "photo": "images/articles/satya-reiki-encens-mx679bg2a1qp.jpg",
               "prixBoutique": 2.5,
-              "stock": 29
+              "stock": 29,
+              "stripe": "https://buy.stripe.com/aFabJ2dsm97Lfb2fS92a81V",
+              "stripeProductId": "prod_VjhbrEQXHqfkz6",
+              "stripePriceId": "price_1UiEBuLOfCA5mATuhG5NOTx6",
+              "stripeLinkId": "plink_1UiEBuLOfCA5mATul5pNxPck",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Reiki encens",
+              "stripeDesc": "Cet encens Satya Reiki se distingue par son parfum subtil et apaisant. En lithothérapie, il est souvent utilisé pour purifier l'air, favoriser la méditation et créer une atmosphère sereine. Il convient parfaitement aux personnes cherchant à se détendre et à harmoniser leur espace de vie.",
+              "stripeStock": 29,
+              "epuise": false
             }
           ]
         }

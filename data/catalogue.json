@@ -37278,7 +37278,17 @@
               "description": "Cet encens Satya Champa aux effluves chaleureux et envoûtants est un incontournable pour purifier l'atmosphère. En lithothérapie et en aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et favoriser la méditation. Son parfum délicat en fait un allié précieux pour instaurer une ambiance relaxante et harmonieuse au quotidien.",
               "photo": "images/articles/satya-champa-encens-mx6bzcr948qb.jpg",
               "prixBoutique": 2.5,
-              "stock": 15
+              "stock": 15,
+              "stripe": "https://buy.stripe.com/9B6fZi9c6gAdfb2dK12a826",
+              "stripeProductId": "prod_Vjjjcqlbbrrhp1",
+              "stripePriceId": "price_1UiGFsLOfCA5mATu6WMy3Xmo",
+              "stripeLinkId": "plink_1UiGFsLOfCA5mATuJu5hEIeW",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Champa encens",
+              "stripeDesc": "Cet encens Satya Champa aux effluves chaleureux et envoûtants est un incontournable pour purifier l'atmosphère. En lithothérapie et en aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et favoriser la méditation. Son parfum délicat en fait un allié précieux pour instaurer une ambiance relaxante et harmonieuse au quotidien.",
+              "stripeStock": 15,
+              "epuise": false
             }
           ]
         }

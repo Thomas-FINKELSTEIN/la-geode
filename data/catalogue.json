@@ -36803,7 +36803,17 @@
               "description": "Cet encens batônnets HEM ambre diffuse une senteur chaleureuse et boisée qui enveloppe votre intérieur d'une atmosphère relaxante. En lithothérapie et aromathérapie, il est traditionnellement utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation. Son parfum envoûtant en fait un choix idéal pour créer un espace de détente et de bien-être au quotidien.",
               "photo": "images/articles/batonnets-hem-ambre-encens-mx5tnzf0pxym.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/4gMaEY2NIfw9aUMeO52a81y",
+              "stripeProductId": "prod_VjbTZQMMhEN7FR",
+              "stripePriceId": "price_1Ui8GaLOfCA5mATubeDPlhbw",
+              "stripeLinkId": "plink_1Ui8GbLOfCA5mATuHB3aJA5q",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM ambre encens",
+              "stripeDesc": "Cet encens batônnets HEM ambre diffuse une senteur chaleureuse et boisée qui enveloppe votre intérieur d'une atmosphère relaxante. En lithothérapie et aromathérapie, il est traditionnellement utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation. Son parfum envoûtant en fait un choix idéal pour créer un espace de détente et de bien-être au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             },
             {
               "id": "batonnets-krishan-ambre-encens-mx5tp4676zlm",
@@ -36812,7 +36822,17 @@
               "description": "Ces encens batonnets Krishan ambre diffusent une fragrance chaleureuse et boisée qui parfume délicatement votre intérieur. En lithothérapie, cette senteur est traditionnellement associée à la purification de l energie ambiante, a la relaxation profonde et a l apaisement de l esprit. Ce produit est un allie parfait pour accompagner vos moments de meditation ou simplement pour créer une atmosphere sereine chez vous.",
               "photo": "images/articles/batonnets-krishan-ambre-encens-mx5tp467xwos.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/8x2cN6coi97Ld2UeO52a81z",
+              "stripeProductId": "prod_VjbTo2LOl7vARq",
+              "stripePriceId": "price_1Ui8GbLOfCA5mATug3xVIncQ",
+              "stripeLinkId": "plink_1Ui8GbLOfCA5mATu6ijaxtjk",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN ambre encens",
+              "stripeDesc": "Ces encens batonnets Krishan ambre diffusent une fragrance chaleureuse et boisée qui parfume délicatement votre intérieur. En lithothérapie, cette senteur est traditionnellement associée à la purification de l energie ambiante, a la relaxation profonde et a l apaisement de l esprit. Ce produit est un allie parfait pour accompagner vos moments de meditation ou simplement pour créer une atmosphere sereine chez vous.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

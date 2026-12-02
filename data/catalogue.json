@@ -37088,7 +37088,17 @@
               "description": "Cet encens aux notes fruitées de kiwi diffuse un parfum délicat et rafraîchissant dans votre intérieur. Traditionnellement associé à la détente et à la bonne humeur, il est souvent utilisé pour purifier l'atmosphère et instaurer une ambiance chaleureuse. Son sillage agréable en fait un choix idéal pour un moment de bien-être au quotidien.",
               "photo": "images/articles/batonnets-krishan-kiwi-encens-mx5uscdjxz6p.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/6oUaEYcoido15As49r2a81O",
+              "stripeProductId": "prod_VjbyT0jGZU8Btm",
+              "stripePriceId": "price_1Ui8k9LOfCA5mATuouw52N3e",
+              "stripeLinkId": "plink_1Ui8k9LOfCA5mATuwUCJCyK1",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN kiwi encens",
+              "stripeDesc": "Cet encens aux notes fruitées de kiwi diffuse un parfum délicat et rafraîchissant dans votre intérieur. Traditionnellement associé à la détente et à la bonne humeur, il est souvent utilisé pour purifier l'atmosphère et instaurer une ambiance chaleureuse. Son sillage agréable en fait un choix idéal pour un moment de bien-être au quotidien.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

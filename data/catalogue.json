@@ -37221,7 +37221,17 @@
               "description": "Cet encens Musk Satya diffuse une fragrance chaleureuse, boisée et profondément enveloppante. En lithothérapie et aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser un sommeil réparateur. Son parfum subtil et envoûtant en fait un allié idéal pour instaurer une ambiance propice à la détente et à la méditation au quotidien.",
               "photo": "images/articles/musk-satya-encens-mx68j2zvssdt.jpg",
               "prixBoutique": 2.5,
-              "stock": 15
+              "stock": 15,
+              "stripe": "https://buy.stripe.com/bJebJ2882gAdgf6dK12a822",
+              "stripeProductId": "prod_VjiAdwx7AjcX9J",
+              "stripePriceId": "price_1UiEkXLOfCA5mATuTGCLP1w9",
+              "stripeLinkId": "plink_1UiEkXLOfCA5mATuMmGNmQRG",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Musk Satya encens",
+              "stripeDesc": "Cet encens Musk Satya diffuse une fragrance chaleureuse, boisée et profondément enveloppante. En lithothérapie et aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser un sommeil réparateur. Son parfum subtil et envoûtant en fait un allié idéal pour instaurer une ambiance propice à la détente et à la méditation au quotidien.",
+              "stripeStock": 15,
+              "epuise": false
             }
           ]
         }

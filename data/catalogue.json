@@ -37164,7 +37164,17 @@
               "description": "Cet encens Satya arbre de vie diffuse un parfum délicat et enveloppant qui invite à la détente. En lithothérapie, il est souvent associé à la sérénité, à l'équilibre et au renouveau énergétique. Son usage quotidien en fait un allié précieux pour harmoniser votre espace et favoriser le bien-être.",
               "photo": "images/articles/satya-arbre-de-vie-encens-mx67443k6sz6.jpg",
               "prixBoutique": 2.5,
-              "stock": 30
+              "stock": 30,
+              "stripe": "https://buy.stripe.com/eVq8wQ73YbfTaUM9tL2a81T",
+              "stripeProductId": "prod_VjhXpI34xgiElq",
+              "stripePriceId": "price_1UiE7zLOfCA5mATu65dkqWrT",
+              "stripeLinkId": "plink_1UiE7zLOfCA5mATuccOcLffY",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya arbre de vie encens",
+              "stripeDesc": "Cet encens Satya arbre de vie diffuse un parfum délicat et enveloppant qui invite à la détente. En lithothérapie, il est souvent associé à la sérénité, à l'équilibre et au renouveau énergétique. Son usage quotidien en fait un allié précieux pour harmoniser votre espace et favoriser le bien-être.",
+              "stripeStock": 30,
+              "epuise": false
             }
           ]
         }

@@ -37240,7 +37240,17 @@
               "description": "Cet encens Darshan Satya diffuse un parfum subtil et envoûtant qui embaume délicatement votre intérieur. Traditionnellement associé à la relaxation et à la purification, il est souvent utilisé pour instaurer une atmosphère de paix et de détente profonde. Sa fragrance apaisante en fait un allié idéal pour accompagner vos moments de méditation et de bien-être au quotidien.",
               "photo": "images/articles/darshan-satya-encens-mx68kf8xzpbm.jpg",
               "prixBoutique": 2.5,
-              "stock": 13
+              "stock": 13,
+              "stripe": "https://buy.stripe.com/4gM14odsmes5bYQ49r2a823",
+              "stripeProductId": "prod_VjiBkPRxvs05XX",
+              "stripePriceId": "price_1UiElQLOfCA5mATuEPHSqZvZ",
+              "stripeLinkId": "plink_1UiElQLOfCA5mATukYMZYB47",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Darshan Satya encens",
+              "stripeDesc": "Cet encens Darshan Satya diffuse un parfum subtil et envoûtant qui embaume délicatement votre intérieur. Traditionnellement associé à la relaxation et à la purification, il est souvent utilisé pour instaurer une atmosphère de paix et de détente profonde. Sa fragrance apaisante en fait un allié idéal pour accompagner vos moments de méditation et de bien-être au quotidien.",
+              "stripeStock": 13,
+              "epuise": false
             }
           ]
         }

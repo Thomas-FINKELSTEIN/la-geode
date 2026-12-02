@@ -36955,7 +36955,17 @@
               "description": "Cet encens bâtonnets KRISHAN fraise diffuse un parfum fruité, doux et réconfortant dans toute la pièce. En aromathérapie et en lithothérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser une ambiance relaxante. Son doux sillage convient parfaitement aux moments de détente, de méditation ou pour parfumer délicatement votre intérieur au quotidien.",
               "photo": "images/articles/batonnets-krishan-fraise-encens-mx5u3ukwksxr.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/28E7sM0FAes54wo7lD2a81G",
+              "stripeProductId": "prod_VjbeKUroeEhzFy",
+              "stripePriceId": "price_1Ui8RcLOfCA5mATuSvzgwoGH",
+              "stripeLinkId": "plink_1Ui8RdLOfCA5mATu8X9LGqwY",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN fraise encens",
+              "stripeDesc": "Cet encens bâtonnets KRISHAN fraise diffuse un parfum fruité, doux et réconfortant dans toute la pièce. En aromathérapie et en lithothérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser une ambiance relaxante. Son doux sillage convient parfaitement aux moments de détente, de méditation ou pour parfumer délicatement votre intérieur au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

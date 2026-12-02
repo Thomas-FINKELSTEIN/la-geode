@@ -37126,7 +37126,17 @@
               "description": "Cet encens batônnets KRISHAN magnolia diffuse un parfum floral délicat et une atmosphère chaleureuse dans votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et favoriser la détente. Son arôme doux et enveloppant en fait un allié précieux pour un moment de bien-être au quotidien.",
               "photo": "images/articles/batonnets-krishan-magnolia-encens-mx5uvw6hxg7c.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/7sYcN62NI5Vz2og21j2a81Q",
+              "stripeProductId": "prod_Vjc001n2hmVgh7",
+              "stripePriceId": "price_1Ui8mtLOfCA5mATuGg18148O",
+              "stripeLinkId": "plink_1Ui8mtLOfCA5mATuOLIagZV9",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN magnolia encens",
+              "stripeDesc": "Cet encens batônnets KRISHAN magnolia diffuse un parfum floral délicat et une atmosphère chaleureuse dans votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et favoriser la détente. Son arôme doux et enveloppant en fait un allié précieux pour un moment de bien-être au quotidien.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

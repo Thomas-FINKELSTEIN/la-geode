@@ -37031,7 +37031,17 @@
               "description": "Ces encens batônnets KRISHAN lavande diffusent un parfum floral délicat et apaisant dans votre intérieur. En lithothérapie, la lavande est traditionnellement reconnue pour ses propriétés relaxantes, favorisant la détente, l'équilibre émotionnel et la purification des énergies ambiantes. Ces bâtonnets conviennent parfaitement aux personnes cherchant à créer une atmosphère sereine lors de moments de repos.",
               "photo": "images/articles/batonnets-krishan-lavande-encens-mx5uf7j3coji.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/bJe28s2NI5Vzgf66hz2a81L",
+              "stripeProductId": "prod_VjbnAZOjI7Wndf",
+              "stripePriceId": "price_1Ui8aBLOfCA5mATurwaDmQWP",
+              "stripeLinkId": "plink_1Ui8aCLOfCA5mATugI5Zo7ch",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets KRISHAN lavande encens",
+              "stripeDesc": "Ces encens batônnets KRISHAN lavande diffusent un parfum floral délicat et apaisant dans votre intérieur. En lithothérapie, la lavande est traditionnellement reconnue pour ses propriétés relaxantes, favorisant la détente, l'équilibre émotionnel et la purification des énergies ambiantes. Ces bâtonnets conviennent parfaitement aux personnes cherchant à créer une atmosphère sereine lors de moments de repos.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

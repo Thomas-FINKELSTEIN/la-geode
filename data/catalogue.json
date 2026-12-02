@@ -36860,7 +36860,17 @@
               "description": "Ces batônnets d encens rose mystique diffusent un parfum envoûtant et délicat qui embaume délicatement votre intérieur. Traditionnellement associés au bien-être et à l apaisement des émotions, ils sont souvent utilisés pour purifier l atmosphère et créer une ambiance relaxante. Leur fragrance douce et fleurie convient parfaitement à toutes les pièces de la maison pour un moment de détente absolue.",
               "photo": "images/articles/batonnets-hem-rose-mystique-encens-mx5ttdk42v7u.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/00w9AU882cjX8ME7lD2a81B",
+              "stripeProductId": "prod_VjbWNfSzufpYGP",
+              "stripePriceId": "price_1Ui8JlLOfCA5mATuCndi857S",
+              "stripeLinkId": "plink_1Ui8JlLOfCA5mATuhXmAViDS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets HEM rose mystique encens",
+              "stripeDesc": "Ces batônnets d encens rose mystique diffusent un parfum envoûtant et délicat qui embaume délicatement votre intérieur. Traditionnellement associés au bien-être et à l apaisement des émotions, ils sont souvent utilisés pour purifier l atmosphère et créer une ambiance relaxante. Leur fragrance douce et fleurie convient parfaitement à toutes les pièces de la maison pour un moment de détente absolue.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

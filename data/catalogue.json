@@ -38133,7 +38133,17 @@
               "description": "Cet encens Tribal Soul Tarot Reading est un produit naturel aux notes parfumées et envoûtantes. Traditionnellement associé à la sérénité et à l'intuition, il est souvent utilisé pour favoriser la méditation et la clarté d'esprit. Son parfum apaisant en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/tribal-soul-tarot-reading-mx7u5w8kdvl2.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/4gM28s0FA83H9QIcFX2a82W",
+              "stripeProductId": "prod_Vk8CiyEiIUZgoh",
+              "stripePriceId": "price_1UidvyLOfCA5mATuQlwjYEUX",
+              "stripeLinkId": "plink_1UidvyLOfCA5mATufaSIiABm",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Tribal Soul Tarot Reading",
+              "stripeDesc": "Cet encens Tribal Soul Tarot Reading est un produit naturel aux notes parfumées et envoûtantes. Traditionnellement associé à la sérénité et à l'intuition, il est souvent utilisé pour favoriser la méditation et la clarté d'esprit. Son parfum apaisant en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

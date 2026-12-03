@@ -38057,7 +38057,17 @@
               "description": "Cet encens Ayurvedic Agarwood Masala incense offre un parfum boisé et chaleureux aux notes profondes et envoûtantes. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à la création d'une atmosphère propice à la relaxation. Son énergie relaxante en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/ayurvedic-agarwwood-masala-incense-mx7rqp08md55.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/cNi9AUaga1Fj3sk7lD2a82P",
+              "stripeProductId": "prod_Vk763jJLHTJOqt",
+              "stripePriceId": "price_1UicsFLOfCA5mATuhyUynk5s",
+              "stripeLinkId": "plink_1UicsGLOfCA5mATuJeSQ63dZ",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Agarwwood Masala incense",
+              "stripeDesc": "Cet encens Ayurvedic Agarwood Masala incense offre un parfum boisé et chaleureux aux notes profondes et envoûtantes. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à la création d'une atmosphère propice à la relaxation. Son énergie relaxante en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

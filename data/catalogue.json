@@ -37563,7 +37563,17 @@
               "description": "Cet encens Satya Sacred Lama diffuse une fragrance subtile et enveloppante qui invite à la relaxation. En lithothérapie et en aromathérapie, il est traditionnellement utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser la meditation. Son parfum chaleureux en fait un choix ideal pour creer un espace de bien-etre et de serenite au quotidien.",
               "photo": "images/articles/satya-sacred-lama-encens-mx7avihs8yut.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/eVq9AU1JE2Jn3skbBT2a82p",
+              "stripeProductId": "prod_VjzUReEM6Vz5aQ",
+              "stripePriceId": "price_1UiVV9LOfCA5mATuhzg5tweU",
+              "stripeLinkId": "plink_1UiVV9LOfCA5mATu26EqJoRv",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Sacred Lama encens",
+              "stripeDesc": "Cet encens Satya Sacred Lama diffuse une fragrance subtile et enveloppante qui invite à la relaxation. En lithothérapie et en aromathérapie, il est traditionnellement utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser la meditation. Son parfum chaleureux en fait un choix ideal pour creer un espace de bien-etre et de serenite au quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

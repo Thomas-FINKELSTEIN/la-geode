@@ -37468,7 +37468,17 @@
               "description": "Cet encens Satya 7 chakras diffuse un parfum envoûtant qui invite à la relaxation et à l'harmonie intérieure. Traditionnellement associé à l'alignement des centres énergétiques du corps, il est idéal pour purifier l'atmosphère et favoriser la méditation. Son utilisation quotidienne convient parfaitement pour instaurer une ambiance sereine et apaisante dans votre espace de vie.",
               "photo": "images/articles/satya-7-chakras-encens-mx7a9ldnynm4.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/8x2aEYcoiabPgf6eO52a82k",
+              "stripeProductId": "prod_VjzDIXwvMydr9f",
+              "stripePriceId": "price_1UiVEmLOfCA5mATuYr2nMQaM",
+              "stripeLinkId": "plink_1UiVEmLOfCA5mATuGOyl2bMn",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya 7 chakras encens",
+              "stripeDesc": "Cet encens Satya 7 chakras diffuse un parfum envoûtant qui invite à la relaxation et à l'harmonie intérieure. Traditionnellement associé à l'alignement des centres énergétiques du corps, il est idéal pour purifier l'atmosphère et favoriser la méditation. Son utilisation quotidienne convient parfaitement pour instaurer une ambiance sereine et apaisante dans votre espace de vie.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

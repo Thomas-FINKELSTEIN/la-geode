@@ -38038,7 +38038,17 @@
               "description": "Cet encens Copal Sandal est une composition traditionnelle aux senteurs boisées et résineuses. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère sereine et spirituelle. Il convient parfaitement aux rituels de méditation et aux moments de détente personnelle.",
               "photo": "images/articles/copal-sandal-encens-mx7remk57py7.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/28E9AUgEy0Bf6Ew21j2a82O",
+              "stripeProductId": "prod_Vk6wQ0fVbr2xki",
+              "stripePriceId": "price_1UicixLOfCA5mATuwcMW3nJa",
+              "stripeLinkId": "plink_1UicixLOfCA5mATuJnZvQlId",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Copal Sandal encens",
+              "stripeDesc": "Cet encens Copal Sandal est une composition traditionnelle aux senteurs boisées et résineuses. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère sereine et spirituelle. Il convient parfaitement aux rituels de méditation et aux moments de détente personnelle.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

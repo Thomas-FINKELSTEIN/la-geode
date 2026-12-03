@@ -37639,7 +37639,17 @@
               "description": "Cet encens Satya Prana se présente sous forme de bâtonnets aux effluves subtiles et envoûtantes. En lithothérapie, ces senteurs sont traditionnellement appréciées pour purifier l espace de vie, apaiser l esprit et favoriser une atmosphère de relaxation profonde. Cet encens convient parfaitement à ceux qui souhaitent créer une ambiance sereine lors de leurs moments de méditation ou de détente à la maison.",
               "photo": "images/articles/satya-prana-encens-mx7bbip4f31i.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/aFacN65ZU4Rv1kccFX2a82t",
+              "stripeProductId": "prod_VjzgL5Q69Awajx",
+              "stripePriceId": "price_1UiVhFLOfCA5mATuAHvm31wp",
+              "stripeLinkId": "plink_1UiVhFLOfCA5mATuX8z2Efeq",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Prana encens",
+              "stripeDesc": "Cet encens Satya Prana se présente sous forme de bâtonnets aux effluves subtiles et envoûtantes. En lithothérapie, ces senteurs sont traditionnellement appréciées pour purifier l espace de vie, apaiser l esprit et favoriser une atmosphère de relaxation profonde. Cet encens convient parfaitement à ceux qui souhaitent créer une ambiance sereine lors de leurs moments de méditation ou de détente à la maison.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

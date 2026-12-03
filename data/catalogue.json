@@ -37487,7 +37487,17 @@
               "description": "Cet encens Satya Rosemary diffuse un parfum boisé et herbacé qui invite à la détente. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification, à la clarté mentale et au renouveau énergétique. Son usage quotidien convient parfaitement pour assainir l'atmosphère et favoriser un bien-être profond.",
               "photo": "images/articles/satya-rosemary-encens-mx7ad184ogev.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/5kQeVe1JE97Lfb2axP2a82l",
+              "stripeProductId": "prod_VjzFTtG3HMLT8T",
+              "stripePriceId": "price_1UiVHNLOfCA5mATuae9DFwym",
+              "stripeLinkId": "plink_1UiVHNLOfCA5mATumjSbqFtc",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Rosemary encens",
+              "stripeDesc": "Cet encens Satya Rosemary diffuse un parfum boisé et herbacé qui invite à la détente. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification, à la clarté mentale et au renouveau énergétique. Son usage quotidien convient parfaitement pour assainir l'atmosphère et favoriser un bien-être profond.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

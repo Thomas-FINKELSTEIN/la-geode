@@ -37943,7 +37943,17 @@
               "description": "Cet encens ayurvedic Yoga Masala est une composition traditionnelle aux senteurs apaisantes et enrichissantes. En lithothérapie, il est souvent utilisé pour purifier l'air, favoriser la relaxation et stimuler la méditation. Il convient parfaitement aux personnes cherchant à créer une atmosphère sereine et propice au bien-être.",
               "photo": "images/articles/ayurvedic-yoga-masala-encens-mx7ofozyw0di.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/00wbJ22NIgAd7IA0Xf2a82J",
+              "stripeProductId": "prod_Vk5bEC8XZTZISm",
+              "stripePriceId": "price_1UibQWLOfCA5mATuZCALaolp",
+              "stripeLinkId": "plink_1UibQXLOfCA5mATuV4G7dQu6",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Yoga Masala encens",
+              "stripeDesc": "Cet encens ayurvedic Yoga Masala est une composition traditionnelle aux senteurs apaisantes et enrichissantes. En lithothérapie, il est souvent utilisé pour purifier l'air, favoriser la relaxation et stimuler la méditation. Il convient parfaitement aux personnes cherchant à créer une atmosphère sereine et propice au bien-être.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

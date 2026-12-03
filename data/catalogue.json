@@ -37753,7 +37753,17 @@
               "description": "Cet encens Fleur de Vie Gojy Berry diffuse une fragrance délicate et envoûtante dans votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la relaxation, à l'apaisement de l'esprit et à l'harmonie des émotions. Son parfum chaleureux et relaxant en fait un allié précieux pour un moment de bien-être au quotidien.",
               "photo": "images/articles/fleur-de-vie-gojy-berry-encens-mx7cj3d96ui8.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/fZucN69c6do16Ew21j2a82z",
+              "stripeProductId": "prod_Vk0E5EKeLckqpM",
+              "stripePriceId": "price_1UiWE1LOfCA5mATurhGVwZaA",
+              "stripeLinkId": "plink_1UiWE1LOfCA5mATuuUFHBfKH",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie Gojy Berry encens",
+              "stripeDesc": "Cet encens Fleur de Vie Gojy Berry diffuse une fragrance délicate et envoûtante dans votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la relaxation, à l'apaisement de l'esprit et à l'harmonie des émotions. Son parfum chaleureux et relaxant en fait un allié précieux pour un moment de bien-être au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

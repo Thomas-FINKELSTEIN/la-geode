@@ -37791,7 +37791,17 @@
               "description": "Cet encens Fleur de Vie White lotus diffuse une fumée parfumée et délicate aux notes florales subtiles. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'élévation vibratoire. Son parfum relaxant en fait un allié précieux pour la méditation et le bien-être au quotidien.",
               "photo": "images/articles/fleur-de-vie-white-lotus-encens-mx7cr502eu13.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/fZu4gAcoicjX6EwgWd2a82B",
+              "stripeProductId": "prod_Vk0K01IEgi9dZK",
+              "stripePriceId": "price_1UiWK3LOfCA5mATuFJuMBpsz",
+              "stripeLinkId": "plink_1UiWK4LOfCA5mATuHwaAwwev",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie White lotus encens",
+              "stripeDesc": "Cet encens Fleur de Vie White lotus diffuse une fumée parfumée et délicate aux notes florales subtiles. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'élévation vibratoire. Son parfum relaxant en fait un allié précieux pour la méditation et le bien-être au quotidien.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

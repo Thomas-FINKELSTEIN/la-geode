@@ -37905,7 +37905,17 @@
               "description": "Cet encens Vijayshree Golden 7 chakras est une composition parfumée traditionnelle. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une ambiance sereine. Il convient parfaitement pour méditer ou pour une utilisation quotidienne dans des rituels de bien-être.",
               "photo": "images/articles/vijayshree-golden-7-chakras-mx7nw0icrxeu.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/fZu5kE5ZU5Vz8MEbBT2a82H",
+              "stripeProductId": "prod_Vk5MXIOYVlrBNN",
+              "stripePriceId": "price_1UibBiLOfCA5mATu4mjSYQrY",
+              "stripeLinkId": "plink_1UibBiLOfCA5mATuUXfXv272",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Vijayshree Golden 7 chakras",
+              "stripeDesc": "Cet encens Vijayshree Golden 7 chakras est une composition parfumée traditionnelle. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une ambiance sereine. Il convient parfaitement pour méditer ou pour une utilisation quotidienne dans des rituels de bien-être.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

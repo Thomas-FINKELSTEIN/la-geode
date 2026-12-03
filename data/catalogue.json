@@ -37354,7 +37354,17 @@
               "description": "Cet encens Satya Pyramide diffuse un parfum délicat et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation profonde. Son agréable senteur en fait un allié précieux pour créer un espace de bien-être au quotidien.",
               "photo": "images/articles/encens-satya-pyramide-mx78th5vteyq.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/eVq6oIbke2Jn8MEaxP2a82c",
+              "stripeProductId": "prod_VjyYRPD55u0ea1",
+              "stripePriceId": "price_1UiUbSLOfCA5mATuTob2MiqR",
+              "stripeLinkId": "plink_1UiUbSLOfCA5mATu6TzHra5W",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens Satya Pyramide",
+              "stripeDesc": "Cet encens Satya Pyramide diffuse un parfum délicat et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation profonde. Son agréable senteur en fait un allié précieux pour créer un espace de bien-être au quotidien.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

@@ -37924,7 +37924,17 @@
               "description": "Ce Vijayshree Golden Nag Oliban est un produit traditionnel aux arômes riches et envoûtants. Il est souvent utilisé pour purifier l'air, créer une atmosphère sereine et favoriser la méditation. Il convient parfaitement aux amateurs de bien-être et aux adeptes de rituels spirituels.",
               "photo": "images/articles/vijayshree-golden-nag-oliban-mx7o4hcu1hlb.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/eVqcN69c683HbYQ9tL2a82I",
+              "stripeProductId": "prod_Vk5TQ18kUN61nD",
+              "stripePriceId": "price_1UibI4LOfCA5mATuZM4tKNz4",
+              "stripeLinkId": "plink_1UibI4LOfCA5mATujPSW9fkY",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Vijayshree Golden Nag Oliban",
+              "stripeDesc": "Ce Vijayshree Golden Nag Oliban est un produit traditionnel aux arômes riches et envoûtants. Il est souvent utilisé pour purifier l'air, créer une atmosphère sereine et favoriser la méditation. Il convient parfaitement aux amateurs de bien-être et aux adeptes de rituels spirituels.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

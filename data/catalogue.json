@@ -37620,7 +37620,17 @@
               "description": "Cet encens Satya Red Champa diffuse un parfum riche et boisé aux notes florales et orientales envoûtantes. En lithothérapie et en aromathérapie, il est traditionnellement utilise pour purifier l espace, apaiser l esprit et favoriser une profonde relaxation. Son ambiance chaleureuse en fait un choix ideal pour accompagner vos seances de meditation et creer un cocon de bien-etre chez vous.",
               "photo": "images/articles/satya-red-champa-encens-mx7b6cq5feon.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/cNi9AUfAu3Nr1kcaxP2a82s",
+              "stripeProductId": "prod_VjzcwQ9Ixz3DOV",
+              "stripePriceId": "price_1UiVdSLOfCA5mATuSX7YIeMh",
+              "stripeLinkId": "plink_1UiVdSLOfCA5mATuhu4z1Mk0",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Red Champa encens",
+              "stripeDesc": "Cet encens Satya Red Champa diffuse un parfum riche et boisé aux notes florales et orientales envoûtantes. En lithothérapie et en aromathérapie, il est traditionnellement utilise pour purifier l espace, apaiser l esprit et favoriser une profonde relaxation. Son ambiance chaleureuse en fait un choix ideal pour accompagner vos seances de meditation et creer un cocon de bien-etre chez vous.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

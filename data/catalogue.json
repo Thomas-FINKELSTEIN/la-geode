@@ -38000,7 +38000,17 @@
               "description": "Cet Ayurvedic Nag Champa Masala incense est une composition traditionnelle d'encens aux senteurs riches et enveloppantes. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation. Il convient parfaitement aux personnes cherchant à créer une atmosphère sereine et propice à la relaxation.",
               "photo": "images/articles/ayurvedic-nag-champa-masala-incense-mx7qxatk1xwb.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/4gM5kE882es59QIbBT2a82M",
+              "stripeProductId": "prod_Vk6jj5A08P8StN",
+              "stripePriceId": "price_1UicVzLOfCA5mATuhAVFv00a",
+              "stripeLinkId": "plink_1UicVzLOfCA5mATuutZlBCHj",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Nag Champa Masala incense",
+              "stripeDesc": "Cet Ayurvedic Nag Champa Masala incense est une composition traditionnelle d'encens aux senteurs riches et enveloppantes. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation. Il convient parfaitement aux personnes cherchant à créer une atmosphère sereine et propice à la relaxation.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

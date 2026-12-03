@@ -37658,7 +37658,17 @@
               "description": "Cet encens Satya Jasmine diffuse un parfum floral délicat et envoûtant qui embaume votre intérieur. Traditionnellement associé à la détente, il est souvent utilisé pour apaiser l'esprit, réduire le stress et favoriser un sommeil réparateur. Son ambiance chaleureuse en fait un choix idéal pour toutes vos séances de relaxation.",
               "photo": "images/articles/satya-jasmine-encens-mx7bdgmmhanz.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/4gM7sM2NI5Vz2og5dv2a82u",
+              "stripeProductId": "prod_VjzihBeyFz5Oph",
+              "stripePriceId": "price_1UiVihLOfCA5mATugic0GGHX",
+              "stripeLinkId": "plink_1UiVihLOfCA5mATul2qMVPkw",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Jasmine encens",
+              "stripeDesc": "Cet encens Satya Jasmine diffuse un parfum floral délicat et envoûtant qui embaume votre intérieur. Traditionnellement associé à la détente, il est souvent utilisé pour apaiser l'esprit, réduire le stress et favoriser un sommeil réparateur. Son ambiance chaleureuse en fait un choix idéal pour toutes vos séances de relaxation.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

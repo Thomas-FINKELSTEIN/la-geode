@@ -37886,7 +37886,17 @@
               "description": "Cet encens Vijayshree Nag Reiki Energy diffuse un parfum subtil et enveloppant pour créer une atmosphère propice à la détente. En lithothérapie, il est souvent utilisé pour harmoniser les énergies, libérer les tensions et favoriser un état de bien-être profond. Son doux sillage en fait un allié idéal pour accompagner la méditation, la relaxation et purifier votre intérieur au quotidien.",
               "photo": "images/articles/vijayshree-nag-reiki-energy-mx7nk85v9m30.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/14A3cw0FA3NraUM49r2a82G",
+              "stripeProductId": "prod_Vk5DeN26YaKbeJ",
+              "stripePriceId": "price_1Uib2vLOfCA5mATuSMjEwsLW",
+              "stripeLinkId": "plink_1Uib2vLOfCA5mATuOJsp3mAe",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Vijayshree Nag Reiki Energy",
+              "stripeDesc": "Cet encens Vijayshree Nag Reiki Energy diffuse un parfum subtil et enveloppant pour créer une atmosphère propice à la détente. En lithothérapie, il est souvent utilisé pour harmoniser les énergies, libérer les tensions et favoriser un état de bien-être profond. Son doux sillage en fait un allié idéal pour accompagner la méditation, la relaxation et purifier votre intérieur au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

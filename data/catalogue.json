@@ -37411,7 +37411,17 @@
               "description": "Cet encens Satya Spiritual aura diffuse un parfum envoûtant et chaleureux qui invite à la détente et au voyage intérieur. Traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'élévation vibratoire, il aide à créer une atmosphère propice au recueillement. Son usage quotidien convient particulièrement aux personnes en quête de sérénité et d'harmonie dans leur espace de vie.",
               "photo": "images/articles/satya-spiritual-aura-encens-mx7943a0j2qs.jpg",
               "prixBoutique": 2.5,
-              "stock": 12
+              "stock": 12,
+              "stripe": "https://buy.stripe.com/5kQ00kaga4Rv9QI49r2a82f",
+              "stripeProductId": "prod_VjygqG7U2oQSj1",
+              "stripePriceId": "price_1UiUjPLOfCA5mATu19OUOgyr",
+              "stripeLinkId": "plink_1UiUjQLOfCA5mATunUpM4eqe",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Spiritual aura encens",
+              "stripeDesc": "Cet encens Satya Spiritual aura diffuse un parfum envoûtant et chaleureux qui invite à la détente et au voyage intérieur. Traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'élévation vibratoire, il aide à créer une atmosphère propice au recueillement. Son usage quotidien convient particulièrement aux personnes en quête de sérénité et d'harmonie dans leur espace de vie.",
+              "stripeStock": 12,
+              "epuise": false
             }
           ]
         }

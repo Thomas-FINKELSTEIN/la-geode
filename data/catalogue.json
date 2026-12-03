@@ -37962,7 +37962,17 @@
               "description": "Ayurvedic Naturel Fresh , pour une atmosphère fraîche et légère pour une ambiance positive",
               "photo": "images/articles/ayurvedic-naturel-fresh-mx7onv5vfduz.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/00w9AUfAucjX3skeO52a82K",
+              "stripeProductId": "prod_Vk5lKXhXODuJhK",
+              "stripePriceId": "price_1UibZhLOfCA5mATuf7SQb5Gb",
+              "stripeLinkId": "plink_1UibZiLOfCA5mATuuMHz3GCS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Naturel Fresh",
+              "stripeDesc": "Ayurvedic Naturel Fresh , pour une atmosphère fraîche et légère pour une ambiance positive",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

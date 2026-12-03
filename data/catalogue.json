@@ -37430,7 +37430,17 @@
               "description": "Cet encens Satya Eastern tantra se présente sous la forme de bâtonnets parfumés aux notes envoutantes. Traditionnellement associe a la relaxation et a l'apaisement, il est souvent utilise pour creer une ambiance propice a la meditation et a la serenite. Son parfum chaleureux et relaxant en fait un choix ideal pour harmoniser l'atmosphere de votre interieur.",
               "photo": "images/articles/satya-eastern-tantra-encens-mx79jz6tx00s.jpg",
               "prixBoutique": 2.5,
-              "stock": 21
+              "stock": 21,
+              "stripe": "https://buy.stripe.com/14A6oIbke0Bf0g8axP2a82g",
+              "stripeProductId": "prod_VjytwWLuLBNosV",
+              "stripePriceId": "price_1UiUvYLOfCA5mATuWdfvLdB2",
+              "stripeLinkId": "plink_1UiUvZLOfCA5mATuMOB7W2fA",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Eastern tantra encens",
+              "stripeDesc": "Cet encens Satya Eastern tantra se présente sous la forme de bâtonnets parfumés aux notes envoutantes. Traditionnellement associe a la relaxation et a l'apaisement, il est souvent utilise pour creer une ambiance propice a la meditation et a la serenite. Son parfum chaleureux et relaxant en fait un choix ideal pour harmoniser l'atmosphere de votre interieur.",
+              "stripeStock": 21,
+              "epuise": false
             }
           ]
         }

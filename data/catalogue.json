@@ -38076,7 +38076,17 @@
               "description": "Cet Ayurvedic stress relief Masala incense est un encens traditionnel aux senteurs apaisantes. En lithothérapie, il est souvent utilisé pour réduire le stress et favoriser la relaxation. Il convient parfaitement aux personnes cherchant à créer une atmosphère sereine et propice à la méditation.",
               "photo": "images/articles/ayurvedic-stress-relief-masala-incense-mx7spkuyux9k.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/6oUcN62NI97L4wodK12a82T",
+              "stripeProductId": "prod_Vk7XhOlk8pnqr7",
+              "stripePriceId": "price_1UidIHLOfCA5mATuQlqqhqkD",
+              "stripeLinkId": "plink_1UidIHLOfCA5mATuyz4VOfp2",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic stress relief Masala incense",
+              "stripeDesc": "Cet Ayurvedic stress relief Masala incense est un encens traditionnel aux senteurs apaisantes. En lithothérapie, il est souvent utilisé pour réduire le stress et favoriser la relaxation. Il convient parfaitement aux personnes cherchant à créer une atmosphère sereine et propice à la méditation.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

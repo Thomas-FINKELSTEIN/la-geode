@@ -38019,7 +38019,17 @@
               "description": "Cet Ayurvedic Lavande Masala incense diffuse un parfum floral délicat et relaxant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la détente, à l'apaisement de l'esprit et à la purification des énergies. Sa fragrance douce et enveloppante en fait un allié précieux pour cultiver un environnement paisible au quotidien.",
               "photo": "images/articles/ayurvedic-lavande-masala-incense-mx7r7ngd6ve2.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/3cI9AU9c62JnaUM9tL2a82N",
+              "stripeProductId": "prod_Vk6r3tE7JhmT69",
+              "stripePriceId": "price_1UicdsLOfCA5mATuAPuASv1m",
+              "stripeLinkId": "plink_1UicdsLOfCA5mATuNAXwNoOH",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Lavande Masala incense",
+              "stripeDesc": "Cet Ayurvedic Lavande Masala incense diffuse un parfum floral délicat et relaxant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la détente, à l'apaisement de l'esprit et à la purification des énergies. Sa fragrance douce et enveloppante en fait un allié précieux pour cultiver un environnement paisible au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

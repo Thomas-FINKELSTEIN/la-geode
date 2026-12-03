@@ -37506,7 +37506,17 @@
               "description": "Cet encens Satya Spiritual healing se compose de bâtonnets parfumés aux notes douces et enveloppantes. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la détente. Son parfum subtil en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/satya-spiritual-healing-encens-mx7ap8412rcv.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/dRmaEYaga3NraUMeO52a82m",
+              "stripeProductId": "prod_VjzPguuyp4lpgk",
+              "stripePriceId": "price_1UiVQVLOfCA5mATuTYkeZrgm",
+              "stripeLinkId": "plink_1UiVQVLOfCA5mATuBrze2Tpv",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Spiritual healing encens",
+              "stripeDesc": "Cet encens Satya Spiritual healing se compose de bâtonnets parfumés aux notes douces et enveloppantes. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la détente. Son parfum subtil en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

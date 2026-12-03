@@ -37848,7 +37848,17 @@
               "description": "Cet encens Vijayshree Golden Nag Mantra se distingue par ses effluves riches et enveloppantes qui invitent à la relaxation. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'élévation des vibrations énergétiques. Son parfum chaleureux et envoûtant en fait un allié précieux pour les moments de méditation, de prière ou simplement pour instaurer une atmosphère sereine au quotidien.",
               "photo": "images/articles/vijayshree-golden-nag-mantra-encens-mx7mdaihqohv.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/9B6fZiaga1Fjgf6bBT2a82E",
+              "stripeProductId": "prod_Vk4fjc1hGCMrqE",
+              "stripePriceId": "price_1UiaWcLOfCA5mATuJoyxSuNF",
+              "stripeLinkId": "plink_1UiaWcLOfCA5mATuXrJ2TERC",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Vijayshree Golden Nag Mantra encens",
+              "stripeDesc": "Cet encens Vijayshree Golden Nag Mantra se distingue par ses effluves riches et enveloppantes qui invitent à la relaxation. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à l'élévation des vibrations énergétiques. Son parfum chaleureux et envoûtant en fait un allié précieux pour les moments de méditation, de prière ou simplement pour instaurer une atmosphère sereine au quotidien.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

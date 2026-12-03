@@ -37373,7 +37373,17 @@
               "description": "Cet encens Satya Ayurveda se présente sous la forme de bâtonnets parfumés aux notes naturelles et relaxantes. Traditionnellement associé à l'équilibre énergétique et à la purification, il est souvent utilisé pour instaurer une atmosphère de sérénité et de bien-être dans votre intérieur. Ce produit convient parfaitement aux personnes souhaitant favoriser la détente lors de leurs moments de méditation.",
               "photo": "images/articles/satya-ayurveda-encens-mx78v4aakwwi.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/bJe3cw73Y97Lfb235n2a82d",
+              "stripeProductId": "prod_VjyZqMJhleD3Kh",
+              "stripePriceId": "price_1UiUchLOfCA5mATurGx6xylx",
+              "stripeLinkId": "plink_1UiUchLOfCA5mATuMkqmOh0v",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Ayurveda encens",
+              "stripeDesc": "Cet encens Satya Ayurveda se présente sous la forme de bâtonnets parfumés aux notes naturelles et relaxantes. Traditionnellement associé à l'équilibre énergétique et à la purification, il est souvent utilisé pour instaurer une atmosphère de sérénité et de bien-être dans votre intérieur. Ce produit convient parfaitement aux personnes souhaitant favoriser la détente lors de leurs moments de méditation.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

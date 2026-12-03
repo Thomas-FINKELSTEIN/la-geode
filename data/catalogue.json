@@ -38057,7 +38057,17 @@
               "description": "Cet encens Ayurvedic Oudh Masala diffuse un parfum oriental intense et chaleureux qui invite à la détente. Traditionnellement associé à la purification et à l'apaisement de l'esprit, il est souvent utilisé pour instaurer une atmosphère propice à la méditation. Son arôme enveloppant en fait un choix idéal pour harmoniser son intérieur et retrouver un profond bien-être.",
               "photo": "images/articles/ayurvedic-oudh-masala-incense-mx7snjvs0922.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/fZueVedsmbfT8ME7lD2a82S",
+              "stripeProductId": "prod_Vk7V7jusbWE4Qc",
+              "stripePriceId": "price_1UidGsLOfCA5mATuVqFFgWkM",
+              "stripeLinkId": "plink_1UidGsLOfCA5mATuMHrgwUle",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Oudh Masala incense",
+              "stripeDesc": "Cet encens Ayurvedic Oudh Masala diffuse un parfum oriental intense et chaleureux qui invite à la détente. Traditionnellement associé à la purification et à l'apaisement de l'esprit, il est souvent utilisé pour instaurer une atmosphère propice à la méditation. Son arôme enveloppant en fait un choix idéal pour harmoniser son intérieur et retrouver un profond bien-être.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

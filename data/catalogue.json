@@ -37981,7 +37981,17 @@
               "description": "Cet encens Ayurvedic Jasmine Masala diffuse un parfum floral délicat et envoûtant qui invite à la détente. Traditionnellement associé à la relaxation et à l'apaisement de l'esprit, il est souvent utilisé pour créer une atmosphère propice au bien-être et à la méditation. Son arôme doux et chaleureux convient parfaitement pour purifier l'air ambiant et harmoniser son espace de vie au quotidien.",
               "photo": "images/articles/ayurvedic-jasmine-masala-incense-mx7owdqbf92v.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/28E28s2NI4RvaUM5dv2a82L",
+              "stripeProductId": "prod_Vk5pxWR6EqXWzV",
+              "stripePriceId": "price_1UibdQLOfCA5mATueQUGKzPx",
+              "stripeLinkId": "plink_1UibdRLOfCA5mATuCWkwjeZt",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Jasmine Masala incense",
+              "stripeDesc": "Cet encens Ayurvedic Jasmine Masala diffuse un parfum floral délicat et envoûtant qui invite à la détente. Traditionnellement associé à la relaxation et à l'apaisement de l'esprit, il est souvent utilisé pour créer une atmosphère propice au bien-être et à la méditation. Son arôme doux et chaleureux convient parfaitement pour purifier l'air ambiant et harmoniser son espace de vie au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

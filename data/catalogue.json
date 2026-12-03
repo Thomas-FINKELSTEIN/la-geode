@@ -37392,7 +37392,17 @@
               "description": "Cet encens Satya Aastha diffuse un parfum subtil et envoûtant qui invite immédiatement à la relaxation. En lithothérapie et en aromathérapie, il est souvent utilise pour purifier l'atmosphère, apaiser l'esprit et favoriser la meditation. Son usage quotidien convient parfaitement a tous ceux qui cherchent a creer une ambiance sereine et harmonieuse chez eux.",
               "photo": "images/articles/satya-aastha-encens-mx78xt0x44l6.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/aFa7sM1JEdo1bYQ0Xf2a82e",
+              "stripeProductId": "prod_VjybUlqeZn1UQj",
+              "stripePriceId": "price_1UiUehLOfCA5mATuZElx70k1",
+              "stripeLinkId": "plink_1UiUehLOfCA5mATug9MtmRvr",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Aastha encens",
+              "stripeDesc": "Cet encens Satya Aastha diffuse un parfum subtil et envoûtant qui invite immédiatement à la relaxation. En lithothérapie et en aromathérapie, il est souvent utilise pour purifier l'atmosphère, apaiser l'esprit et favoriser la meditation. Son usage quotidien convient parfaitement a tous ceux qui cherchent a creer une ambiance sereine et harmonieuse chez eux.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

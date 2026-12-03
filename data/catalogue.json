@@ -37715,7 +37715,17 @@
               "description": "Cet encens Satya Gold diffuse un parfum chaleureux et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser une ambiance propice à la méditation. Son agréable sillage en fait un choix idéal pour retrouver calme et sérénité au quotidien.",
               "photo": "images/articles/satya-gold-encens-mx7buiglu4qh.jpg",
               "prixBoutique": 2.5,
-              "stock": 20
+              "stock": 20,
+              "stripe": "https://buy.stripe.com/cNi6oIagafw98ME49r2a82x",
+              "stripeProductId": "prod_Vjzv6ttfYOB4M6",
+              "stripePriceId": "price_1UiVvULOfCA5mATuq6fJwJ3C",
+              "stripeLinkId": "plink_1UiVvVLOfCA5mATu4spCBzjA",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Gold encens",
+              "stripeDesc": "Cet encens Satya Gold diffuse un parfum chaleureux et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser une ambiance propice à la méditation. Son agréable sillage en fait un choix idéal pour retrouver calme et sérénité au quotidien.",
+              "stripeStock": 20,
+              "epuise": false
             }
           ]
         }

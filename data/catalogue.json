@@ -28861,25 +28861,6 @@
               "epuise": true
             },
             {
-              "id": "pendule-jaspe-arc-en-ciel-mtsr5xm714vp",
-              "nom": "Pendule jaspe arc en ciel",
-              "prix": 24.97,
-              "description": "Pendule jaspe arc en ciel 4 mm",
-              "photo": "images/articles/pendule-jaspe-arc-en-ciel-mtsr5xm7k2sc.jpg",
-              "prixBoutique": 23.9,
-              "stock": 1,
-              "stripeProductId": "prod_VDrYOpaUAWr8yr",
-              "stripeMode": "live",
-              "stripeNom": "Pendule jaspe arc en ciel",
-              "stripeDesc": "Pendule jaspe arc en ciel 4 mm",
-              "stripePriceId": "price_1UDPpDLOfCA5mATuZvUVt3EE",
-              "stripePrix": 24.97,
-              "stripeLinkId": "plink_1UDPpDLOfCA5mATunoQb7zw0",
-              "stripe": "https://buy.stripe.com/dRm7sM3RM3Nr7IA6hz2892n",
-              "stripeStock": 1,
-              "epuise": false
-            },
-            {
               "id": "pendule-jaspe-rouge-mttqp3pldow0",
               "nom": "Pendule jaspe rouge",
               "prix": 20.83,
@@ -31075,25 +31056,6 @@
               "stripeMode": "live",
               "stripeNom": "Calcite optique",
               "stripeDesc": "Cette calcite optique aux reflets cristallins est une pierre naturelle d'une grande pureté. En lithothérapie, elle est traditionnellement associée à la clarté d'esprit, à l'apaisement et au renforcement de la concentration. Son énergie lumineuse en fait un compagnon idéal pour harmoniser le corps et l'esprit au quotidien.",
-              "stripeStock": 1,
-              "epuise": false
-            },
-            {
-              "id": "fleur-de-lotus-mx4iimtyzih1",
-              "nom": "Fleur de lotus",
-              "prix": 48.33,
-              "description": "Cette fleur de lotus en cristal étincelant apporte une touche lumineuse et élégante à votre décoration. Elle symbolise la pureté, la sérénité et le renouveau, favorisant l'apaisement de l'esprit au quotidien. Elle convient parfaitement à tous ceux qui souhaitent cultiver une ambiance harmonieuse et zen dans leur intérieur.",
-              "photo": "images/articles/fleur-de-lotus-mx4iimty261y.jpg",
-              "prixBoutique": 46.5,
-              "stock": 1,
-              "stripe": "https://buy.stripe.com/5kQ5kE0FA5VzaUMeO52a80A",
-              "stripeProductId": "prod_VjGAjExwg389XG",
-              "stripePriceId": "price_1UhneMLOfCA5mATuMBYpMlb9",
-              "stripeLinkId": "plink_1UhneNLOfCA5mATuIPJILqr0",
-              "stripePrix": 48.33,
-              "stripeMode": "live",
-              "stripeNom": "Fleur de lotus",
-              "stripeDesc": "Cette fleur de lotus en cristal étincelant apporte une touche lumineuse et élégante à votre décoration. Elle symbolise la pureté, la sérénité et le renouveau, favorisant l'apaisement de l'esprit au quotidien. Elle convient parfaitement à tous ceux qui souhaitent cultiver une ambiance harmonieuse et zen dans leur intérieur.",
               "stripeStock": 1,
               "epuise": false
             }
@@ -38068,6 +38030,15 @@
               "stripeDesc": "Cet encens Ayurvedic Agarwood Masala incense offre un parfum boisé et chaleureux aux notes profondes et envoûtantes. En lithothérapie et aromathérapie, il est traditionnellement associé à la purification de l'esprit, à l'apaisement des émotions et à la création d'une atmosphère propice à la relaxation. Son énergie relaxante en fait un allié précieux pour le bien-être au quotidien.",
               "stripeStock": 8,
               "epuise": false
+            },
+            {
+              "id": "ayurvedic-safran-masala-incense-mx7sigpsox8f",
+              "nom": "Ayurvedic Safran Masala incense",
+              "prix": 2.85,
+              "description": "Cet Ayurvedic Safran Masala incense est un mélange d'épices et d'arômes traditionnels. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la relaxation. Il convient parfaitement aux moments de méditation ou pour créer une ambiance sereine à la maison.",
+              "photo": "images/articles/ayurvedic-safran-masala-incense-mx7sigpszeu8.jpg",
+              "prixBoutique": 2.5,
+              "stock": 5
             }
           ]
         }

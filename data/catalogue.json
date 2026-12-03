@@ -37810,7 +37810,17 @@
               "description": "Cet encens Fleur de Vie Yoga Leaf diffuse un parfum subtil et raffiné idéal pour accompagner vos séances de relaxation. Traditionnellement associé à la sérénité et à l'équilibre émotionnel, il est souvent utilisé pour purifier l'atmosphère et favoriser la méditation. Son énergie apaisante en fait un allié précieux pour cultiver un environnement harmonieux et paisible au quotidien.",
               "photo": "images/articles/fleur-de-vie-yoga-leaf-encens-mx7cszsy9r5y.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/aFa14o1JEgAd4woaxP2a82C",
+              "stripeProductId": "prod_Vk0MV1b4g5SEB6",
+              "stripePriceId": "price_1UiWLQLOfCA5mATuEkMNgX7n",
+              "stripeLinkId": "plink_1UiWLRLOfCA5mATuDL0lO8En",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie Yoga Leaf encens",
+              "stripeDesc": "Cet encens Fleur de Vie Yoga Leaf diffuse un parfum subtil et raffiné idéal pour accompagner vos séances de relaxation. Traditionnellement associé à la sérénité et à l'équilibre émotionnel, il est souvent utilisé pour purifier l'atmosphère et favoriser la méditation. Son énergie apaisante en fait un allié précieux pour cultiver un environnement harmonieux et paisible au quotidien.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

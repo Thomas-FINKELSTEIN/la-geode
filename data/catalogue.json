@@ -38038,7 +38038,17 @@
               "description": "Cet Ayurvedic Safran Masala incense est un mélange d'épices et d'arômes traditionnels. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la relaxation. Il convient parfaitement aux moments de méditation ou pour créer une ambiance sereine à la maison.",
               "photo": "images/articles/ayurvedic-safran-masala-incense-mx7sigpszeu8.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/3cI00k1JEes5gf69tL2a82R",
+              "stripeProductId": "prod_Vk7SdvbYqgsC4q",
+              "stripePriceId": "price_1UidDELOfCA5mATuE3GYoLSu",
+              "stripeLinkId": "plink_1UidDFLOfCA5mATuDvdPnbON",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Ayurvedic Safran Masala incense",
+              "stripeDesc": "Cet Ayurvedic Safran Masala incense est un mélange d'épices et d'arômes traditionnels. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la relaxation. Il convient parfaitement aux moments de méditation ou pour créer une ambiance sereine à la maison.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

@@ -37696,7 +37696,17 @@
               "description": "Cet encens Satya Lavande diffuse un parfum floral délicat et une atmosphère profondément relaxante. En lithothérapie et aromathérapie, il est traditionnellement associé à l'apaisement de l'esprit, à la réduction du stress et à la purification de l'énergie ambiante. Son odeur douce et enveloppante en fait un allié précieux pour instaurer le calme et favoriser la relaxation au quotidien.",
               "photo": "images/articles/satya-lavande-encens-mx7bkn4p6kmt.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/eVqcN6ewq83Hd2UdK12a82w",
+              "stripeProductId": "prod_VjznccrrqFZsBK",
+              "stripePriceId": "price_1UiVoKLOfCA5mATu08CQzdmg",
+              "stripeLinkId": "plink_1UiVoKLOfCA5mATuQIlpOfHo",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Lavande encens",
+              "stripeDesc": "Cet encens Satya Lavande diffuse un parfum floral délicat et une atmosphère profondément relaxante. En lithothérapie et aromathérapie, il est traditionnellement associé à l'apaisement de l'esprit, à la réduction du stress et à la purification de l'énergie ambiante. Son odeur douce et enveloppante en fait un allié précieux pour instaurer le calme et favoriser la relaxation au quotidien.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

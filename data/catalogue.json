@@ -37335,7 +37335,17 @@
               "description": "Cet encens Satya Mantra diffuse un parfum naturel et enveloppant pour créer une ambiance propice à la détente. Traditionnellement associe a la serenite et a l'apaisement, il est souvent utilise pour la meditation et l'equilibre interieur. Sa fragrance douce et chaleureuse en fait un choix ideal pour tous les moments de bien-etre au quotidien.",
               "photo": "images/articles/satya-mantra-encens-mx78m647pf5n.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/eVq00k5ZUfw98MEdK12a82b",
+              "stripeProductId": "prod_VjySVi4RubuinJ",
+              "stripePriceId": "price_1UiUVyLOfCA5mATu7lLBswoP",
+              "stripeLinkId": "plink_1UiUVyLOfCA5mATu1I6cKlpd",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Mantra encens",
+              "stripeDesc": "Cet encens Satya Mantra diffuse un parfum naturel et enveloppant pour créer une ambiance propice à la détente. Traditionnellement associe a la serenite et a l'apaisement, il est souvent utilise pour la meditation et l'equilibre interieur. Sa fragrance douce et chaleureuse en fait un choix ideal pour tous les moments de bien-etre au quotidien.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

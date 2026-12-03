@@ -37772,7 +37772,17 @@
               "description": "Cet encens Fleur de Vie Sacred Garden offre une fragrance délicate et une atmosphère propice à la détente. En aromathérapie et en lithothérapie, il est traditionnellement utilisé pour purifier l'esprit, apaiser les tensions et harmoniser l'énergie d'un lieu. Il convient parfaitement à toutes les personnes qui souhaitent instaurer une ambiance sereine et relaxante au quotidien.",
               "photo": "images/articles/fleur-de-vie-sacred-garden-encens-mx7ckyp05q8z.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/8x2aEY73Y83H2ogdK12a82A",
+              "stripeProductId": "prod_Vk0FxuDCrzMgWP",
+              "stripePriceId": "price_1UiWFRLOfCA5mATuW1xwCVHD",
+              "stripeLinkId": "plink_1UiWFRLOfCA5mATu7Gv7PjvP",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie Sacred Garden encens",
+              "stripeDesc": "Cet encens Fleur de Vie Sacred Garden offre une fragrance délicate et une atmosphère propice à la détente. En aromathérapie et en lithothérapie, il est traditionnellement utilisé pour purifier l'esprit, apaiser les tensions et harmoniser l'énergie d'un lieu. Il convient parfaitement à toutes les personnes qui souhaitent instaurer une ambiance sereine et relaxante au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

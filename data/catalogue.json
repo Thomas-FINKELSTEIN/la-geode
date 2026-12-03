@@ -37867,7 +37867,17 @@
               "description": "Cet encens Vijayshree Golden Nag Meditation est un mélange d'arômes traditionnels destiné à la méditation. En lithothérapie, il est souvent utilisé pour purifier l'atmosphère et favoriser la relaxation. Il convient parfaitement aux adeptes de la méditation et à ceux qui cherchent à créer une ambiance sereine.",
               "photo": "images/articles/vijayshree-golden-nag-meditation-encens-mx7mnfx6cpjf.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/9B69AU8821FjbYQdK12a82F",
+              "stripeProductId": "prod_Vk4n99BxwD4FUh",
+              "stripePriceId": "price_1Uiae8LOfCA5mATugZWVlTF0",
+              "stripeLinkId": "plink_1Uiae9LOfCA5mATumTLNX0LR",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Vijayshree Golden Nag Meditation encens",
+              "stripeDesc": "Cet encens Vijayshree Golden Nag Meditation est un mélange d'arômes traditionnels destiné à la méditation. En lithothérapie, il est souvent utilisé pour purifier l'atmosphère et favoriser la relaxation. Il convient parfaitement aux adeptes de la méditation et à ceux qui cherchent à créer une ambiance sereine.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

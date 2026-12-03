@@ -37582,7 +37582,17 @@
               "description": "Cet encens Satya Mystic Yoga diffuse un parfum subtil et envoûtant qui invite immédiatement à la relaxation. En lithothérapie et en aromathérapie, il est souvent utilise pour apaiser l'esprit, purifier l'atmosphere et favoriser la meditation. Son usage quotidien convient parfaitement a toutes les personnes cherchant a creer une ambiance sereine chez elles.",
               "photo": "images/articles/satya-mystic-yoga-encens-mx7axs6yr9o7.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/fZueVe2NIabP4wodK12a82q",
+              "stripeProductId": "prod_VjzVU0fyaDKh9b",
+              "stripePriceId": "price_1UiVWuLOfCA5mATuReveDZ6G",
+              "stripeLinkId": "plink_1UiVWuLOfCA5mATuEVxnrIYb",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Satya Mystic Yoga encens",
+              "stripeDesc": "Cet encens Satya Mystic Yoga diffuse un parfum subtil et envoûtant qui invite immédiatement à la relaxation. En lithothérapie et en aromathérapie, il est souvent utilise pour apaiser l'esprit, purifier l'atmosphere et favoriser la meditation. Son usage quotidien convient parfaitement a toutes les personnes cherchant a creer une ambiance sereine chez elles.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

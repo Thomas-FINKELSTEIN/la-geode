@@ -38589,7 +38589,17 @@
               "description": "Cet encens HEM Clou de Girofle dégage une senteur chaleureuse et épicée. En lithothérapie, il est traditionnellement utilisé pour purifier l'air et créer une atmosphère apaisante. Il convient parfaitement pour les moments de relaxation et de méditation.",
               "photo": "images/articles/hem-clou-de-girofle-encens-mx957ejgyewu.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/8x214o3RMcjX0g835n2a83s",
+              "stripeProductId": "prod_VkTQvAvbRnb051",
+              "stripePriceId": "price_1UiyU3LOfCA5mATuA95aXr5E",
+              "stripeLinkId": "plink_1UiyU3LOfCA5mATulJwndg44",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Clou de Girofle encens",
+              "stripeDesc": "Cet encens HEM Clou de Girofle dégage une senteur chaleureuse et épicée. En lithothérapie, il est traditionnellement utilisé pour purifier l'air et créer une atmosphère apaisante. Il convient parfaitement pour les moments de relaxation et de méditation.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

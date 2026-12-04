@@ -38722,7 +38722,17 @@
               "description": "Cet encens KRISHAN Ylang Ylang dégage une senteur douce et envoûtante. Traditionnellement utilisé pour apaiser l'esprit et favoriser la relaxation, il est idéal pour créer une atmosphère sereine. Il convient parfaitement pour des moments de méditation ou pour parfumer votre intérieur.",
               "photo": "images/articles/krishan-ylang-ylang-encens-mx95mqk6sako.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/7sY00k9c64Rvfb2axP2a83z",
+              "stripeProductId": "prod_VkTcoPaOyqhqVh",
+              "stripePriceId": "price_1UiyfaLOfCA5mATuWjUQa0qi",
+              "stripeLinkId": "plink_1UiyfaLOfCA5mATuYXGxIU8f",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Ylang Ylang encens",
+              "stripeDesc": "Cet encens KRISHAN Ylang Ylang dégage une senteur douce et envoûtante. Traditionnellement utilisé pour apaiser l'esprit et favoriser la relaxation, il est idéal pour créer une atmosphère sereine. Il convient parfaitement pour des moments de méditation ou pour parfumer votre intérieur.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

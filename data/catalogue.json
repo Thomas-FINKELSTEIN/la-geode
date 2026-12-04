@@ -38190,7 +38190,17 @@
               "description": "Ces batônnets d'encens Exotic Herbal se présentent dans un emballage naturel et élégant. En lithothérapie, cet encens est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser une ambiance relaxante et harmonieuse dans votre maison. Il convient parfaitement aux personnes souhaitant créer un espace de détente propice à la méditation et au bien-être intérieur.",
               "photo": "images/articles/batonnets-exotic-herbal-encens-mx8r56ck9uum.jpg",
               "prixBoutique": 4.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/7sYfZi2NI6ZDfb2eO52a82Z",
+              "stripeProductId": "prod_VkN5BZuCJ6vASE",
+              "stripePriceId": "price_1UisLKLOfCA5mATuEN5JMDhy",
+              "stripeLinkId": "plink_1UisLLLOfCA5mATuebPEY5Si",
+              "stripePrix": 4.91,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Exotic Herbal encens",
+              "stripeDesc": "Ces batônnets d'encens Exotic Herbal se présentent dans un emballage naturel et élégant. En lithothérapie, cet encens est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser une ambiance relaxante et harmonieuse dans votre maison. Il convient parfaitement aux personnes souhaitant créer un espace de détente propice à la méditation et au bien-être intérieur.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

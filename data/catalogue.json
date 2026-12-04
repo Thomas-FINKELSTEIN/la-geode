@@ -38380,7 +38380,17 @@
               "description": "Cet encens 7 pouvoirs propose un mélange d'arômes puissants et envoûtants qui parfume délicatement votre intérieur. En lithothérapie, il est traditionnellement utilisé pour purifier l'air ambiant, apaiser l'esprit et favoriser les séances de méditation. Il convient parfaitement aux personnes souhaitant créer une ambiance sereine et spirituelle dans leur espace de vie ou de travail.",
               "photo": "images/articles/7-pouvoirs-hrishan-encens-mx92onbhjopq.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/8x214ofAu97L4wobBT2a83c",
+              "stripeProductId": "prod_VkSI3ZqCc9Ouum",
+              "stripePriceId": "price_1UixNwLOfCA5mATudoVy3d4i",
+              "stripeLinkId": "plink_1UixNxLOfCA5mATuNH4MfPmL",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "7 pouvoirs HRISHAN encens",
+              "stripeDesc": "Cet encens 7 pouvoirs propose un mélange d'arômes puissants et envoûtants qui parfume délicatement votre intérieur. En lithothérapie, il est traditionnellement utilisé pour purifier l'air ambiant, apaiser l'esprit et favoriser les séances de méditation. Il convient parfaitement aux personnes souhaitant créer une ambiance sereine et spirituelle dans leur espace de vie ou de travail.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

@@ -38646,7 +38646,17 @@
               "description": "Cet encens KRISHAN Nag Champa diffuse un parfum envoûtant et chaleureux qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la détente. Son arôme doux et relaxant en fait un choix idéal pour accompagner vos moments de méditation ou de bien-être au quotidien.",
               "photo": "images/articles/krishan-nag-champa-encens-mx95ffmqzut3.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/6oU4gA88283H2og5dv2a83v",
+              "stripeProductId": "prod_VkTX1Jia7fxDyD",
+              "stripePriceId": "price_1Uiya9LOfCA5mATuBztzS10l",
+              "stripeLinkId": "plink_1Uiya9LOfCA5mATuazeJz2mu",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Nag Champa encens",
+              "stripeDesc": "Cet encens KRISHAN Nag Champa diffuse un parfum envoûtant et chaleureux qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la détente. Son arôme doux et relaxant en fait un choix idéal pour accompagner vos moments de méditation ou de bien-être au quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

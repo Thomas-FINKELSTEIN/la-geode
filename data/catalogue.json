@@ -38228,7 +38228,17 @@
               "description": "Cet encens Fleur de Vie Five Tibetan Rites se présente sous forme de bâtonnets artisanaux de qualité. En lithothérapie, il est réputé pour favoriser la méditation profonde, apaiser l esprit et harmoniser les énergies au sein de votre intérieur. Sa senteur douce et mystique est parfaite pour accompagner vos moments de détente et créer une ambiance sereine et propice au calme.",
               "photo": "images/articles/fleur-de-vie-five-tibetan-rites-encens-mx8rgsq6qm2d.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/dRm9AU4VQ1FjaUM9tL2a831",
+              "stripeProductId": "prod_VkNEtxhNz8NxHq",
+              "stripePriceId": "price_1UisTrLOfCA5mATujeQXoQVH",
+              "stripeLinkId": "plink_1UisTsLOfCA5mATu0Y2VysA0",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie Five Tibetan Rites encens",
+              "stripeDesc": "Cet encens Fleur de Vie Five Tibetan Rites se présente sous forme de bâtonnets artisanaux de qualité. En lithothérapie, il est réputé pour favoriser la méditation profonde, apaiser l esprit et harmoniser les énergies au sein de votre intérieur. Sa senteur douce et mystique est parfaite pour accompagner vos moments de détente et créer une ambiance sereine et propice au calme.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

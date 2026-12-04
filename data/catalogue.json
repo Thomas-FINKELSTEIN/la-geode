@@ -38608,7 +38608,17 @@
               "description": "Cet encens KRISHAN Cannabis diffuse une fragrance unique aux notes boisées et relaxantes. En lithothérapie et aromathérapie, il est traditionnellement associé à la détente profonde, au lâcher-prise et à la libération des tensions. Son parfum enveloppant en fait un choix idéal pour purifier l'atmosphère et instaurer une ambiance propice à la relaxation.",
               "photo": "images/articles/krishan-cannabis-encens-mx958y2s9vi5.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/8x2eVe4VQ1Fj4wo7lD2a83t",
+              "stripeProductId": "prod_VkTS05SPxD5PMi",
+              "stripePriceId": "price_1UiyVELOfCA5mATurQayxFSy",
+              "stripeLinkId": "plink_1UiyVELOfCA5mATuvjfNaVNC",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Cannabis encens",
+              "stripeDesc": "Cet encens KRISHAN Cannabis diffuse une fragrance unique aux notes boisées et relaxantes. En lithothérapie et aromathérapie, il est traditionnellement associé à la détente profonde, au lâcher-prise et à la libération des tensions. Son parfum enveloppant en fait un choix idéal pour purifier l'atmosphère et instaurer une ambiance propice à la relaxation.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

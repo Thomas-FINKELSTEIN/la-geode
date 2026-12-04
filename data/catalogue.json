@@ -38551,7 +38551,17 @@
               "description": "Cet encens HEM Come To Me diffuse un parfum captivant et chaleureux idéal pour créer une ambiance intime. En lithothérapie et en aromathérapie, il est traditionnellement associé à l'attraction amoureuse, au renforcement des liens et à l'ouverture du cœur. Son énergie envoûtante en fait un allié précieux pour cultiver l'amour et l'harmonie dans vos relations.",
               "photo": "images/articles/hem-come-to-me-encens-mx93kdcovxff.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/7sY28scoifw90g80Xf2a83l",
+              "stripeProductId": "prod_VkShMdcfsyYTqK",
+              "stripePriceId": "price_1UixleLOfCA5mATuFwSSx7i5",
+              "stripeLinkId": "plink_1UixlfLOfCA5mATu7qSqXdlS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Come To Me encens",
+              "stripeDesc": "Cet encens HEM Come To Me diffuse un parfum captivant et chaleureux idéal pour créer une ambiance intime. En lithothérapie et en aromathérapie, il est traditionnellement associé à l'attraction amoureuse, au renforcement des liens et à l'ouverture du cœur. Son énergie envoûtante en fait un allié précieux pour cultiver l'amour et l'harmonie dans vos relations.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

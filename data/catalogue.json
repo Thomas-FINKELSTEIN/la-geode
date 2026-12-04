@@ -38171,7 +38171,17 @@
               "description": "Cet encens batônnets Blue Nagchampa offre un parfum subtil et envoûtant qui invite immédiatement à la détente. Traditionnellement associé à la purification et à l'apaisement, il est idéal pour instaurer une atmosphère sereine lors des moments de relaxation. Son utilisation quotidienne convient parfaitement à toutes les personnes cherchant à harmoniser leur espace de vie.",
               "photo": "images/articles/batonnets-blue-nagchampa-encens-mx8ptm8s3f6j.jpg",
               "prixBoutique": 4.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/4gMfZi1JEes5gf6bBT2a82Y",
+              "stripeProductId": "prod_VkMUsCoxbXYxeY",
+              "stripePriceId": "price_1UirlMLOfCA5mATujpQFDtC0",
+              "stripeLinkId": "plink_1UirlMLOfCA5mATuqrD28kjj",
+              "stripePrix": 4.91,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Blue Nagchampa encens",
+              "stripeDesc": "Cet encens batônnets Blue Nagchampa offre un parfum subtil et envoûtant qui invite immédiatement à la détente. Traditionnellement associé à la purification et à l'apaisement, il est idéal pour instaurer une atmosphère sereine lors des moments de relaxation. Son utilisation quotidienne convient parfaitement à toutes les personnes cherchant à harmoniser leur espace de vie.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

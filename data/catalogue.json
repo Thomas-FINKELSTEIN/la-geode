@@ -38361,7 +38361,17 @@
               "description": "Cet encens HEM Oeil d'Horus se distingue par son packaging évocateur de l'Egypte ancienne. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère propice à la méditation et à la relaxation. Il convient parfaitement à ceux qui cherchent à harmoniser leur espace de vie ou de travail.",
               "photo": "images/articles/hem-oeil-d-horus-encens-mx92j26abpt7.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/bJecN6gEy6ZDd2U9tL2a83b",
+              "stripeProductId": "prod_VkSEns2D4w0eZx",
+              "stripePriceId": "price_1UixJbLOfCA5mATuyQIJECLz",
+              "stripeLinkId": "plink_1UixJcLOfCA5mATuOptdujOO",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Oeil d'Horus encens",
+              "stripeDesc": "Cet encens HEM Oeil d'Horus se distingue par son packaging évocateur de l'Egypte ancienne. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère propice à la méditation et à la relaxation. Il convient parfaitement à ceux qui cherchent à harmoniser leur espace de vie ou de travail.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

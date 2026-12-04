@@ -38418,7 +38418,17 @@
               "description": "Ces encens HEM Frankincense Myrrh présentent un emballage bleu élégant contenant des bâtonnets parfumés de qualité supérieure. En lithothérapie et en aromathérapie, ce mélange est traditionnellement utilisé pour purifier les lieux, favoriser la méditation profonde et apaiser l esprit. Ces bâtonnets conviennent parfaitement aux personnes souhaitant créer une atmosphère propice à la sérénité et à la relaxation.",
               "photo": "images/articles/hem-frankincense-myrrh-encens-mx92vbrjuwul.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/00wfZi1JEbfT1kc21j2a83e",
+              "stripeProductId": "prod_VkSNB0E7MfkTpM",
+              "stripePriceId": "price_1UixSqLOfCA5mATuo80CFQTo",
+              "stripeLinkId": "plink_1UixSqLOfCA5mATu2QIydeDf",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Hem Frankincense Myrrh encens",
+              "stripeDesc": "Ces encens HEM Frankincense Myrrh présentent un emballage bleu élégant contenant des bâtonnets parfumés de qualité supérieure. En lithothérapie et en aromathérapie, ce mélange est traditionnellement utilisé pour purifier les lieux, favoriser la méditation profonde et apaiser l esprit. Ces bâtonnets conviennent parfaitement aux personnes souhaitant créer une atmosphère propice à la sérénité et à la relaxation.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

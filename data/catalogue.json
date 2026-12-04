@@ -38684,7 +38684,17 @@
               "description": "Cet encens KRISHAN sun diffuse un parfum chaleureux et enivrant qui invite à la détente et au voyage. Traditionnellement associé à la joie de vivre et à l'optimisme, il est souvent utilisé pour purifier l'atmosphère et redynamiser l'énergie de la maison. Son ambiance lumineuse en fait un compagnon idéal pour créer un espace propice au bien-être.",
               "photo": "images/articles/krishan-sun-encens-mx95ivvfznvb.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/3cIdRafAu1Fj1kcdK12a83x",
+              "stripeProductId": "prod_VkTZo1tgbL94zV",
+              "stripePriceId": "price_1UiychLOfCA5mATuTJFKAVDD",
+              "stripeLinkId": "plink_1UiychLOfCA5mATuHY6SZidy",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN sun encens",
+              "stripeDesc": "Cet encens KRISHAN sun diffuse un parfum chaleureux et enivrant qui invite à la détente et au voyage. Traditionnellement associé à la joie de vivre et à l'optimisme, il est souvent utilisé pour purifier l'atmosphère et redynamiser l'énergie de la maison. Son ambiance lumineuse en fait un compagnon idéal pour créer un espace propice au bien-être.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

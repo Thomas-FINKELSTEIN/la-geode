@@ -38304,7 +38304,17 @@
               "description": "Ces encens batônnets Fleur de Vie Holy Smoke arborent un packaging élégant et mystérieux qui invite à la détente. Traditionnellement utilisés pour purifier les énergies ambiantes, ils favorisent une atmosphère propice au calme, à la méditation et à la relaxation spirituelle. Ce produit convient parfaitement aux personnes souhaitant créer un sanctuaire paisible et serein au sein de leur foyer.",
               "photo": "images/articles/batonnets-fleur-de-vie-holy-smoke-encens-mx8rvgabai7d.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/eVqcN6fAu0Bf1kceO52a835",
+              "stripeProductId": "prod_VkNP8ZaUY7ebLF",
+              "stripePriceId": "price_1UiseuLOfCA5mATul53yn2Pa",
+              "stripeLinkId": "plink_1UisevLOfCA5mATu5C5IYZnT",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Fleur de Vie Holy Smoke encens",
+              "stripeDesc": "Ces encens batônnets Fleur de Vie Holy Smoke arborent un packaging élégant et mystérieux qui invite à la détente. Traditionnellement utilisés pour purifier les énergies ambiantes, ils favorisent une atmosphère propice au calme, à la méditation et à la relaxation spirituelle. Ce produit convient parfaitement aux personnes souhaitant créer un sanctuaire paisible et serein au sein de leur foyer.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

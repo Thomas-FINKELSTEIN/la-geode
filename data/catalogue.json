@@ -38209,7 +38209,17 @@
               "description": "Ces encens batonnets Kira diffusent un parfum subtil et envoûtant qui embaume délicatement votre interieur. Traditionnellement associes a la relaxation et a l'apaisement, ils sont souvent utilises pour purifier l'atmosphere et liberer l'esprit des tensions accumulees. Leur douce fumee aromatique convient parfaitement a toutes les personnes desireuses de creer une ambiance zen et harmonieuse au quotidien.",
               "photo": "images/articles/batonnets-kira-encens-mx8radmud0ya.jpg",
               "prixBoutique": 4.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/dRm8wQbke2JnbYQ9tL2a830",
+              "stripeProductId": "prod_VkN92cCcKmkjM2",
+              "stripePriceId": "price_1UisPBLOfCA5mATu9ka5K6IV",
+              "stripeLinkId": "plink_1UisPBLOfCA5mATugz8fc5mM",
+              "stripePrix": 4.91,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Kira encens",
+              "stripeDesc": "Ces encens batonnets Kira diffusent un parfum subtil et envoûtant qui embaume délicatement votre interieur. Traditionnellement associes a la relaxation et a l'apaisement, ils sont souvent utilises pour purifier l'atmosphere et liberer l'esprit des tensions accumulees. Leur douce fumee aromatique convient parfaitement a toutes les personnes desireuses de creer une ambiance zen et harmonieuse au quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

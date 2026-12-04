@@ -38152,7 +38152,17 @@
               "description": "Cet encens batônnets Indian Sandalwood diffuse un parfum boisé, chaleureux et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la sérénité, à la relaxation profonde et à l'apaisement du mental. Son énergie douce en fait un allié précieux pour la méditation et pour créer un espace de bien-être.",
               "photo": "images/articles/batonnets-indian-sandalwood-encens-mx8pgjcz2hp4.jpg",
               "prixBoutique": 4.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/bJe5kEdsmabP0g85dv2a82X",
+              "stripeProductId": "prod_VkMKkAQwgs7MQI",
+              "stripePriceId": "price_1UirbaLOfCA5mATuDQgUK1ow",
+              "stripeLinkId": "plink_1UirbaLOfCA5mATuV1GTuehO",
+              "stripePrix": 4.91,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Indian Sandalwood encens",
+              "stripeDesc": "Cet encens batônnets Indian Sandalwood diffuse un parfum boisé, chaleureux et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la sérénité, à la relaxation profonde et à l'apaisement du mental. Son énergie douce en fait un allié précieux pour la méditation et pour créer un espace de bien-être.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

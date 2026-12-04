@@ -38342,7 +38342,17 @@
               "description": "Cet encens Statue KRISHAN offre un parfum délicat qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, favoriser la relaxation et apaiser l'esprit. Son utilisation quotidienne en fait un compagnon idéal pour créer une ambiance sereine et harmonieuse.",
               "photo": "images/articles/statue-krishan-encens-mx8srzz8vzu7.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/8x2eVe9c697L5As6hz2a837",
+              "stripeProductId": "prod_VkNp5wiaw8guyv",
+              "stripePriceId": "price_1Uit3ULOfCA5mATunG8DkRSw",
+              "stripeLinkId": "plink_1Uit3ULOfCA5mATuOIbyAF29",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Statue KRISHAN encens",
+              "stripeDesc": "Cet encens Statue KRISHAN offre un parfum délicat qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, favoriser la relaxation et apaiser l'esprit. Son utilisation quotidienne en fait un compagnon idéal pour créer une ambiance sereine et harmonieuse.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

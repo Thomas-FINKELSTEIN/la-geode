@@ -38532,7 +38532,17 @@
               "description": "Cet encens HEM Epices Indiennes diffuse un parfum chaleureux et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la détente. Son parfum réconfortant convient parfaitement pour créer une ambiance sereine et harmonieuse au quotidien.",
               "photo": "images/articles/hem-epices-indiennes-encens-mx93i1rb3srg.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/aFaeVe73Y1Fjd2U35n2a83k",
+              "stripeProductId": "prod_VkSfGKAzwHQiJV",
+              "stripePriceId": "price_1UixjyLOfCA5mATuUrzOFBaK",
+              "stripeLinkId": "plink_1UixjzLOfCA5mATupdda0uH7",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Epices Indiennes encens",
+              "stripeDesc": "Cet encens HEM Epices Indiennes diffuse un parfum chaleureux et envoûtant qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la détente. Son parfum réconfortant convient parfaitement pour créer une ambiance sereine et harmonieuse au quotidien.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

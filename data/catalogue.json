@@ -38399,7 +38399,17 @@
               "description": "Cet encens HEM Lavande Copal se présente sous forme de bâtonnets parfumés aux notes florales et boisées. En lithothérapie, cette fragrance est traditionnellement utilisée pour purifier les énergies, apaiser les tensions et instaurer une atmosphère de sérénité profonde. Il convient parfaitement aux personnes souhaitant favoriser la relaxation et harmoniser leur espace de vie quotidien.",
               "photo": "images/articles/hem-lavande-copal-encens-mx92ra29uidh.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/9B69AU1JEfw91kceO52a83d",
+              "stripeProductId": "prod_VkSKtxwlrlDlNE",
+              "stripePriceId": "price_1UixPmLOfCA5mATub16Uvu36",
+              "stripeLinkId": "plink_1UixPmLOfCA5mATupdTAbj2v",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Lavande Copal encens",
+              "stripeDesc": "Cet encens HEM Lavande Copal se présente sous forme de bâtonnets parfumés aux notes florales et boisées. En lithothérapie, cette fragrance est traditionnellement utilisée pour purifier les énergies, apaiser les tensions et instaurer une atmosphère de sérénité profonde. Il convient parfaitement aux personnes souhaitant favoriser la relaxation et harmoniser leur espace de vie quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

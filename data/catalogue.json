@@ -38513,7 +38513,17 @@
               "description": "Cet encens KRISHAN Lune est parfait pour créer une ambiance sereine et apaisante. Traditionnellement associé à la purification de l'air et à la détente, il est souvent utilisé pour favoriser la méditation et le bien-être. Il convient à tous ceux qui cherchent à instaurer une atmosphère calme et harmonieuse dans leur espace de vie.",
               "photo": "images/articles/krishan-lune-encens-mx93a8bivary.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/aFa7sMfAu4Rv7IAdK12a83j",
+              "stripeProductId": "prod_VkSZRiCRs4HJbl",
+              "stripePriceId": "price_1Uixe3LOfCA5mATuNjMIX8ZC",
+              "stripeLinkId": "plink_1Uixe4LOfCA5mATutqinOfQS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Lune encens",
+              "stripeDesc": "Cet encens KRISHAN Lune est parfait pour créer une ambiance sereine et apaisante. Traditionnellement associé à la purification de l'air et à la détente, il est souvent utilisé pour favoriser la méditation et le bien-être. Il convient à tous ceux qui cherchent à instaurer une atmosphère calme et harmonieuse dans leur espace de vie.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

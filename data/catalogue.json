@@ -38475,7 +38475,17 @@
               "description": "Cet encens KRISHAN Pomme Cannelle diffuse un parfum gourmand et chaleureux qui embaume délicatement votre intérieur. En lithothérapie, les senteurs fruitées et épicées sont souvent associées à la vitalité et à la création d'une atmosphère rassurante et conviviale. Il convient parfaitement à ceux qui souhaitent apporter une note de douceur et de confort à leurs moments de détente.",
               "photo": "images/articles/krishan-pomme-cannelle-encens-mx936zymcc68.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/5kQ14o0FAbfT7IAeO52a83h",
+              "stripeProductId": "prod_VkSWCGaRqmZhc0",
+              "stripePriceId": "price_1UixbYLOfCA5mATuip58Krrj",
+              "stripeLinkId": "plink_1UixbZLOfCA5mATunbzRxdAn",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Pomme Cannelle encens",
+              "stripeDesc": "Cet encens KRISHAN Pomme Cannelle diffuse un parfum gourmand et chaleureux qui embaume délicatement votre intérieur. En lithothérapie, les senteurs fruitées et épicées sont souvent associées à la vitalité et à la création d'une atmosphère rassurante et conviviale. Il convient parfaitement à ceux qui souhaitent apporter une note de douceur et de confort à leurs moments de détente.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

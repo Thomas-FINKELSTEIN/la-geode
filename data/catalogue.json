@@ -38247,7 +38247,17 @@
               "description": "Cet encens fleur de vie zen meditation diffuse un parfum subtil et raffiné qui invite instantanément à la détente. En lithotherapie, il est souvent utilise pour purifier l'atmosphere, apaiser les emotions et favoriser la serenite. Son utilisation reguliere en fait un allie ideal pour accompagner vos seances de meditation et creer une ambiance harmonieuse.",
               "photo": "images/articles/fleur-de-vie-zen-meditation-encens-mx8rkcym0i1q.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/00wfZicoibfT1kcgWd2a832",
+              "stripeProductId": "prod_VkNHZfrKsBQXPD",
+              "stripePriceId": "price_1UisWeLOfCA5mATugpnFA8Hy",
+              "stripeLinkId": "plink_1UisWeLOfCA5mATumUEdSotc",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie Zen Meditation encens",
+              "stripeDesc": "Cet encens fleur de vie zen meditation diffuse un parfum subtil et raffiné qui invite instantanément à la détente. En lithotherapie, il est souvent utilise pour purifier l'atmosphere, apaiser les emotions et favoriser la serenite. Son utilisation reguliere en fait un allie ideal pour accompagner vos seances de meditation et creer une ambiance harmonieuse.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

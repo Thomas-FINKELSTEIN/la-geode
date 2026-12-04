@@ -38456,7 +38456,17 @@
               "description": "Cet encens KRISHAN Reiki est connu pour son parfum apaisant et enveloppant. En lithothérapie, il est traditionnellement utilisé pour purifier l'air, favoriser la relaxation et harmoniser les énergies. Il convient parfaitement pour créer une atmosphère sereine et propice à la méditation ou au bien-être personnel.",
               "photo": "images/articles/krishan-reiki-encens-mx934n5tbmpz.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/9B67sM2NI0Bffb20Xf2a83g",
+              "stripeProductId": "prod_VkSUHrCIa7nU13",
+              "stripePriceId": "price_1UixZoLOfCA5mATuyQQ0urGT",
+              "stripeLinkId": "plink_1UixZpLOfCA5mATuNsaWdzvr",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Reiki encens",
+              "stripeDesc": "Cet encens KRISHAN Reiki est connu pour son parfum apaisant et enveloppant. En lithothérapie, il est traditionnellement utilisé pour purifier l'air, favoriser la relaxation et harmoniser les énergies. Il convient parfaitement pour créer une atmosphère sereine et propice à la méditation ou au bien-être personnel.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

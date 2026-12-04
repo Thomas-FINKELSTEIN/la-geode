@@ -38779,7 +38779,17 @@
               "description": "Cet encens HEM OM se présente sous la forme de bâtonnets parfumés aux notes spirituelles et enveloppantes. En lithothérapie, cette senteur est traditionnellement associée à la paix intérieure, au calme de l esprit et à la purification des énergies de votre lieu de vie. Il convient parfaitement aux personnes souhaitant instaurer une atmosphère sereine lors de leurs moments de méditation ou de relaxation.",
               "photo": "images/articles/hem-om-encens-mx97skkahxrv.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/eVq8wQ73YbfT4wo7lD2a83C",
+              "stripeProductId": "prod_VkUbZbS4chn522",
+              "stripePriceId": "price_1UizcJLOfCA5mATuEaqSxphD",
+              "stripeLinkId": "plink_1UizcKLOfCA5mATuI2Zo6MFc",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM OM encens",
+              "stripeDesc": "Cet encens HEM OM se présente sous la forme de bâtonnets parfumés aux notes spirituelles et enveloppantes. En lithothérapie, cette senteur est traditionnellement associée à la paix intérieure, au calme de l esprit et à la purification des énergies de votre lieu de vie. Il convient parfaitement aux personnes souhaitant instaurer une atmosphère sereine lors de leurs moments de méditation ou de relaxation.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

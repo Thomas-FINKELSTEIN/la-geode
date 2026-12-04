@@ -38266,7 +38266,17 @@
               "description": "Ces bâtonnets d'encens Fleur de Vie Tree of Life diffusent un parfum raffiné qui embaume délicatement votre intérieur. En lithothérapie, ils sont traditionnellement utilisés pour purifier l'atmosphère, favoriser la méditation et harmoniser l'énergie spirituelle de votre lieu de vie. Cette senteur apaisante convient parfaitement à ceux qui souhaitent créer une ambiance sereine et propice à la détente.",
               "photo": "images/articles/batonnets-fleur-de-vie-tree-of-life-ence-mx8royljzgiz.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/4gM00kfAu5Vz0g8dK12a833",
+              "stripeProductId": "prod_VkNKiUvsZ7Cerl",
+              "stripePriceId": "price_1Uisa0LOfCA5mATuOi51iwYa",
+              "stripeLinkId": "plink_1Uisa1LOfCA5mATuoCOT3g51",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Batônnets Fleur de Vie Tree of Life encens",
+              "stripeDesc": "Ces bâtonnets d'encens Fleur de Vie Tree of Life diffusent un parfum raffiné qui embaume délicatement votre intérieur. En lithothérapie, ils sont traditionnellement utilisés pour purifier l'atmosphère, favoriser la méditation et harmoniser l'énergie spirituelle de votre lieu de vie. Cette senteur apaisante convient parfaitement à ceux qui souhaitent créer une ambiance sereine et propice à la détente.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

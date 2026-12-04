@@ -38703,7 +38703,17 @@
               "description": "Cet encens HEM Feng-shui est conçu pour harmoniser les énergies de votre espace. En lithothérapie, il est utilisé pour purifier l'air, favoriser la concentration et créer une atmosphère sereine. Il convient parfaitement aux amateurs de bien-être et de décoration zen.",
               "photo": "images/articles/hem-feng-shui-encens-mx95ktqrl5y8.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/aFa00kdsmgAd3sk9tL2a83y",
+              "stripeProductId": "prod_VkTbiNIQIaNAMR",
+              "stripePriceId": "price_1UiyeALOfCA5mATuex7b5T2S",
+              "stripeLinkId": "plink_1UiyeALOfCA5mATurHOnrqD3",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Feng-shui encens",
+              "stripeDesc": "Cet encens HEM Feng-shui est conçu pour harmoniser les énergies de votre espace. En lithothérapie, il est utilisé pour purifier l'air, favoriser la concentration et créer une atmosphère sereine. Il convient parfaitement aux amateurs de bien-être et de décoration zen.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

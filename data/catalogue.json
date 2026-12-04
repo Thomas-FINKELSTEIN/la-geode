@@ -38627,7 +38627,17 @@
               "description": "Cet encens HEM Maha Saraswati diffuse une fragrance délicate et envoûtante dans toute la pièce. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation. Son parfum subtil en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/hem-maha-saraswati-encens-mx95cdkxdsrw.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/7sY4gA4VQ3Nrfb2bBT2a83u",
+              "stripeProductId": "prod_VkTUb6ugtbeZeg",
+              "stripePriceId": "price_1UiyXoLOfCA5mATuzpP4a6Vk",
+              "stripeLinkId": "plink_1UiyXpLOfCA5mATuCjdgMaEl",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Maha Saraswati encens",
+              "stripeDesc": "Cet encens HEM Maha Saraswati diffuse une fragrance délicate et envoûtante dans toute la pièce. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la méditation. Son parfum subtil en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

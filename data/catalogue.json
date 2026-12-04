@@ -38285,7 +38285,17 @@
               "description": "Cet encens Fleur de Vie Seed of Life se présente sous la forme de bâtonnets artisanaux présentés dans un élégant coffret noir. En lithothérapie et pratique spirituelle, son parfum est traditionnellement associé à l harmonisation des énergies, au calme intérieur et à la méditation profonde. Il convient parfaitement aux personnes souhaitant purifier leur espace tout en favorisant une atmosphère sereine et harmonieuse.",
               "photo": "images/articles/fleur-de-vie-seed-of-life-encens-mx8rsc1o7y2i.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/fZu9AU1JEes55As9tL2a834",
+              "stripeProductId": "prod_VkNNPrLs7CI6f1",
+              "stripePriceId": "price_1UisccLOfCA5mATusHRHIgqK",
+              "stripeLinkId": "plink_1UiscdLOfCA5mATuu14aUbwj",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Fleur de Vie Seed of Life encens",
+              "stripeDesc": "Cet encens Fleur de Vie Seed of Life se présente sous la forme de bâtonnets artisanaux présentés dans un élégant coffret noir. En lithothérapie et pratique spirituelle, son parfum est traditionnellement associé à l harmonisation des énergies, au calme intérieur et à la méditation profonde. Il convient parfaitement aux personnes souhaitant purifier leur espace tout en favorisant une atmosphère sereine et harmonieuse.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

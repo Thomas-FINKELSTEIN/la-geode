@@ -38760,7 +38760,17 @@
               "description": "Cet encens naturel est reconnu pour ses arômes purs et authentiques. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation. Il convient parfaitement à ceux qui cherchent à créer une atmosphère sereine et harmonieuse chez eux.",
               "photo": "images/articles/encens-krishan-naturel-mx95rxthl8cs.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/00w9AU73Y1Fj7IA35n2a83B",
+              "stripeProductId": "prod_VkTgwW3btLW7ul",
+              "stripePriceId": "price_1UiyjULOfCA5mATuo63VdjKu",
+              "stripeLinkId": "plink_1UiyjULOfCA5mATuQgOxsFrn",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens KRISHAN  naturel",
+              "stripeDesc": "Cet encens naturel est reconnu pour ses arômes purs et authentiques. En lithothérapie, il est souvent utilisé pour purifier l'air, apaiser l'esprit et favoriser la méditation. Il convient parfaitement à ceux qui cherchent à créer une atmosphère sereine et harmonieuse chez eux.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

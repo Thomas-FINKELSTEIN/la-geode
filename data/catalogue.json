@@ -38543,6 +38543,24 @@
               "stripeDesc": "Cet encens HEM Come To Me diffuse un parfum captivant et chaleureux idéal pour créer une ambiance intime. En lithothérapie et en aromathérapie, il est traditionnellement associé à l'attraction amoureuse, au renforcement des liens et à l'ouverture du cœur. Son énergie envoûtante en fait un allié précieux pour cultiver l'amour et l'harmonie dans vos relations.",
               "stripeStock": 11,
               "epuise": false
+            },
+            {
+              "id": "hem-bonne-chance-encens-mx951gm7nhas",
+              "nom": "HEM Bonne Chance encens",
+              "prix": 2.85,
+              "description": "Cet encens HEM Bonne Chance diffuse un parfum agréable qui invite à la détente et à l'optimisme. Traditionnellement associé à l'abondance et aux énergies positives, il est souvent utilisé pour attirer la chance et créer une ambiance chaleureuse. Son utilisation simple et quotidienne en fait un choix idéal pour purifier votre intérieur et favoriser le bien-être.",
+              "photo": "images/articles/hem-bonne-chance-encens-mx951gm7sqss.jpg",
+              "prixBoutique": 2.5,
+              "stock": 5
+            },
+            {
+              "id": "krishan-good-luck-encens-mx952nbu5qqx",
+              "nom": "KRISHAN Good Luck encens",
+              "prix": 2.85,
+              "description": "Cet encens KRISHAN Good Luck est reconnu pour son parfum enveloppant et ses propriétés bénéfiques. En lithothérapie, il est souvent utilisé pour attirer la chance et favoriser une ambiance positive. Il convient parfaitement pour des moments de relaxation ou des rituels de purification.",
+              "photo": "images/articles/krishan-good-luck-encens-mx952nbub9ab.jpg",
+              "prixBoutique": 2.5,
+              "stock": 3
             }
           ]
         }

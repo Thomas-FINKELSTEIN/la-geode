@@ -38494,7 +38494,17 @@
               "description": "Cet encens HEM Cedar diffuse une fumée parfumée et chaleureuse qui embaume délicatement votre intérieur. En lithothérapie, il est traditionnellement associé à la purification, à l'ancrage et à l'apaisement de l'esprit. Son parfum boisé et réconfortant convient parfaitement pour créer une ambiance relaxante lors de vos moments de détente.",
               "photo": "images/articles/hem-cedar-encens-mx938hy6ufz9.jpg",
               "prixBoutique": 2.5,
-              "stock": 1
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/bJe5kEewq5Vz1kc9tL2a83i",
+              "stripeProductId": "prod_VkSXxIYORY6qc9",
+              "stripePriceId": "price_1UixchLOfCA5mATuX9WBf6T9",
+              "stripeLinkId": "plink_1UixchLOfCA5mATuRbDgQ5tK",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Cedar encens",
+              "stripeDesc": "Cet encens HEM Cedar diffuse une fumée parfumée et chaleureuse qui embaume délicatement votre intérieur. En lithothérapie, il est traditionnellement associé à la purification, à l'ancrage et à l'apaisement de l'esprit. Son parfum boisé et réconfortant convient parfaitement pour créer une ambiance relaxante lors de vos moments de détente.",
+              "stripeStock": 1,
+              "epuise": false
             }
           ]
         }

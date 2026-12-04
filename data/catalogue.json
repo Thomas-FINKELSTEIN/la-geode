@@ -38551,7 +38551,17 @@
               "description": "Cet encens HEM Bonne Chance diffuse un parfum agréable qui invite à la détente et à l'optimisme. Traditionnellement associé à l'abondance et aux énergies positives, il est souvent utilisé pour attirer la chance et créer une ambiance chaleureuse. Son utilisation simple et quotidienne en fait un choix idéal pour purifier votre intérieur et favoriser le bien-être.",
               "photo": "images/articles/hem-bonne-chance-encens-mx951gm7sqss.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/eVq4gAagafw99QIfS92a83q",
+              "stripeProductId": "prod_VkTNxjWzH3Wll0",
+              "stripePriceId": "price_1UiyQRLOfCA5mATutwpHx2OC",
+              "stripeLinkId": "plink_1UiyQSLOfCA5mATuL6YDowyn",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Bonne Chance encens",
+              "stripeDesc": "Cet encens HEM Bonne Chance diffuse un parfum agréable qui invite à la détente et à l'optimisme. Traditionnellement associé à l'abondance et aux énergies positives, il est souvent utilisé pour attirer la chance et créer une ambiance chaleureuse. Son utilisation simple et quotidienne en fait un choix idéal pour purifier votre intérieur et favoriser le bien-être.",
+              "stripeStock": 5,
+              "epuise": false
             },
             {
               "id": "krishan-good-luck-encens-mx952nbu5qqx",
@@ -38560,7 +38570,17 @@
               "description": "Cet encens KRISHAN Good Luck est reconnu pour son parfum enveloppant et ses propriétés bénéfiques. En lithothérapie, il est souvent utilisé pour attirer la chance et favoriser une ambiance positive. Il convient parfaitement pour des moments de relaxation ou des rituels de purification.",
               "photo": "images/articles/krishan-good-luck-encens-mx952nbub9ab.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/aFabJ2aga4Rv4wo7lD2a83r",
+              "stripeProductId": "prod_VkTNGB4gFt8AZw",
+              "stripePriceId": "price_1UiyQSLOfCA5mATuhko2Qpmn",
+              "stripeLinkId": "plink_1UiyQSLOfCA5mATu8ar0IuGw",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Good Luck encens",
+              "stripeDesc": "Cet encens KRISHAN Good Luck est reconnu pour son parfum enveloppant et ses propriétés bénéfiques. En lithothérapie, il est souvent utilisé pour attirer la chance et favoriser une ambiance positive. Il convient parfaitement pour des moments de relaxation ou des rituels de purification.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

@@ -38817,7 +38817,17 @@
               "description": "Cet encens HEM Cleaning Power se présente sous forme de bâtonnets aux senteurs délicates et envoûtantes. En lithothérapie, il est traditionnellement utilisé pour assainir l'atmosphère, purifier les énergies ambiantes et favoriser une profonde sensation de bien-être. Sa fumée douce et purifiante convient parfaitement aux personnes souhaitant instaurer une ambiance calme et sereine chez elles.",
               "photo": "images/articles/hem-cleaning-power-encens-mxa4w4c679j2.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/5kQ4gAdsmdo14wogWd2a83E",
+              "stripeProductId": "prod_VkjXXi61brugku",
+              "stripePriceId": "price_1UjE4nLOfCA5mATuIO0AEfRW",
+              "stripeLinkId": "plink_1UjE4oLOfCA5mATuv67uRjS9",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Cleaning Power encens",
+              "stripeDesc": "Cet encens HEM Cleaning Power se présente sous forme de bâtonnets aux senteurs délicates et envoûtantes. En lithothérapie, il est traditionnellement utilisé pour assainir l'atmosphère, purifier les énergies ambiantes et favoriser une profonde sensation de bien-être. Sa fumée douce et purifiante convient parfaitement aux personnes souhaitant instaurer une ambiance calme et sereine chez elles.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

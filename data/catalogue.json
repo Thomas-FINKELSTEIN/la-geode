@@ -39539,7 +39539,17 @@
               "description": "Cet encens HEM Passion diffuse un parfum envoûtant et chaleureux qui crée une ambiance propice à la sensualité. En lithothérapie et en aromathérapie, il est souvent utilisé pour stimuler les énergies positives et libérer les émotions. Son sillage délicat en fait un allié idéal pour vos moments de détente et de bien-être au quotidien.",
               "photo": "images/articles/hem-passion-encens-mxakhonfagn2.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/cNi4gAbkeabP0g8axP2a90t",
+              "stripeProductId": "prod_VkqffeMJEaDgqf",
+              "stripePriceId": "price_1UjKyKLOfCA5mATu73VHJyPU",
+              "stripeLinkId": "plink_1UjKyKLOfCA5mATuAkcSKy7L",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Passion encens",
+              "stripeDesc": "Cet encens HEM Passion diffuse un parfum envoûtant et chaleureux qui crée une ambiance propice à la sensualité. En lithothérapie et en aromathérapie, il est souvent utilisé pour stimuler les énergies positives et libérer les émotions. Son sillage délicat en fait un allié idéal pour vos moments de détente et de bien-être au quotidien.",
+              "stripeStock": 7,
+              "epuise": false
             },
             {
               "id": "hem-lotus-encens-mxako0veklgu",
@@ -39548,7 +39558,17 @@
               "description": "Cet encens HEM Lotus diffuse un parfum doux et fleuri qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement associé à la relaxation, à la paix intérieure et à l'élévation spirituelle. Son énergie relaxante en fait un allié précieux pour la méditation et le bien-être quotidien.",
               "photo": "images/articles/hem-lotus-encens-mxako0veem2g.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/6oU4gAagabfT7IA6hz2a90u",
+              "stripeProductId": "prod_VkqfuOsne75c0l",
+              "stripePriceId": "price_1UjKyKLOfCA5mATuemRHQvFt",
+              "stripeLinkId": "plink_1UjKyKLOfCA5mATuQtAExijd",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Lotus encens",
+              "stripeDesc": "Cet encens HEM Lotus diffuse un parfum doux et fleuri qui embaume délicatement votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement associé à la relaxation, à la paix intérieure et à l'élévation spirituelle. Son énergie relaxante en fait un allié précieux pour la méditation et le bien-être quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

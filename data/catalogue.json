@@ -39520,7 +39520,17 @@
               "description": "Cet encens HEM Maman et Bébé diffuse un parfum doux et réconfortant qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour créer une ambiance apaisante, propice à la détente et au bien-être familial. Sa fragrance enveloppante en fait un choix idéal pour accompagner les moments de calme et de tendresse.",
               "photo": "images/articles/hem-maman-et-bebe-encens-mxakcgzlyrkr.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/bJecN62NI97L8ME7lD2a90s",
+              "stripeProductId": "prod_VkqWkPsxBaNU0b",
+              "stripePriceId": "price_1UjKpSLOfCA5mATuApj3oWT3",
+              "stripeLinkId": "plink_1UjKpTLOfCA5mATuWAcmT4b7",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Maman et Bébé encens",
+              "stripeDesc": "Cet encens HEM Maman et Bébé diffuse un parfum doux et réconfortant qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour créer une ambiance apaisante, propice à la détente et au bien-être familial. Sa fragrance enveloppante en fait un choix idéal pour accompagner les moments de calme et de tendresse.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

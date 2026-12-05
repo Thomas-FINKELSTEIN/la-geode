@@ -39596,7 +39596,17 @@
               "description": "Cet encens KRISHAN Lotus diffuse un parfum floral délicat et raffiné qui embaume délicatement votre intérieur. En lithothérapie, il est souvent utilisé pour apaiser l esprit, favoriser la détente et créer une atmosphère harmonieuse propice à la méditation. Son ambiance douce et relaxante en fait un accessoire idéal pour instaurer un quotidien serein et chaleureux.",
               "photo": "images/articles/krishan-lotus-encens-mxakr9a8vgpe.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/14A00kcoi3Nr3skgWd2a90w",
+              "stripeProductId": "prod_Vkqib2pfpYJzwU",
+              "stripePriceId": "price_1UjL0aLOfCA5mATuu7nm1tZZ",
+              "stripeLinkId": "plink_1UjL0aLOfCA5mATuwzxzKoQU",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Lotus encens",
+              "stripeDesc": "Cet encens KRISHAN Lotus diffuse un parfum floral délicat et raffiné qui embaume délicatement votre intérieur. En lithothérapie, il est souvent utilisé pour apaiser l esprit, favoriser la détente et créer une atmosphère harmonieuse propice à la méditation. Son ambiance douce et relaxante en fait un accessoire idéal pour instaurer un quotidien serein et chaleureux.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

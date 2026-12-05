@@ -39045,7 +39045,17 @@
               "description": "Cet encens HEM Indian musk diffuse un parfum chaleureux, boisé et délicieusement envoûtant. Traditionnellement associé à la purification de l'atmosphère et à l'apaisement de l'esprit, il est souvent utilisé pour favoriser une relaxation profonde. Son énergie chaleureuse en fait un allié précieux pour harmoniser votre intérieur et créer une ambiance sereine au quotidien.",
               "photo": "images/articles/hem-indian-musk-encens-mxa6goeddjw3.jpg",
               "prixBoutique": 2.5,
-              "stock": 9
+              "stock": 9,
+              "stripe": "https://buy.stripe.com/7sY7sM4VQbfTd2U49r2a83S",
+              "stripeProductId": "prod_VkkFFyKnA25VhG",
+              "stripePriceId": "price_1UjElNLOfCA5mATucxYvd1QO",
+              "stripeLinkId": "plink_1UjElOLOfCA5mATu3eSYALdY",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Hem Indian musk encens",
+              "stripeDesc": "Cet encens HEM Indian musk diffuse un parfum chaleureux, boisé et délicieusement envoûtant. Traditionnellement associé à la purification de l'atmosphère et à l'apaisement de l'esprit, il est souvent utilisé pour favoriser une relaxation profonde. Son énergie chaleureuse en fait un allié précieux pour harmoniser votre intérieur et créer une ambiance sereine au quotidien.",
+              "stripeStock": 9,
+              "epuise": false
             }
           ]
         }

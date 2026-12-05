@@ -39482,7 +39482,17 @@
               "description": "Cet encens HEM Jasmin diffuse une senteur florale douce et enivrante qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la relaxation, à la stimulation des émotions positives et à l'apaisement de l'esprit. Son parfum envoûtant en fait un allié précieux pour créer une atmosphère propice à la détente et au bien-être au quotidien.",
               "photo": "images/articles/hem-jasmin-encens-mxak7c8uokkv.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/cNi8wQdsm83H6EwaxP2a90q",
+              "stripeProductId": "prod_VkqSDE817iDE38",
+              "stripePriceId": "price_1UjKldLOfCA5mATu1n8mL5tN",
+              "stripeLinkId": "plink_1UjKldLOfCA5mATuMfip3wKx",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Jasmin encens",
+              "stripeDesc": "Cet encens HEM Jasmin diffuse une senteur florale douce et enivrante qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est traditionnellement associé à la relaxation, à la stimulation des émotions positives et à l'apaisement de l'esprit. Son parfum envoûtant en fait un allié précieux pour créer une atmosphère propice à la détente et au bien-être au quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

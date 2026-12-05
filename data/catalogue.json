@@ -38893,7 +38893,17 @@
               "description": "Cet encens KRISHAN Sandal se présente sous la forme de bâtonnets au parfum boisé et envoûtant. En lithothérapie et tradition ayurvédique, il est reconnu pour ses propriétés relaxantes qui aident à calmer l'esprit et à favoriser une méditation profonde. Il convient parfaitement aux personnes souhaitant créer une atmosphère chaleureuse, propice à la sérénité et à la relaxation dans leur maison.",
               "photo": "images/articles/krishan-sandal-encens-mxa60duuz12o.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/5kQ8wQ1JE97L9QIdK12a83K",
+              "stripeProductId": "prod_Vkk3TwzXZIUAhP",
+              "stripePriceId": "price_1UjEZBLOfCA5mATuP7IWmdZt",
+              "stripeLinkId": "plink_1UjEZBLOfCA5mATuT1Lwdg6g",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Sandal encens",
+              "stripeDesc": "Cet encens KRISHAN Sandal se présente sous la forme de bâtonnets au parfum boisé et envoûtant. En lithothérapie et tradition ayurvédique, il est reconnu pour ses propriétés relaxantes qui aident à calmer l'esprit et à favoriser une méditation profonde. Il convient parfaitement aux personnes souhaitant créer une atmosphère chaleureuse, propice à la sérénité et à la relaxation dans leur maison.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

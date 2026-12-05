@@ -38798,7 +38798,17 @@
               "description": "Cet encens HEM Ylang Ylang diffuse un parfum floral délicat et chaleureux aux notes envoûtantes. En aromathérapie, il est traditionnellement associé au bien-être, à la relaxation et à l'apaisement des émotions. Son utilisation convient parfaitement pour créer une atmosphère douce et harmonieuse au quotidien.",
               "photo": "images/articles/hem-ylang-ylang-encens-mxa4tnjn6hih.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/14A6oI2NI2Jn8ME0Xf2a83D",
+              "stripeProductId": "prod_VkjVr00KEw0pQ4",
+              "stripePriceId": "price_1UjE2pLOfCA5mATuvbg6a6ow",
+              "stripeLinkId": "plink_1UjE2qLOfCA5mATu9LlquW4G",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Ylang Ylang encens",
+              "stripeDesc": "Cet encens HEM Ylang Ylang diffuse un parfum floral délicat et chaleureux aux notes envoûtantes. En aromathérapie, il est traditionnellement associé au bien-être, à la relaxation et à l'apaisement des émotions. Son utilisation convient parfaitement pour créer une atmosphère douce et harmonieuse au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

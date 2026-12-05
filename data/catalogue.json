@@ -39653,7 +39653,17 @@
               "description": "Cet encens KRISHAN Musk diffuse un parfum envoûtant et chaleureux qui invite à la détente et au voyage. Traditionnellement associé à la sérénité et à l'apaisement, il est souvent utilisé pour purifier l'atmosphère et créer une ambiance propice à la relaxation. Son intensité douce en fait un choix idéal pour accompagner vos moments de bien-être au quotidien.",
               "photo": "images/articles/krishan-musk-encens-mxansu0yztmb.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/14AdRa73Y5VzbYQ0Xf2a90B",
+              "stripeProductId": "prod_Vks5mwSLZJ8M5y",
+              "stripePriceId": "price_1UjML4LOfCA5mATuPumcCcKp",
+              "stripeLinkId": "plink_1UjML4LOfCA5mATugy1JKrDU",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Musk encens",
+              "stripeDesc": "Cet encens KRISHAN Musk diffuse un parfum envoûtant et chaleureux qui invite à la détente et au voyage. Traditionnellement associé à la sérénité et à l'apaisement, il est souvent utilisé pour purifier l'atmosphère et créer une ambiance propice à la relaxation. Son intensité douce en fait un choix idéal pour accompagner vos moments de bien-être au quotidien.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

@@ -38836,7 +38836,17 @@
               "description": "Cet encens HEM Chocolat Orange diffuse un parfum gourmand et chaleureux qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est souvent utilisé pour apaiser l esprit, stimuler la bonne humeur et créer une atmosphère réconfortante. Son parfum sucré et enveloppant en fait un allié précieux pour les moments de détente et de bien-être au quotidien.",
               "photo": "images/articles/hem-chocolat-orange-encens-mxa4zcoskh2r.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/6oUfZifAu0Bf8ME49r2a83F",
+              "stripeProductId": "prod_VkjajwN3jH5LDG",
+              "stripePriceId": "price_1UjE7ALOfCA5mATu0iPiFIxv",
+              "stripeLinkId": "plink_1UjE7ALOfCA5mATukNqWckJd",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Chocolat Orange encens",
+              "stripeDesc": "Cet encens HEM Chocolat Orange diffuse un parfum gourmand et chaleureux qui embaume délicatement votre intérieur. En lithothérapie et aromathérapie, il est souvent utilisé pour apaiser l esprit, stimuler la bonne humeur et créer une atmosphère réconfortante. Son parfum sucré et enveloppant en fait un allié précieux pour les moments de détente et de bien-être au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

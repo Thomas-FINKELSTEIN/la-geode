@@ -39235,7 +39235,17 @@
               "description": "Cet encens HEM Harmony diffuse une fragrance subtile et enveloppante qui invite immédiatement à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à l'apaisement de l'esprit, à l'équilibre des émotions et à l'harmonisation de l'espace de vie. Son parfum délicat en fait un allié précieux pour accompagner vos moments de méditation, de relaxation ou pour créer une atmosphère paisible au quotidien.",
               "photo": "images/articles/hem-harmony-encens-mxaai8sq403e.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/4gMdRa73Yes5e6Y49r2a908",
+              "stripeProductId": "prod_Vkm5BPnx9EQOD6",
+              "stripePriceId": "price_1UjGX3LOfCA5mATur5TZvVuR",
+              "stripeLinkId": "plink_1UjGX3LOfCA5mATu6SShAUBz",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Harmony encens",
+              "stripeDesc": "Cet encens HEM Harmony diffuse une fragrance subtile et enveloppante qui invite immédiatement à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à l'apaisement de l'esprit, à l'équilibre des émotions et à l'harmonisation de l'espace de vie. Son parfum délicat en fait un allié précieux pour accompagner vos moments de méditation, de relaxation ou pour créer une atmosphère paisible au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

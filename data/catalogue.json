@@ -39292,7 +39292,17 @@
               "description": "Cet encens HEM Honey se présente sous la forme de bâtonnets parfumés au miel délicatement emballés. Il est traditionnellement reconnu pour apporter une sensation de douceur et de réconfort tout en purifiant agréablement votre intérieur. Ce produit convient parfaitement à ceux qui souhaitent créer une ambiance chaleureuse et paisible pour leurs moments de détente au quotidien.",
               "photo": "images/articles/hem-honey-encens-mxaanscq2b82.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/cNi8wQ3RMgAd3sk9tL2a90b",
+              "stripeProductId": "prod_Vkm9yrPVjLIvHQ",
+              "stripePriceId": "price_1UjGb6LOfCA5mATublS3TkA0",
+              "stripeLinkId": "plink_1UjGb6LOfCA5mATu4oUPRRMH",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Honey encens",
+              "stripeDesc": "Cet encens HEM Honey se présente sous la forme de bâtonnets parfumés au miel délicatement emballés. Il est traditionnellement reconnu pour apporter une sensation de douceur et de réconfort tout en purifiant agréablement votre intérieur. Ce produit convient parfaitement à ceux qui souhaitent créer une ambiance chaleureuse et paisible pour leurs moments de détente au quotidien.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

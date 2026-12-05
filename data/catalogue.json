@@ -38792,25 +38792,6 @@
               "epuise": false
             },
             {
-              "id": "krishan-sandal-encens-mxa60duu4z35",
-              "nom": "KRISHAN Sandal encens",
-              "prix": 2.85,
-              "description": "Cet encens KRISHAN Sandal se présente sous la forme de bâtonnets au parfum boisé et envoûtant. En lithothérapie et tradition ayurvédique, il est reconnu pour ses propriétés relaxantes qui aident à calmer l'esprit et à favoriser une méditation profonde. Il convient parfaitement aux personnes souhaitant créer une atmosphère chaleureuse, propice à la sérénité et à la relaxation dans leur maison.",
-              "photo": "images/articles/krishan-sandal-encens-mxa60duuz12o.jpg",
-              "prixBoutique": 2.5,
-              "stock": 2,
-              "stripe": "https://buy.stripe.com/5kQ8wQ1JE97L9QIdK12a83K",
-              "stripeProductId": "prod_Vkk3TwzXZIUAhP",
-              "stripePriceId": "price_1UjEZBLOfCA5mATuP7IWmdZt",
-              "stripeLinkId": "plink_1UjEZBLOfCA5mATuT1Lwdg6g",
-              "stripePrix": 2.85,
-              "stripeMode": "live",
-              "stripeNom": "KRISHAN Sandal encens",
-              "stripeDesc": "Cet encens KRISHAN Sandal se présente sous la forme de bâtonnets au parfum boisé et envoûtant. En lithothérapie et tradition ayurvédique, il est reconnu pour ses propriétés relaxantes qui aident à calmer l'esprit et à favoriser une méditation profonde. Il convient parfaitement aux personnes souhaitant créer une atmosphère chaleureuse, propice à la sérénité et à la relaxation dans leur maison.",
-              "stripeStock": 2,
-              "epuise": false
-            },
-            {
               "id": "hem-chandan-encens-mxa61wmu5oo4",
               "nom": "HEM Chandan encens",
               "prix": 2.85,
@@ -39246,6 +39227,15 @@
               "stripeDesc": "Cet encens KRISHAN Honey diffuse une senteur douce, chaleureuse et réconfortante qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et créer une atmosphère propice à la détente et au bien-être. Son parfum enveloppant en fait un choix idéal pour un moment de relaxation au quotidien.",
               "stripeStock": 6,
               "epuise": false
+            },
+            {
+              "id": "hem-harmony-encens-mxaai8splta2",
+              "nom": "HEM Harmony encens",
+              "prix": 2.85,
+              "description": "Cet encens HEM Harmony diffuse une fragrance subtile et enveloppante qui invite immédiatement à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à l'apaisement de l'esprit, à l'équilibre des émotions et à l'harmonisation de l'espace de vie. Son parfum délicat en fait un allié précieux pour accompagner vos moments de méditation, de relaxation ou pour créer une atmosphère paisible au quotidien.",
+              "photo": "images/articles/hem-harmony-encens-mxaai8sq403e.jpg",
+              "prixBoutique": 2.5,
+              "stock": 4
             }
           ]
         }

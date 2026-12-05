@@ -39254,7 +39254,17 @@
               "description": "Cet encens KRISHAN Call Clients diffuse un parfum captivant et favorise une atmosphère propice à la réussite. En lithothérapie et en aromathérapie, il est souvent utilise pour attirer les opportunites, stimuler l activite professionnelle et attirer l abondance. Son energie stimulante en fait un outil precieux pour dynamiser les activites de vente et les relations.",
               "photo": "images/articles/krishan-call-clients-encens-mxaakjbi8njo.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/4gMbJ21JEabP7IA7lD2a909",
+              "stripeProductId": "prod_Vkm6Q9n7g6Ya2k",
+              "stripePriceId": "price_1UjGYgLOfCA5mATu7ovuSa9P",
+              "stripeLinkId": "plink_1UjGYhLOfCA5mATuwYNHrlyp",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Call Clients encens",
+              "stripeDesc": "Cet encens KRISHAN Call Clients diffuse un parfum captivant et favorise une atmosphère propice à la réussite. En lithothérapie et en aromathérapie, il est souvent utilise pour attirer les opportunites, stimuler l activite professionnelle et attirer l abondance. Son energie stimulante en fait un outil precieux pour dynamiser les activites de vente et les relations.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

@@ -39007,7 +39007,17 @@
               "description": "Cet encens KRISHAN African Musk dégage un parfum boisé et envoûtant qui invite à la détente. En lithothérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la relaxation. Son arôme chaleureux en fait un allié précieux pour créer une ambiance sereine au quotidien.",
               "photo": "images/articles/krishan-african-musk-encens-mxa6bt2l555o.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/14A14o73YabP2og35n2a83Q",
+              "stripeProductId": "prod_VkkCEZcYeOeYGW",
+              "stripePriceId": "price_1UjEhtLOfCA5mATur5mT7wml",
+              "stripeLinkId": "plink_1UjEhuLOfCA5mATugZBGhMbT",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN African Musk encens",
+              "stripeDesc": "Cet encens KRISHAN African Musk dégage un parfum boisé et envoûtant qui invite à la détente. En lithothérapie, il est souvent utilisé pour purifier l'atmosphère, apaiser l'esprit et favoriser la relaxation. Son arôme chaleureux en fait un allié précieux pour créer une ambiance sereine au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

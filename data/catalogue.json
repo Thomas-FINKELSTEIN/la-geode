@@ -39710,7 +39710,17 @@
               "description": "Cet encens HEM contre la Jalousie se présente en bâtonnets parfumés aux notes envoutantes. Traditionnellement associé au bien-être et à la protection énergétique, il est souvent utilisé pour dissiper les énergies négatives et apaiser les tensions émotionnelles. Son utilisation quotidienne convient parfaitement à toutes les personnes souhaitant retrouver la sérénité et l'harmonie dans leur espace.",
               "photo": "images/articles/hem-contre-la-jalousie-encens-mxaoag0hrndk.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/eVq9AU0FA2Jnfb26hz2a90E",
+              "stripeProductId": "prod_VksILNiWcL7zzO",
+              "stripePriceId": "price_1UjMYLLOfCA5mATuPURaPYm7",
+              "stripeLinkId": "plink_1UjMYLLOfCA5mATuoCY5ImQX",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Hem contre la Jalousie encens",
+              "stripeDesc": "Cet encens HEM contre la Jalousie se présente en bâtonnets parfumés aux notes envoutantes. Traditionnellement associé au bien-être et à la protection énergétique, il est souvent utilisé pour dissiper les énergies négatives et apaiser les tensions émotionnelles. Son utilisation quotidienne convient parfaitement à toutes les personnes souhaitant retrouver la sérénité et l'harmonie dans leur espace.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

@@ -38950,7 +38950,17 @@
               "description": "Cet encens HEM Arruda diffuse un parfum envoûtant et authentique qui invite à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à la purification des espaces, à l'apaisement de l'esprit et au renforcement de l'énergie positive. Son arôme délicat en fait un allié précieux pour instaurer une atmosphère sereine au quotidien.",
               "photo": "images/articles/hem-arruda-encens-mxa66bbfspnp.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/28E00k73Yfw94wocFX2a83N",
+              "stripeProductId": "prod_Vkk7uO5o6LuB2F",
+              "stripePriceId": "price_1UjEdcLOfCA5mATuOdQY0giX",
+              "stripeLinkId": "plink_1UjEdcLOfCA5mATuv4Sj3Vy8",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Arruda encens",
+              "stripeDesc": "Cet encens HEM Arruda diffuse un parfum envoûtant et authentique qui invite à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à la purification des espaces, à l'apaisement de l'esprit et au renforcement de l'énergie positive. Son arôme délicat en fait un allié précieux pour instaurer une atmosphère sereine au quotidien.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

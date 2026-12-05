@@ -39824,7 +39824,17 @@
               "description": "Cet encens HEM N.SRA FATIMA diffuse une fragrance subtile et enveloppante pour purifier votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement associé à la paix spirituelle, à la dévotion et à l'apaisement de l'esprit. Son parfum délicat convient parfaitement pour accompagner les moments de prière, de méditation ou pour instaurer une atmosphère de sérénité chez soi.",
               "photo": "images/articles/hem-n-sra-fatima-encens-mxap5cddvkil.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/5kQ7sMdsm2Jn0g85dv2a90L",
+              "stripeProductId": "prod_Vkshq3aWrZjasC",
+              "stripePriceId": "price_1UjMveLOfCA5mATuq2pIhhmG",
+              "stripeLinkId": "plink_1UjMveLOfCA5mATurg8WriP7",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM N.SRA FATIMA encens",
+              "stripeDesc": "Cet encens HEM N.SRA FATIMA diffuse une fragrance subtile et enveloppante pour purifier votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement associé à la paix spirituelle, à la dévotion et à l'apaisement de l'esprit. Son parfum délicat convient parfaitement pour accompagner les moments de prière, de méditation ou pour instaurer une atmosphère de sérénité chez soi.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

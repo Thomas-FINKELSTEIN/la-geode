@@ -39767,7 +39767,17 @@
               "description": "Cet encens HEM Vierge Dechainee diffuse un parfum subtil et envoûtant idéal pour créer une atmosphere spirituelle et paisible. Traditionnellement associe a la priere, a la protection et a l'apaisement des coeurs, il aide a retrouver calme interieur et serenite. Ce produit convient parfaitement a toutes les personnes souhaitant purifier leur espace de vie et nourrir leur pratique meditative.",
               "photo": "images/articles/hem-vierge-dechainee-encens-mxaorzm62r1j.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/3cI28sgEy3Nr2ogcFX2a90H",
+              "stripeProductId": "prod_VksWmRmh96Natu",
+              "stripePriceId": "price_1UjMldLOfCA5mATuKR344Y8Z",
+              "stripeLinkId": "plink_1UjMldLOfCA5mATuwVFRHDPm",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Vierge Dechaînée encens",
+              "stripeDesc": "Cet encens HEM Vierge Dechainee diffuse un parfum subtil et envoûtant idéal pour créer une atmosphere spirituelle et paisible. Traditionnellement associe a la priere, a la protection et a l'apaisement des coeurs, il aide a retrouver calme interieur et serenite. Ce produit convient parfaitement a toutes les personnes souhaitant purifier leur espace de vie et nourrir leur pratique meditative.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

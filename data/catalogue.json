@@ -39368,7 +39368,17 @@
               "description": "Cet encens HEM Evening for two diffuse un parfum envoûtant qui crée une atmosphère chaleureuse et intime. Traditionnellement associé au bien-être et à la détente, il est souvent utilisé pour apaiser l'esprit et favoriser les moments de partage. Son parfum délicat en fait un choix idéal pour harmoniser votre intérieur et inviter à la relaxation.",
               "photo": "images/articles/hem-evening-for-two-encens-mxajb8nom3mw.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/eVq6oIcoies51kc21j2a90k",
+              "stripeProductId": "prod_Vkq3VnvNGbgLOA",
+              "stripePriceId": "price_1UjKNgLOfCA5mATud5knOTHv",
+              "stripeLinkId": "plink_1UjKNgLOfCA5mATuIsRbQSoF",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Evening for two encens",
+              "stripeDesc": "Cet encens HEM Evening for two diffuse un parfum envoûtant qui crée une atmosphère chaleureuse et intime. Traditionnellement associé au bien-être et à la détente, il est souvent utilisé pour apaiser l'esprit et favoriser les moments de partage. Son parfum délicat en fait un choix idéal pour harmoniser votre intérieur et inviter à la relaxation.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

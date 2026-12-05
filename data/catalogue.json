@@ -39064,7 +39064,17 @@
               "description": "Cet encens KRISHAN Drakkar se présente sous la forme de bâtonnets parfumés aux notes boisées et mystérieuses. Traditionnellement utilisé en lithothérapie pour purifier les énergies ambiantes et favoriser une atmosphère propice à la relaxation, il aide à instaurer une ambiance calme. Son parfum intense et caractéristique convient parfaitement aux personnes souhaitant instaurer un climat de sérénité chez elles.",
               "photo": "images/articles/krishan-drakkar-encens-mxa7m3j46306.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/00wdRa9c60Bf6EwgWd2a83T",
+              "stripeProductId": "prod_VkkmMU3TngXm6K",
+              "stripePriceId": "price_1UjFGfLOfCA5mATuWi7J8gMU",
+              "stripeLinkId": "plink_1UjFGfLOfCA5mATuIlFhCsQW",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Drakkar encens",
+              "stripeDesc": "Cet encens KRISHAN Drakkar se présente sous la forme de bâtonnets parfumés aux notes boisées et mystérieuses. Traditionnellement utilisé en lithothérapie pour purifier les énergies ambiantes et favoriser une atmosphère propice à la relaxation, il aide à instaurer une ambiance calme. Son parfum intense et caractéristique convient parfaitement aux personnes souhaitant instaurer un climat de sérénité chez elles.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

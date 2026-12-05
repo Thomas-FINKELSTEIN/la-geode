@@ -39235,7 +39235,17 @@
               "description": "Cet encens HEM Benediction offre un parfum délicat et une atmosphère propice à la sérénité. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'espace, apaiser l'esprit et favoriser la méditation. Son parfum envoûtant en fait un allié idéal pour créer un cocon de bien-être au quotidien.",
               "photo": "images/articles/hem-benediction-encens-mxa88bw99d9o.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/aFa8wQ5ZUdo14wo7lD2a844",
+              "stripeProductId": "prod_Vkl3Z9USvYocgc",
+              "stripePriceId": "price_1UjFXILOfCA5mATuWzqG7aIx",
+              "stripeLinkId": "plink_1UjFXILOfCA5mATufAHxZjBZ",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Benediction encens",
+              "stripeDesc": "Cet encens HEM Benediction offre un parfum délicat et une atmosphère propice à la sérénité. En lithothérapie et en aromathérapie, il est souvent utilisé pour purifier l'espace, apaiser l'esprit et favoriser la méditation. Son parfum envoûtant en fait un allié idéal pour créer un cocon de bien-être au quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

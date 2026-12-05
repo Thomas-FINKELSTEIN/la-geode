@@ -39805,7 +39805,17 @@
               "description": "Cet encens HEM Mon Ange Gardien diffuse un parfum délicat et enveloppant pour créer une ambiance sereine. En lithothérapie et aromathérapie, il est souvent utilisé pour apaiser l esprit, favoriser la relaxation et purifier l espace de vie. Sa douce fumée en fait un allié précieux pour un moment de bien être au quotidien.",
               "photo": "images/articles/hem-mon-ange-gardien-encens-mxap1lnp07ol.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/14A5kE9c60BfaUM9tL2a90J",
+              "stripeProductId": "prod_Vkse8cDzUlLJMw",
+              "stripePriceId": "price_1UjMsjLOfCA5mATu9foMW2PD",
+              "stripeLinkId": "plink_1UjMsjLOfCA5mATu2jUi8vIn",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Mon Ange Gardien encens",
+              "stripeDesc": "Cet encens HEM Mon Ange Gardien diffuse un parfum délicat et enveloppant pour créer une ambiance sereine. En lithothérapie et aromathérapie, il est souvent utilisé pour apaiser l esprit, favoriser la relaxation et purifier l espace de vie. Sa douce fumée en fait un allié précieux pour un moment de bien être au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

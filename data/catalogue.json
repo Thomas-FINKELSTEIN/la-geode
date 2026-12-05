@@ -39330,7 +39330,17 @@
               "description": "Cet encens KRISHAN Honey diffuse une senteur douce, chaleureuse et réconfortante qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et créer une atmosphère propice à la détente et au bien-être. Son parfum enveloppant en fait un choix idéal pour un moment de relaxation au quotidien.",
               "photo": "images/articles/krishan-honey-encens-mxa8gonj9f2o.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/14AbJ273YabPbYQgWd2a901",
+              "stripeProductId": "prod_Vkl9mIdcuyd690",
+              "stripePriceId": "price_1UjFdbLOfCA5mATuimAYO2SJ",
+              "stripeLinkId": "plink_1UjFdbLOfCA5mATutRRaVsee",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Honey encens",
+              "stripeDesc": "Cet encens KRISHAN Honey diffuse une senteur douce, chaleureuse et réconfortante qui embaume délicatement votre intérieur. En aromathérapie, il est souvent utilisé pour apaiser l'esprit, réduire le stress et créer une atmosphère propice à la détente et au bien-être. Son parfum enveloppant en fait un choix idéal pour un moment de relaxation au quotidien.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

@@ -39121,7 +39121,17 @@
               "description": "Cet encens KRISHAN Call Money diffuse un parfum captivant et une atmosphère propice aux intentions d'abondance. En lithothérapie et traditionnellement, il est souvent utilisé pour attirer la prospérité, stimuler la confiance et favoriser la réussite financière. Son énergie dynamique en fait un allié précieux pour soutenir vos projets et manifester vos ambitions.",
               "photo": "images/articles/krishan-call-money-encens-mxa7sus9yr5t.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/6oU9AUfAudo19QIcFX2a83W",
+              "stripeProductId": "prod_VkkrQpX4EDbjuH",
+              "stripePriceId": "price_1UjFLeLOfCA5mATuP8dOC8nx",
+              "stripeLinkId": "plink_1UjFLeLOfCA5mATuVRD3USOC",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Call Money encens",
+              "stripeDesc": "Cet encens KRISHAN Call Money diffuse un parfum captivant et une atmosphère propice aux intentions d'abondance. En lithothérapie et traditionnellement, il est souvent utilisé pour attirer la prospérité, stimuler la confiance et favoriser la réussite financière. Son énergie dynamique en fait un allié précieux pour soutenir vos projets et manifester vos ambitions.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

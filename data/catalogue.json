@@ -39026,7 +39026,17 @@
               "description": "Cet encens African Musk diffuse un parfum subtil et envoûtant qui invite à la détente et à l'évasion. Traditionnellement associé à l'apaisement de l'esprit et à l'harmonisation de l'atmosphère, il est souvent utilisé pour créer un espace propice à la relaxation et au bien-être. Sa senteur chaleureuse convient parfaitement à toutes les personnes qui souhaitent purifier leur intérieur et cultiver une ambiance sereine au quotidien.",
               "photo": "images/articles/hem-african-musk-encens-mxa6emjfo0uk.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/8x2aEYagaes59QIdK12a83R",
+              "stripeProductId": "prod_VkkE3NVRMAkvVb",
+              "stripePriceId": "price_1UjEjqLOfCA5mATuAYxQUUIz",
+              "stripeLinkId": "plink_1UjEjqLOfCA5mATufux421fO",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM African Musk encens",
+              "stripeDesc": "Cet encens African Musk diffuse un parfum subtil et envoûtant qui invite à la détente et à l'évasion. Traditionnellement associé à l'apaisement de l'esprit et à l'harmonisation de l'atmosphère, il est souvent utilisé pour créer un espace propice à la relaxation et au bien-être. Sa senteur chaleureuse convient parfaitement à toutes les personnes qui souhaitent purifier leur intérieur et cultiver une ambiance sereine au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

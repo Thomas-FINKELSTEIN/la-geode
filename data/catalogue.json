@@ -39615,7 +39615,17 @@
               "description": "Cet encens HEM Lotus diffuse un parfum floral délicat qui embaume votre intérieur. Traditionnellement associé à la sérénité et à la relaxation, il est souvent utilisé pour apaiser l'esprit et purifier l'atmosphère. Son ambiance douce et relaxante en fait un accessoire idéal pour vos moments de bien-être au quotidien.",
               "photo": "images/articles/hem-lotus-encens-mxakvbctqdbh.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/bJedRadsm0Bf3sk7lD2a90x",
+              "stripeProductId": "prod_VkqlwZ48txxgI1",
+              "stripePriceId": "price_1UjL3iLOfCA5mATu3C63mFZy",
+              "stripeLinkId": "plink_1UjL3iLOfCA5mATu5aMZiGYg",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Lotus encens",
+              "stripeDesc": "Cet encens HEM Lotus diffuse un parfum floral délicat qui embaume votre intérieur. Traditionnellement associé à la sérénité et à la relaxation, il est souvent utilisé pour apaiser l'esprit et purifier l'atmosphère. Son ambiance douce et relaxante en fait un accessoire idéal pour vos moments de bien-être au quotidien.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

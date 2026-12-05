@@ -39083,7 +39083,17 @@
               "description": "Cet encens HEM Money Drawing se présente sous la forme de bâtonnets parfumés aux notes boisées et délicates. Il est traditionnellement utilisé pour attirer les énergies d'abondance, favoriser la prospérité et stimuler la motivation dans vos projets. Il convient parfaitement à toute personne souhaitant créer une ambiance propice à la réussite et à l'ouverture de nouvelles opportunités.",
               "photo": "images/articles/hem-money-drawing-encens-mxa7pnsq0jba.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/eVq14o5ZUabP3sk0Xf2a83U",
+              "stripeProductId": "prod_VkkpCIq3kc2uLS",
+              "stripePriceId": "price_1UjFJRLOfCA5mATuRE3OhoJH",
+              "stripeLinkId": "plink_1UjFJRLOfCA5mATutnt2QOAv",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Money Drawing encens",
+              "stripeDesc": "Cet encens HEM Money Drawing se présente sous la forme de bâtonnets parfumés aux notes boisées et délicates. Il est traditionnellement utilisé pour attirer les énergies d'abondance, favoriser la prospérité et stimuler la motivation dans vos projets. Il convient parfaitement à toute personne souhaitant créer une ambiance propice à la réussite et à l'ouverture de nouvelles opportunités.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

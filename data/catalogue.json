@@ -39729,7 +39729,17 @@
               "description": "Cet encens HEM San Pedro diffuse un parfum envoûtant idéal pour créer une atmosphère propice au recueillement et à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à la purification de l'esprit, au bien-être et à l'élévation des énergies positives. Son usage quotidien convient parfaitement à toutes les personnes en quête de sérénité et d'harmonie dans leur espace de vie.",
               "photo": "images/articles/hem-san-pedro-encens-mxaollddkgdf.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/5kQ4gA3RMdo16Ew49r2a90F",
+              "stripeProductId": "prod_VksRLPi5HZKqQN",
+              "stripePriceId": "price_1UjMghLOfCA5mATuCZnIIKbs",
+              "stripeLinkId": "plink_1UjMghLOfCA5mATuMSlW68uX",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM San Pedro encens",
+              "stripeDesc": "Cet encens HEM San Pedro diffuse un parfum envoûtant idéal pour créer une atmosphère propice au recueillement et à la détente. En lithothérapie et en aromathérapie, il est traditionnellement associé à la purification de l'esprit, au bien-être et à l'élévation des énergies positives. Son usage quotidien convient parfaitement à toutes les personnes en quête de sérénité et d'harmonie dans leur espace de vie.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

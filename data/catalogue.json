@@ -39159,7 +39159,17 @@
               "description": "Cet encens HEM Call Clients est conçu pour attirer des énergies positives et favoriser les opportunités. En lithothérapie, il est souvent utilisé pour stimuler la confiance en soi et attirer la prospérité. Il convient parfaitement pour les rituels de purification et les moments de méditation.",
               "photo": "images/articles/hem-call-clients-encens-mxa7wggcsavg.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/14A7sM9c6cjX5As5dv2a83Y",
+              "stripeProductId": "prod_VkkuxSvipMFrWP",
+              "stripePriceId": "price_1UjFOLLOfCA5mATuDQARi0yQ",
+              "stripeLinkId": "plink_1UjFOMLOfCA5mATuc9pIDVcB",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Call Clients encens",
+              "stripeDesc": "Cet encens HEM Call Clients est conçu pour attirer des énergies positives et favoriser les opportunités. En lithothérapie, il est souvent utilisé pour stimuler la confiance en soi et attirer la prospérité. Il convient parfaitement pour les rituels de purification et les moments de méditation.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

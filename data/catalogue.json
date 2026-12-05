@@ -39463,7 +39463,17 @@
               "description": "Cet encens krishan kAAMA SUTRA diffuse une fragrance délicate et envoûtante dans toute la pièce. En lithothérapie et en aromathérapie, il est souvent utilisé pour stimuler les sens, créer une atmosphère sensuelle et favoriser le lâcher-prise. Son énergie chaleureuse en fait un choix idéal pour les moments de détente à deux ou pour cultiver une ambiance intime et harmonieuse.",
               "photo": "images/articles/krishan-kaama-sutra-encens-mxak3h9yzotx.jpg",
               "prixBoutique": 2.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/3cI4gAgEy3Nrfb2bBT2a90p",
+              "stripeProductId": "prod_VkqPDyWOuoRdp1",
+              "stripePriceId": "price_1UjKimLOfCA5mATuoP67QNsL",
+              "stripeLinkId": "plink_1UjKinLOfCA5mATuHIiI02Dw",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Krishan kAAMA SUTRA encens",
+              "stripeDesc": "Cet encens krishan kAAMA SUTRA diffuse une fragrance délicate et envoûtante dans toute la pièce. En lithothérapie et en aromathérapie, il est souvent utilisé pour stimuler les sens, créer une atmosphère sensuelle et favoriser le lâcher-prise. Son énergie chaleureuse en fait un choix idéal pour les moments de détente à deux ou pour cultiver une ambiance intime et harmonieuse.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         }

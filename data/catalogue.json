@@ -39311,7 +39311,17 @@
               "description": "Cet encens KRISHAN Stress Relief diffuse un parfum délicat et enveloppant pour créer une atmosphère propice au calme. Traditionnellement utilisé pour apaiser l'esprit, relâcher les tensions et retrouver un équilibre émotionnel profond. Son parfum relaxant en fait un allié précieux pour instaurer une ambiance sereine et propice à la détente à la maison.",
               "photo": "images/articles/krishan-stress-relief-encens-mxa8enf89zxu.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/eVq8wQaga1Fj1kcbBT2a900",
+              "stripeProductId": "prod_Vkl8r71oUmPvYi",
+              "stripePriceId": "price_1UjFc2LOfCA5mATulQj7Qpkr",
+              "stripeLinkId": "plink_1UjFc3LOfCA5mATuBoeTaszL",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Stress Relief encens",
+              "stripeDesc": "Cet encens KRISHAN Stress Relief diffuse un parfum délicat et enveloppant pour créer une atmosphère propice au calme. Traditionnellement utilisé pour apaiser l'esprit, relâcher les tensions et retrouver un équilibre émotionnel profond. Son parfum relaxant en fait un allié précieux pour instaurer une ambiance sereine et propice à la détente à la maison.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

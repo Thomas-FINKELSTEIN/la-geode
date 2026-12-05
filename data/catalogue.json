@@ -38874,7 +38874,17 @@
               "description": "Ces encens KRISHAN Baume du Tigre diffusent un parfum boisé et énergisant qui purifie l'atmosphère de votre intérieur. En lithothérapie et aromathérapie, ils sont souvent utilisés pour stimuler la vitalité, chasser la fatigue et apaiser l'esprit. Leur énergie stimulante en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/krishan-baume-du-tigre-encens-mxa5y5oyim66.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/28E9AU73YbfTaUMaxP2a83J",
+              "stripeProductId": "prod_Vkk1hDys9UPUd6",
+              "stripePriceId": "price_1UjEXTLOfCA5mATuvZz1mV91",
+              "stripeLinkId": "plink_1UjEXTLOfCA5mATu8p6gUJJD",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Baume du Tigre encens",
+              "stripeDesc": "Ces encens KRISHAN Baume du Tigre diffusent un parfum boisé et énergisant qui purifie l'atmosphère de votre intérieur. En lithothérapie et aromathérapie, ils sont souvent utilisés pour stimuler la vitalité, chasser la fatigue et apaiser l'esprit. Leur énergie stimulante en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

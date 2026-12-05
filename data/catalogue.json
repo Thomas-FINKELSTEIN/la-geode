@@ -39216,7 +39216,17 @@
               "description": "Cet encens KRISHAN Gold Rain se présente dans son coffret élégant aux tons dorés invitant à la relaxation. Il est traditionnellement associé à l'attraction de la prospérité et à l'harmonie des énergies au sein de votre foyer. Ce parfum est parfait pour ceux qui souhaitent instaurer une ambiance propice à l'abondance et au bien-être spirituel lors de leurs moments de méditation.",
               "photo": "images/articles/krishan-gold-rain-encens-mxa85v382rju.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/eVq28sfAues55As5dv2a843",
+              "stripeProductId": "prod_Vkl1CNPOprRsW0",
+              "stripePriceId": "price_1UjFVTLOfCA5mATunaIF1Hf5",
+              "stripeLinkId": "plink_1UjFVULOfCA5mATu79fWQVOe",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Gold Rain encens",
+              "stripeDesc": "Cet encens KRISHAN Gold Rain se présente dans son coffret élégant aux tons dorés invitant à la relaxation. Il est traditionnellement associé à l'attraction de la prospérité et à l'harmonie des énergies au sein de votre foyer. Ce parfum est parfait pour ceux qui souhaitent instaurer une ambiance propice à l'abondance et au bien-être spirituel lors de leurs moments de méditation.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

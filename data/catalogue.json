@@ -39273,7 +39273,17 @@
               "description": "Cet encens HEM Maha Laxmi diffuse une fragrance douce et enivrante qui invite à la relaxation. En lithothÃ©rapie, il est traditionnellement utilisÃ© pour purifier l'atmosphÃ¨re, attirer l'abondance et favoriser l'Ã©quilibre Ã©motionnel. Son parfum envoÃ»tant en fait un compagnon idÃ©al pour vos rituels de bien-Ãªtre et de mÃ©ditation.",
               "photo": "images/articles/hem-maha-laxmi-encens-mxa8bq664v8l.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/3cI3cwbke3NraUMfS92a846",
+              "stripeProductId": "prod_Vkl6lpbeUFMva6",
+              "stripePriceId": "price_1UjFZqLOfCA5mATuVWqZgpUg",
+              "stripeLinkId": "plink_1UjFZqLOfCA5mATuAiZmLpEU",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Maha Laxmi encens",
+              "stripeDesc": "Cet encens HEM Maha Laxmi diffuse une fragrance douce et enivrante qui invite à la relaxation. En lithothÃ©rapie, il est traditionnellement utilisÃ© pour purifier l'atmosphÃ¨re, attirer l'abondance et favoriser l'Ã©quilibre Ã©motionnel. Son parfum envoÃ»tant en fait un compagnon idÃ©al pour vos rituels de bien-Ãªtre et de mÃ©ditation.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

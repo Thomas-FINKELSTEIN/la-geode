@@ -39406,7 +39406,17 @@
               "description": "Cet encens KRISHAN Against Jealousy dégage un parfum subtil et envoûtant pour purifier votre intérieur. Traditionnellement associé à la protection émotionnelle, il est souvent utilisé pour apaiser l'esprit et éloigner les ondes négatives. Sa douce fumée en fait un allié précieux pour retrouver la sérénité au quotidien.",
               "photo": "images/articles/krishan-against-jealousy-encens-mxajfhts1frf.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/6oU14o3RM97LaUM8pH2a90m",
+              "stripeProductId": "prod_Vkq6s1JiAQ8KJF",
+              "stripePriceId": "price_1UjKQfLOfCA5mATuSI1psav2",
+              "stripeLinkId": "plink_1UjKQfLOfCA5mATudJpE9IBX",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Against Jealousy encens",
+              "stripeDesc": "Cet encens KRISHAN Against Jealousy dégage un parfum subtil et envoûtant pour purifier votre intérieur. Traditionnellement associé à la protection émotionnelle, il est souvent utilisé pour apaiser l'esprit et éloigner les ondes négatives. Sa douce fumée en fait un allié précieux pour retrouver la sérénité au quotidien.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

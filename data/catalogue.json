@@ -38988,7 +38988,17 @@
               "description": "Cet encens KRISHAN Myrr se présente sous la forme de bâtonnets parfumés aux notes boisées et résineuses profondes. En lithothérapie, la myrrhe est traditionnellement utilisée pour purifier les énergies, apporter une grande paix intérieure et favoriser une méditation profonde. Il convient parfaitement aux personnes cherchant à créer une atmosphère propice au calme et à la relaxation chez elles.",
               "photo": "images/articles/krishan-myrr-encens-mxa69m4e24hf.jpg",
               "prixBoutique": 2.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/aFabJ24VQ0Bf3sk35n2a83P",
+              "stripeProductId": "prod_VkkANR8Sazox7E",
+              "stripePriceId": "price_1UjEg4LOfCA5mATuDuhFBMkK",
+              "stripeLinkId": "plink_1UjEg4LOfCA5mATuiBdnQHER",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Myrr encens",
+              "stripeDesc": "Cet encens KRISHAN Myrr se présente sous la forme de bâtonnets parfumés aux notes boisées et résineuses profondes. En lithothérapie, la myrrhe est traditionnellement utilisée pour purifier les énergies, apporter une grande paix intérieure et favoriser une méditation profonde. Il convient parfaitement aux personnes cherchant à créer une atmosphère propice au calme et à la relaxation chez elles.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

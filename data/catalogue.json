@@ -38931,7 +38931,17 @@
               "description": "Cet encens HEM Musk Egyptien diffuse une fragrance délicate et envoûtante qui invite à la détente et au voyage. Traditionnellement associé à la relaxation et à la purification de l'esprit, il est souvent utilisé pour apaiser les tensions et instaurer une atmosphère sereine. Sa senteur chaleureuse convient parfaitement à toutes les personnes qui souhaitent créer un espace de bien-être et de sérénité chez elles.",
               "photo": "images/articles/hem-musk-egyptien-encens-mxa64pjvgqn8.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/fZu6oI73Y83H7IA8pH2a83M",
+              "stripeProductId": "prod_Vkk6LsBcfXPaQH",
+              "stripePriceId": "price_1UjEcQLOfCA5mATuFoixTD19",
+              "stripeLinkId": "plink_1UjEcQLOfCA5mATuofsTh66U",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Musk Egyptien encens",
+              "stripeDesc": "Cet encens HEM Musk Egyptien diffuse une fragrance délicate et envoûtante qui invite à la détente et au voyage. Traditionnellement associé à la relaxation et à la purification de l'esprit, il est souvent utilisé pour apaiser les tensions et instaurer une atmosphère sereine. Sa senteur chaleureuse convient parfaitement à toutes les personnes qui souhaitent créer un espace de bien-être et de sérénité chez elles.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

@@ -39140,7 +39140,17 @@
               "description": "Cet encens HEM Call Money se présente sous la forme de bâtonnets parfumés aux notes boisées et enivrantes. Traditionnellement, ce mélange est utilisé pour favoriser l'attraction de la chance, de la prospérité et des opportunités positives dans votre vie. Il convient parfaitement aux personnes souhaitant créer une ambiance propice à la réussite et à l'abondance dans leur quotidien.",
               "photo": "images/articles/hem-call-money-encens-mxa7u5tljlje.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/dRm3cw0FA2Jn1kc35n2a83X",
+              "stripeProductId": "prod_VkksLtBfcY9hlY",
+              "stripePriceId": "price_1UjFMcLOfCA5mATuYNz7f5ph",
+              "stripeLinkId": "plink_1UjFMdLOfCA5mATuTz3FtlDi",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Call Money encens",
+              "stripeDesc": "Cet encens HEM Call Money se présente sous la forme de bâtonnets parfumés aux notes boisées et enivrantes. Traditionnellement, ce mélange est utilisé pour favoriser l'attraction de la chance, de la prospérité et des opportunités positives dans votre vie. Il convient parfaitement aux personnes souhaitant créer une ambiance propice à la réussite et à l'abondance dans leur quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

@@ -39273,7 +39273,17 @@
               "description": "Cet encens HEM Meditation est conçu pour créer une atmosphère sereine et propice à la relaxation. Traditionnellement utilisé pour favoriser la méditation et apaiser l'esprit, il diffuse des arômes naturels qui aident à réduire le stress et à améliorer la concentration. Il convient parfaitement aux personnes cherchant à se détendre et à se recentrer.",
               "photo": "images/articles/hem-meditation-encens-mxaammetrtfo.jpg",
               "prixBoutique": 2.5,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/aFaeVe73Y3Nre6YbBT2a90a",
+              "stripeProductId": "prod_Vkm8CLTrP2zUqs",
+              "stripePriceId": "price_1UjGaFLOfCA5mATuK6OXYajK",
+              "stripeLinkId": "plink_1UjGaGLOfCA5mATuggBwTYyp",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Meditation encens",
+              "stripeDesc": "Cet encens HEM Meditation est conçu pour créer une atmosphère sereine et propice à la relaxation. Traditionnellement utilisé pour favoriser la méditation et apaiser l'esprit, il diffuse des arômes naturels qui aident à réduire le stress et à améliorer la concentration. Il convient parfaitement aux personnes cherchant à se détendre et à se recentrer.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

@@ -39634,7 +39634,17 @@
               "description": "Cet encens HEM Copal diffuse un parfum chaleureux et boisé qui purifie instantanément votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement associé à la relaxation, à l'élévation spirituelle et à l'apaisement des émotions. Son énergie purifiante en fait un allié précieux pour la méditation et le bien-être au quotidien.",
               "photo": "images/articles/hem-copal-encens-mxanqeav65n2.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/fZuaEYdsmes5gf6axP2a90A",
+              "stripeProductId": "prod_Vks3IuzMLZQQQS",
+              "stripePriceId": "price_1UjMJELOfCA5mATui2Aoh6uT",
+              "stripeLinkId": "plink_1UjMJFLOfCA5mATusfLz5CT6",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Copal encens",
+              "stripeDesc": "Cet encens HEM Copal diffuse un parfum chaleureux et boisé qui purifie instantanément votre intérieur. En lithothérapie et en aromathérapie, il est traditionnellement associé à la relaxation, à l'élévation spirituelle et à l'apaisement des émotions. Son énergie purifiante en fait un allié précieux pour la méditation et le bien-être au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

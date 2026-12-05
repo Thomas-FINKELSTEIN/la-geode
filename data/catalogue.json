@@ -39501,7 +39501,17 @@
               "description": "Cet encens KRISHAN Talc pour Bébé diffuse une fragrance douce, poudrée et délicatement réconfortante dans votre intérieur. En lithotherapie et en aromatherapie, il est traditionnellement associe a la relaxation, a l'apaise ment et a la creation d'une ambiance sereine. Son parfum chaleureux en fait un allie ideal pour instaurer un espace de calme propice au repos et a la douceur.",
               "photo": "images/articles/krishan-talc-pour-bebe-encens-mxakavoaukar.jpg",
               "prixBoutique": 2.5,
-              "stock": 8
+              "stock": 8,
+              "stripe": "https://buy.stripe.com/7sY9AU73YgAdd2UfS92a90r",
+              "stripeProductId": "prod_VkqV4J3YDC36H0",
+              "stripePriceId": "price_1UjKoHLOfCA5mATu6Q4TQIPC",
+              "stripeLinkId": "plink_1UjKoILOfCA5mATuQSowx1z4",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Talc pour Bébé encens",
+              "stripeDesc": "Cet encens KRISHAN Talc pour Bébé diffuse une fragrance douce, poudrée et délicatement réconfortante dans votre intérieur. En lithotherapie et en aromatherapie, il est traditionnellement associe a la relaxation, a l'apaise ment et a la creation d'une ambiance sereine. Son parfum chaleureux en fait un allie ideal pour instaurer un espace de calme propice au repos et a la douceur.",
+              "stripeStock": 8,
+              "epuise": false
             }
           ]
         }

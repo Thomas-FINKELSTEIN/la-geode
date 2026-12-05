@@ -39786,7 +39786,17 @@
               "description": "Cet encens HEM Les Trois Rois diffuse un parfum subtil et envoûtant qui embaume délicatement votre espace. En lithothérapie et en aromathérapie, il est traditionnellement utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser la meditation. Son parfum chaleureux en fait un allie quotidien ideal pour creer une atmosphere relaxante et harmonieuse chez soi.",
               "photo": "images/articles/hem-les-trois-rois-encens-mxaozrhaoq5b.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/28E28s0FA4Rv8ME6hz2a90I",
+              "stripeProductId": "prod_VkscQHtBUhGNdC",
+              "stripePriceId": "price_1UjMrLLOfCA5mATuJ9yvj2rO",
+              "stripeLinkId": "plink_1UjMrMLOfCA5mATu02VEilMa",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Les Trois Rois encens",
+              "stripeDesc": "Cet encens HEM Les Trois Rois diffuse un parfum subtil et envoûtant qui embaume délicatement votre espace. En lithothérapie et en aromathérapie, il est traditionnellement utilise pour purifier l'atmosphere, apaiser l'esprit et favoriser la meditation. Son parfum chaleureux en fait un allie quotidien ideal pour creer une atmosphere relaxante et harmonieuse chez soi.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

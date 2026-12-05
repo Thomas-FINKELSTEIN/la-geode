@@ -39425,7 +39425,17 @@
               "description": "Cet encens KRISHAN Aphrodesia diffuse un parfum envoûtant qui éveille les sens et réchauffe l'atmosphère. Traditionnellement associé à la sensualité et à l'amour, il est souvent utilisé pour créer une ambiance intime et chaleureuse. Son sillage délicat et captivant en fait le compagnon idéal pour des moments de détente à deux ou pour cultiver une énergie romantique au quotidien.",
               "photo": "images/articles/krishan-aphrodesia-encens-mxajhd4i1b17.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/9B6fZifAu2Jngf635n2a90n",
+              "stripeProductId": "prod_Vkq8flchc4dpyV",
+              "stripePriceId": "price_1UjKS7LOfCA5mATuMa6dSBXc",
+              "stripeLinkId": "plink_1UjKS8LOfCA5mATuO797HPQG",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Aphrodesia encens",
+              "stripeDesc": "Cet encens KRISHAN Aphrodesia diffuse un parfum envoûtant qui éveille les sens et réchauffe l'atmosphère. Traditionnellement associé à la sensualité et à l'amour, il est souvent utilisé pour créer une ambiance intime et chaleureuse. Son sillage délicat et captivant en fait le compagnon idéal pour des moments de détente à deux ou pour cultiver une énergie romantique au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

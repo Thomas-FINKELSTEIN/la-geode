@@ -39349,7 +39349,17 @@
               "description": "Ces encens KRISHAN Yoga se présentent dans un emballage aux couleurs chaleureuses illustrant une figure méditative. Utilisés traditionnellement pour purifier l'atmosphère et favoriser un état de relaxation profonde, ils aident à instaurer une ambiance propice au calme. Cet encens est idéal pour accompagner vos séances de yoga, de méditation ou simplement pour créer un environnement serein chez vous.",
               "photo": "images/articles/krishan-yoga-encens-mxagszzphyog.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/00w6oI1JE97Ld2UaxP2a90e",
+              "stripeProductId": "prod_Vkov7ZrXeqRjjp",
+              "stripePriceId": "price_1UjJHZLOfCA5mATuPfhee8u1",
+              "stripeLinkId": "plink_1UjJHaLOfCA5mATu0ocwtGYM",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Yoga encens",
+              "stripeDesc": "Ces encens KRISHAN Yoga se présentent dans un emballage aux couleurs chaleureuses illustrant une figure méditative. Utilisés traditionnellement pour purifier l'atmosphère et favoriser un état de relaxation profonde, ils aident à instaurer une ambiance propice au calme. Cet encens est idéal pour accompagner vos séances de yoga, de méditation ou simplement pour créer un environnement serein chez vous.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

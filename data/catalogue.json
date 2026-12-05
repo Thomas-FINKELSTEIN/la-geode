@@ -39748,7 +39748,17 @@
               "description": "Cet encens d'Eglise se présente sous forme de bâtonnets parfumés aux notes boisées et mystiques. Traditionnellement associé à la purification des lieux et à l'élévation spirituelle, il aide à instaurer une atmosphère de sérénité et de recueillement lors de vos moments de détente. Il convient parfaitement à ceux qui souhaitent assainir leur intérieur ou favoriser la méditation.",
               "photo": "images/articles/encens-d-eglise-mxaoq6gvpber.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/4gM3cwewq6ZD5AscFX2a90G",
+              "stripeProductId": "prod_VksVClyYF6Y8CG",
+              "stripePriceId": "price_1UjMkALOfCA5mATurX79hW2h",
+              "stripeLinkId": "plink_1UjMkALOfCA5mATuW0XnYcgo",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens d'Eglise",
+              "stripeDesc": "Cet encens d'Eglise se présente sous forme de bâtonnets parfumés aux notes boisées et mystiques. Traditionnellement associé à la purification des lieux et à l'élévation spirituelle, il aide à instaurer une atmosphère de sérénité et de recueillement lors de vos moments de détente. Il convient parfaitement à ceux qui souhaitent assainir leur intérieur ou favoriser la méditation.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

@@ -39387,7 +39387,17 @@
               "description": "Cet encens KRISHAN Erotica diffuse un parfum envoûtant et chaleureux qui éveille les sens avec douceur. En lithotherapie et en aromatherapie, il est souvent utilise pour stimuler la sensualite, creer une atmosphere intime et liberer les emotions. Son parfum captivant en fait un choix ideal pour accompagner les moments de partage et de detente a deux.",
               "photo": "images/articles/krishan-erotica-encens-mxajd4fyosaz.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/aFa5kE9c6abPaUM21j2a90l",
+              "stripeProductId": "prod_Vkq5uSimNiR85o",
+              "stripePriceId": "price_1UjKOrLOfCA5mATuaKfMy70U",
+              "stripeLinkId": "plink_1UjKOrLOfCA5mATukeY4it1V",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Erotica encens",
+              "stripeDesc": "Cet encens KRISHAN Erotica diffuse un parfum envoûtant et chaleureux qui éveille les sens avec douceur. En lithotherapie et en aromatherapie, il est souvent utilise pour stimuler la sensualite, creer une atmosphere intime et liberer les emotions. Son parfum captivant en fait un choix ideal pour accompagner les moments de partage et de detente a deux.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

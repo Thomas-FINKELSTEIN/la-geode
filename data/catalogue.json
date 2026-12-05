@@ -39672,7 +39672,17 @@
               "description": "Cet encens HEM Pagan Magic se compose de bâtonnets parfumés aux notes envoûtantes et mystérieuses. Traditionnellement associé à la magie et à la spiritualité, il est souvent utilisé pour purifier l'atmosphère, élever l'énergie des rituels et favoriser l'introspection. Son parfum relaxant en fait un allié précieux pour créer une ambiance propice à la méditation et au bien-être.",
               "photo": "images/articles/hem-pagan-magic-encens-mxao4xg82qpb.jpg",
               "prixBoutique": 2.5,
-              "stock": 11
+              "stock": 11,
+              "stripe": "https://buy.stripe.com/7sY00k5ZUbfT9QI49r2a90C",
+              "stripeProductId": "prod_VksEdRcJ2nRsLz",
+              "stripePriceId": "price_1UjMUALOfCA5mATuZC5b4z9Z",
+              "stripeLinkId": "plink_1UjMUALOfCA5mATuLsPts2P4",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM Pagan Magic encens",
+              "stripeDesc": "Cet encens HEM Pagan Magic se compose de bâtonnets parfumés aux notes envoûtantes et mystérieuses. Traditionnellement associé à la magie et à la spiritualité, il est souvent utilisé pour purifier l'atmosphère, élever l'énergie des rituels et favoriser l'introspection. Son parfum relaxant en fait un allié précieux pour créer une ambiance propice à la méditation et au bien-être.",
+              "stripeStock": 11,
+              "epuise": false
             }
           ]
         }

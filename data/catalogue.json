@@ -39197,7 +39197,17 @@
               "description": "",
               "photo": "images/articles/encens-hem-house-in-clouds-mxa839jy7kd7.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/28E14ocoi2Jn6EwaxP2a842",
+              "stripeProductId": "prod_VkkziAHmOrxpK8",
+              "stripePriceId": "price_1UjFTZLOfCA5mATuZ9MkBudS",
+              "stripeLinkId": "plink_1UjFTZLOfCA5mATu59uUmpOo",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens HEM House in Clouds",
+              "stripeDesc": "",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

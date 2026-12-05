@@ -39176,7 +39176,7 @@
               "nom": "HEM Business encens",
               "prix": 2.85,
               "description": "Cet encens HEM Business se présente sous la forme de bâtonnets parfumés à l'arôme caractéristique. Traditionnellement associé à l'attraction de la réussite et de la prospérité, il est souvent utilisé pour purifier les espaces de travail et favoriser les ondes positives. Il convient parfaitement aux professionnels ou à toute personne souhaitant instaurer une atmosphère propice au succès et aux affaires.",
-              "photo": "images/articles/hem-business-encens-mxa7xvehvqne.jpg",
+              "photo": "images/articles/hem-business-encens-mxa808qmlf88.jpg",
               "prixBoutique": 2.5,
               "stock": 3,
               "stripe": "https://buy.stripe.com/eVq7sM73YabP7IA7lD2a841",
@@ -39189,6 +39189,15 @@
               "stripeDesc": "Cet encens HEM Business se présente sous la forme de bâtonnets parfumés à l'arôme caractéristique. Traditionnellement associé à l'attraction de la réussite et de la prospérité, il est souvent utilisé pour purifier les espaces de travail et favoriser les ondes positives. Il convient parfaitement aux professionnels ou à toute personne souhaitant instaurer une atmosphère propice au succès et aux affaires.",
               "stripeStock": 3,
               "epuise": false
+            },
+            {
+              "id": "encens-hem-house-in-clouds-mxa839jy0ngl",
+              "nom": "Encens HEM House in Clouds",
+              "prix": 2.85,
+              "description": "",
+              "photo": "images/articles/encens-hem-house-in-clouds-mxa839jy7kd7.jpg",
+              "prixBoutique": 2.5,
+              "stock": 4
             }
           ]
         }

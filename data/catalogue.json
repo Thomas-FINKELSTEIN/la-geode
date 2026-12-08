@@ -39843,7 +39843,17 @@
               "description": "Cet encens maa Durga diffuse une fragrance envoûtante et une atmosphère chaleureuse dans toute la pièce. En lithothérapie, il est souvent utilisé pour purifier l'esprit, apaiser les tensions et favoriser un espace de sérénité. Son parfum délicat en fait un allié précieux pour le bien-être au quotidien.",
               "photo": "images/articles/maa-durga-encens-mxef8bn7tymj.jpg",
               "prixBoutique": 2.5,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/eVq14oaga6ZDfb20Xf2a90M",
+              "stripeProductId": "prod_VlrECLgtnYPeyC",
+              "stripePriceId": "price_1UkJW4LOfCA5mATuLFwGAnzy",
+              "stripeLinkId": "plink_1UkJW5LOfCA5mATuTJui8TWk",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Maa Durga encens",
+              "stripeDesc": "Cet encens maa Durga diffuse une fragrance envoûtante et une atmosphère chaleureuse dans toute la pièce. En lithothérapie, il est souvent utilisé pour purifier l'esprit, apaiser les tensions et favoriser un espace de sérénité. Son parfum délicat en fait un allié précieux pour le bien-être au quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         }

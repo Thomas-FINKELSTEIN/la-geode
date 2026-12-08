@@ -39976,7 +39976,17 @@
               "description": "Cet encens HEM D Eglise diffuse un parfum boisé et résineux aux notes chaleureuses et enveloppantes. En lithothérapie et en aromathérapie traditionnelle, il est souvent utilisé pour purifier l espace, favoriser la sérénité et élever l esprit. Son ambiance apaisante en fait un allié précieux pour la méditation et le bien-être au quotidien.",
               "photo": "images/articles/hem-encens-d-eglise-mxegfj4w3t2b.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/9B64gA8825Vz5As35n2a90T",
+              "stripeProductId": "prod_Vlrl1THTS4Syfg",
+              "stripePriceId": "price_1UkK2NLOfCA5mATuGVwbMCs4",
+              "stripeLinkId": "plink_1UkK2NLOfCA5mATudP9RFQUS",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "HEM encens d'Eglise",
+              "stripeDesc": "Cet encens HEM D Eglise diffuse un parfum boisé et résineux aux notes chaleureuses et enveloppantes. En lithothérapie et en aromathérapie traditionnelle, il est souvent utilisé pour purifier l espace, favoriser la sérénité et élever l esprit. Son ambiance apaisante en fait un allié précieux pour la méditation et le bien-être au quotidien.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

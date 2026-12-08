@@ -39995,7 +39995,17 @@
               "description": "Cet encens KRISHAN Good Fortune diffuse une fumée délicate et parfumée pour créer une ambiance chaleureuse et accueillante. Traditionnellement associé à l'abondance, à la prospérité et aux ondes positives, il est souvent utilisé pour attirer la chance et favoriser le bien-être au quotidien. Son parfum envoûtant en fait un choix idéal pour purifier votre espace de vie et cultiver une atmosphère sereine.",
               "photo": "images/articles/krishan-good-fortune-encens-mxeggp2gvmvv.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/fZu00k5ZU0Bf6EwgWd2a90U",
+              "stripeProductId": "prod_VlrmdpVuRhfSCp",
+              "stripePriceId": "price_1UkK3ILOfCA5mATuEHRStGZx",
+              "stripeLinkId": "plink_1UkK3JLOfCA5mATuF4NDoMNe",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "KRISHAN Good Fortune encens",
+              "stripeDesc": "Cet encens KRISHAN Good Fortune diffuse une fumée délicate et parfumée pour créer une ambiance chaleureuse et accueillante. Traditionnellement associé à l'abondance, à la prospérité et aux ondes positives, il est souvent utilisé pour attirer la chance et favoriser le bien-être au quotidien. Son parfum envoûtant en fait un choix idéal pour purifier votre espace de vie et cultiver une atmosphère sereine.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

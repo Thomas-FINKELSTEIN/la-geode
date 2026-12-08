@@ -30952,7 +30952,17 @@
               "description": "Ce réflecteur de lumière naturelle se présente sous la forme de pointes cristallines denses et lumineuses. En lithothérapie, ce type d'objet est traditionnellement utilisé pour diffuser une énergie claire, purifier les espaces de vie et harmoniser les flux énergétiques ambiants. Ces pièces décoratives conviennent parfaitement à ceux qui souhaitent apporter de l'éclat et de la sérénité dans leur intérieur.",
               "photo": "images/articles/reflecteur-de-lumiere-naturelle-mxeibh8ydi38.jpg",
               "prixBoutique": 14.5,
-              "stock": 12
+              "stock": 12,
+              "stripe": "https://buy.stripe.com/6oU8wQ73Y6ZDd2U35n2a90X",
+              "stripeProductId": "prod_VlscQpmg65ZKxT",
+              "stripePriceId": "price_1UkKrZLOfCA5mATu2JsiT3EK",
+              "stripeLinkId": "plink_1UkKraLOfCA5mATuFjGkVvBf",
+              "stripePrix": 15.25,
+              "stripeMode": "live",
+              "stripeNom": "Réflecteur de lumière naturelle",
+              "stripeDesc": "Ce réflecteur de lumière naturelle se présente sous la forme de pointes cristallines denses et lumineuses. En lithothérapie, ce type d'objet est traditionnellement utilisé pour diffuser une énergie claire, purifier les espaces de vie et harmoniser les flux énergétiques ambiants. Ces pièces décoratives conviennent parfaitement à ceux qui souhaitent apporter de l'éclat et de la sérénité dans leur intérieur.",
+              "stripeStock": 12,
+              "epuise": false
             }
           ]
         },

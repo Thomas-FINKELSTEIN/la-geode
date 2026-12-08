@@ -28507,16 +28507,16 @@
               "photo": "images/articles/pendule-generateur-cristal-de-roche-7-cm-mtsekxfhp94i.jpg",
               "prixBoutique": 23.9,
               "stock": 2,
-              "stripe": "https://buy.stripe.com/fZudRa1JEfw92ogdK12a918",
+              "stripe": "https://buy.stripe.com/28E4gA9c697L0g821j2892a",
               "stripeProductId": "prod_VDlskycrqJ1aq8",
               "stripePriceId": "price_1UDKKbLOfCA5mATutSw1Nlsv",
-              "stripeLinkId": "plink_1UkP1PLOfCA5mATudd77VvjA",
+              "stripeLinkId": "plink_1UDKKbLOfCA5mATuVkPClqf9",
               "stripePrix": 24.97,
               "stripeMode": "live",
               "stripeNom": "Pendule générateur cristal de roche 7 cm",
               "stripeDesc": "Pendule générateur en cristal de roche 7 cm",
-              "stripeStock": 2,
-              "epuise": false
+              "stripeStock": 1,
+              "epuise": true
             },
             {
               "id": "pendule-generateur-tourmaline-noire-7-cm-mtsewggnqgb0",

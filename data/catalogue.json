@@ -39919,7 +39919,17 @@
               "description": "Cet encens Vierge Déchainée offre une fragrance délicate idéale pour purifier votre intérieur. Traditionnellement associé à la paix et à l'apaisement, il est souvent utilisé pour libérer les énergies bloquées et favoriser le calme. Ce produit convient parfaitement à toutes les personnes qui souhaitent harmoniser leur espace de vie et retrouver la sérénité.",
               "photo": "images/articles/vierge-dechainee-encens-hem-mxeg5qjpbnch.jpg",
               "prixBoutique": 2.5,
-              "stock": 7
+              "stock": 7,
+              "stripe": "https://buy.stripe.com/bJe00k8821FjbYQcFX2a90Q",
+              "stripeProductId": "prod_Vlre5b9FGSLHkh",
+              "stripePriceId": "price_1UkJvBLOfCA5mATuAOZTSMc3",
+              "stripeLinkId": "plink_1UkJvBLOfCA5mATuI2mJGBGU",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Vierge Déchainée encens HEM",
+              "stripeDesc": "Cet encens Vierge Déchainée offre une fragrance délicate idéale pour purifier votre intérieur. Traditionnellement associé à la paix et à l'apaisement, il est souvent utilisé pour libérer les énergies bloquées et favoriser le calme. Ce produit convient parfaitement à toutes les personnes qui souhaitent harmoniser leur espace de vie et retrouver la sérénité.",
+              "stripeStock": 7,
+              "epuise": false
             }
           ]
         }

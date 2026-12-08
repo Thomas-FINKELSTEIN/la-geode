@@ -30933,7 +30933,17 @@
               "description": "Ce réflecteur de lumière Pointe de Feng-Shui est un objet élégant et lumineux. En lithothérapie, il est utilisé pour harmoniser les énergies et favoriser la circulation positive. Il convient parfaitement pour décorer un espace de vie ou de travail afin d'apporter équilibre et sérénité.",
               "photo": "images/articles/reflecteur-de-lumiere-pointe-de-feng-shu-mxekonovwy3i.jpg",
               "prixBoutique": 14.5,
-              "stock": 10
+              "stock": 10,
+              "stripe": "https://buy.stripe.com/4gM3cw2NI5Vze6Y0Xf2a915",
+              "stripeProductId": "prod_VlthrwaHKcqFOZ",
+              "stripePriceId": "price_1UkLtnLOfCA5mATu2TeyQt4a",
+              "stripeLinkId": "plink_1UkLtoLOfCA5mATupLOPTvnK",
+              "stripePrix": 15.25,
+              "stripeMode": "live",
+              "stripeNom": "Réflecteur de lumière Pointe de Feng- shui",
+              "stripeDesc": "Ce réflecteur de lumière Pointe de Feng-Shui est un objet élégant et lumineux. En lithothérapie, il est utilisé pour harmoniser les énergies et favoriser la circulation positive. Il convient parfaitement pour décorer un espace de vie ou de travail afin d'apporter équilibre et sérénité.",
+              "stripeStock": 10,
+              "epuise": false
             }
           ]
         },

@@ -40071,7 +40071,17 @@
               "description": "Cet encens en grain gomme de guar est un produit naturel utilisé pour ses propriétés aromatiques. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère propice à la méditation. Il convient parfaitement aux amateurs de bien-être et aux pratiquants de rituels spirituels.",
               "photo": "images/articles/encens-en-grain-100-gr-gomme-de-guar-mxesqntcea1c.jpg",
               "prixBoutique": 5.85,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/7sY4gA73Y1Fj0g88pH2a91b",
+              "stripeProductId": "prod_VlxK4epmsajFy9",
+              "stripePriceId": "price_1UkPPxLOfCA5mATuyHnXHT5B",
+              "stripeLinkId": "plink_1UkPPyLOfCA5mATuoR5cp954",
+              "stripePrix": 6.31,
+              "stripeMode": "live",
+              "stripeNom": "Encens en grain 100 gr gomme de guar",
+              "stripeDesc": "Cet encens en grain gomme de guar est un produit naturel utilisé pour ses propriétés aromatiques. En lithothérapie, il est souvent utilisé pour purifier l'air et créer une atmosphère propice à la méditation. Il convient parfaitement aux amateurs de bien-être et aux pratiquants de rituels spirituels.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         }

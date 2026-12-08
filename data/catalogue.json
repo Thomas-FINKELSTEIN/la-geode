@@ -39900,7 +39900,17 @@
               "description": "Cet encens Coeur de Jesus est un produit spirituel souvent utilisé dans les pratiques de méditation et de prière. Traditionnellement, il est associé à la purification de l'environnement et à l'élévation de l'esprit. Il convient parfaitement pour créer une atmosphère sereine et propice à la réflexion.",
               "photo": "images/articles/coeur-de-jesus-encens-mxeg48e9ckcp.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/aFabJ2fAu0Bf4wo35n2a90P",
+              "stripeProductId": "prod_VlrdhqT8Z65pBB",
+              "stripePriceId": "price_1UkJtuLOfCA5mATujegqemqx",
+              "stripeLinkId": "plink_1UkJtuLOfCA5mATuX0p8hFm2",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Coeur de Jesus encens",
+              "stripeDesc": "Cet encens Coeur de Jesus est un produit spirituel souvent utilisé dans les pratiques de méditation et de prière. Traditionnellement, il est associé à la purification de l'environnement et à l'élévation de l'esprit. Il convient parfaitement pour créer une atmosphère sereine et propice à la réflexion.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

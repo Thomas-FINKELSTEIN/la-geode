@@ -28507,16 +28507,16 @@
               "photo": "images/articles/pendule-generateur-cristal-de-roche-7-cm-mtsekxfhp94i.jpg",
               "prixBoutique": 23.9,
               "stock": 2,
-              "stripe": "https://buy.stripe.com/28E4gA9c697L0g821j2892a",
+              "stripe": "https://buy.stripe.com/cNi8wQ4VQgAdd2UeO52a919",
               "stripeProductId": "prod_VDlskycrqJ1aq8",
               "stripePriceId": "price_1UDKKbLOfCA5mATutSw1Nlsv",
-              "stripeLinkId": "plink_1UDKKbLOfCA5mATuVkPClqf9",
+              "stripeLinkId": "plink_1UkP94LOfCA5mATuOZwMNg1O",
               "stripePrix": 24.97,
               "stripeMode": "live",
               "stripeNom": "Pendule générateur cristal de roche 7 cm",
               "stripeDesc": "Pendule générateur en cristal de roche 7 cm",
-              "stripeStock": 1,
-              "epuise": true
+              "stripeStock": 2,
+              "epuise": false
             },
             {
               "id": "pendule-generateur-tourmaline-noire-7-cm-mtsewggnqgb0",
@@ -40052,7 +40052,17 @@
               "description": "Cet encens en grain Ase Fetide se présente sous une forme naturelle et authentique. En lithothérapie, il est traditionnellement associé à la purification, à l'apaisement des énergies et à l'élimination des ondes négatives. Cet encens convient parfaitement à toutes les personnes qui souhaitent purifier leur intérieur et favoriser un climat de sérénité.",
               "photo": "images/articles/encens-en-grain-ase-fetide-100-gr-mxes3rogcxm5.jpg",
               "prixBoutique": 15.9,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/14A7sMfAubfT2og49r2a91a",
+              "stripeProductId": "prod_Vlx3bBxgRLxct6",
+              "stripePriceId": "price_1UkP94LOfCA5mATucEobjD7n",
+              "stripeLinkId": "plink_1UkP94LOfCA5mATu8zaI25X5",
+              "stripePrix": 16.7,
+              "stripeMode": "live",
+              "stripeNom": "Encens en grain Ase Fetide 100 gr",
+              "stripeDesc": "Cet encens en grain Ase Fetide se présente sous une forme naturelle et authentique. En lithothérapie, il est traditionnellement associé à la purification, à l'apaisement des énergies et à l'élimination des ondes négatives. Cet encens convient parfaitement à toutes les personnes qui souhaitent purifier leur intérieur et favoriser un climat de sérénité.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

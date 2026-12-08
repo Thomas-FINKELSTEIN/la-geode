@@ -40090,7 +40090,17 @@
               "description": "Cet encens en grain Santal Rouge dégage une senteur boisée et chaleureuse. En lithothérapie, il est reconnu pour ses propriétés apaisantes et purifiantes, aidant à créer une atmosphère sereine. Il convient parfaitement pour les moments de méditation ou de relaxation, apportant une énergie positive et harmonieuse.",
               "photo": "images/articles/encens-en-grain-santal-rouge-100-gr-mxeswip1pmgk.jpg",
               "prixBoutique": 7.7,
-              "stock": 2
+              "stock": 2,
+              "stripe": "https://buy.stripe.com/6oU28s73Y2Jn6EwgWd2a91c",
+              "stripeProductId": "prod_VlxPDm9RLHraRs",
+              "stripePriceId": "price_1UkPUSLOfCA5mATuJMA1Mdl0",
+              "stripeLinkId": "plink_1UkPUSLOfCA5mATukYxPY1zE",
+              "stripePrix": 8.22,
+              "stripeMode": "live",
+              "stripeNom": "Encens en grain Santal Rouge 100 gr",
+              "stripeDesc": "Cet encens en grain Santal Rouge dégage une senteur boisée et chaleureuse. En lithothérapie, il est reconnu pour ses propriétés apaisantes et purifiantes, aidant à créer une atmosphère sereine. Il convient parfaitement pour les moments de méditation ou de relaxation, apportant une énergie positive et harmonieuse.",
+              "stripeStock": 2,
+              "epuise": false
             }
           ]
         }

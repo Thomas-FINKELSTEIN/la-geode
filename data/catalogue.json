@@ -30952,7 +30952,17 @@
               "description": "Ces réflecteurs de lumière pointe de feng-shui sont des cristaux transparents qui captent et diffusent la lumière. En lithothérapie, ils sont utilisés pour purifier l'énergie, attirer la prospérité et harmoniser les espaces. Ils conviennent parfaitement à ceux qui cherchent à améliorer leur bien-être et à équilibrer leur environnement.",
               "photo": "images/articles/reflecteur-de-lumiere-pointe-de-feng-shu-mxer872t8czm.jpg",
               "prixBoutique": 8.5,
-              "stock": 3
+              "stock": 3,
+              "stripe": "https://buy.stripe.com/dRm4gAewq0Bf3skgWd2a916",
+              "stripeProductId": "prod_VlwjDf3wrLOAfQ",
+              "stripePriceId": "price_1UkOq4LOfCA5mATuaxFMtjCH",
+              "stripeLinkId": "plink_1UkOq4LOfCA5mATu8IGGVL7t",
+              "stripePrix": 9.05,
+              "stripeMode": "live",
+              "stripeNom": "Réflecteur de Lumière Pointe de Feng- shui",
+              "stripeDesc": "Ces réflecteurs de lumière pointe de feng-shui sont des cristaux transparents qui captent et diffusent la lumière. En lithothérapie, ils sont utilisés pour purifier l'énergie, attirer la prospérité et harmoniser les espaces. Ils conviennent parfaitement à ceux qui cherchent à améliorer leur bien-être et à équilibrer leur environnement.",
+              "stripeStock": 3,
+              "epuise": false
             }
           ]
         },

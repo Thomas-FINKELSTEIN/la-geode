@@ -39862,7 +39862,17 @@
               "description": "Cet encens Spiritual life se présente sous la forme de bâtonnets parfumés aux notes délicates et apaisantes. Traditionnellement associé à l'éveil spirituel, il est souvent utilisé pour faciliter la méditation, calmer l'esprit et purifier les énergies de votre intérieur. Il convient parfaitement aux personnes souhaitant créer une atmosphère propice à la sérénité et à la relaxation profonde.",
               "photo": "images/articles/spiritual-life-encens-mxeg0bq6i9fx.jpg",
               "prixBoutique": 2.5,
-              "stock": 5
+              "stock": 5,
+              "stripe": "https://buy.stripe.com/9B614ofAudo11kc5dv2a90N",
+              "stripeProductId": "prod_Vlratm8Ru4olZF",
+              "stripePriceId": "price_1UkJqyLOfCA5mATu7ehejRQt",
+              "stripeLinkId": "plink_1UkJqyLOfCA5mATuiRPJz91O",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Spiritual life encens",
+              "stripeDesc": "Cet encens Spiritual life se présente sous la forme de bâtonnets parfumés aux notes délicates et apaisantes. Traditionnellement associé à l'éveil spirituel, il est souvent utilisé pour faciliter la méditation, calmer l'esprit et purifier les énergies de votre intérieur. Il convient parfaitement aux personnes souhaitant créer une atmosphère propice à la sérénité et à la relaxation profonde.",
+              "stripeStock": 5,
+              "epuise": false
             }
           ]
         }

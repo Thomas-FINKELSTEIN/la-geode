@@ -40014,7 +40014,17 @@
               "description": "Cet encens HEM 7 African Powers se présente sous la forme de bâtonnets parfumés aux notes mystiques et envoûtantes. En lithothérapie, il est traditionnellement utilisé pour purifier l'espace, attirer des énergies positives et renforcer la détermination personnelle. Ce produit convient parfaitement aux personnes souhaitant créer une ambiance spirituelle et harmonieuse pour leurs rituels de méditation.",
               "photo": "images/articles/encens-hem-7-african-powers-mxegijnjcvqr.jpg",
               "prixBoutique": 2.5,
-              "stock": 6
+              "stock": 6,
+              "stripe": "https://buy.stripe.com/dRmdRa0FAgAdbYQ8pH2a90V",
+              "stripeProductId": "prod_VlrojU3Cbw7cYu",
+              "stripePriceId": "price_1UkK4hLOfCA5mATu2iOZ3hU5",
+              "stripeLinkId": "plink_1UkK4hLOfCA5mATuQJe4aCNx",
+              "stripePrix": 2.85,
+              "stripeMode": "live",
+              "stripeNom": "Encens HEM 7 African Powers",
+              "stripeDesc": "Cet encens HEM 7 African Powers se présente sous la forme de bâtonnets parfumés aux notes mystiques et envoûtantes. En lithothérapie, il est traditionnellement utilisé pour purifier l'espace, attirer des énergies positives et renforcer la détermination personnelle. Ce produit convient parfaitement aux personnes souhaitant créer une ambiance spirituelle et harmonieuse pour leurs rituels de méditation.",
+              "stripeStock": 6,
+              "epuise": false
             }
           ]
         }

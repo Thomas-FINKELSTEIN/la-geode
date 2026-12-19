@@ -45704,25 +45704,6 @@
           "slogan": "",
           "articles": [
             {
-              "id": "abajourts-muqzmbaxbc7a",
-              "nom": "Abajourts",
-              "prix": 41.5,
-              "description": "Les Abajourts sont des lampes artisanales en fibres naturelles, souvent utilisées pour créer une ambiance chaleureuse et apaisante dans un intérieur. Selon les croyances en lithothérapie et en bien-être énergétique, ces pièces en matériaux bruts favoriseraient une connexion avec la nature et une énergie positive, aidant à apaiser les émotions et à favoriser la détente. Leur design unique en fait aussi un objet de décoration original et inspirant.",
-              "photo": "images/articles/abajourts-muqzmbaxbn0s.jpg",
-              "prixBoutique": 39.9,
-              "stock": 1,
-              "stripe": "https://buy.stripe.com/28EdRa5ZUfw9d2U35n28G3h",
-              "stripeProductId": "prod_VMsxyAErbEEKWV",
-              "stripePriceId": "price_1UM9BaLOfCA5mATuJxOsRP3q",
-              "stripeLinkId": "plink_1UM9BaLOfCA5mATu6wp40IeN",
-              "stripePrix": 41.5,
-              "stripeMode": "live",
-              "stripeNom": "Abajourts",
-              "stripeDesc": "Les Abajourts sont des lampes artisanales en fibres naturelles, souvent utilisées pour créer une ambiance chaleureuse et apaisante dans un intérieur. Selon les croyances en lithothérapie et en bien-être énergétique, ces pièces en matériaux bruts favoriseraient une connexion avec la nature et une énergie positive, aidant à apaiser les émotions et à favoriser la détente. Leur design unique en fait aussi un objet de décoration original et inspirant.",
-              "stripeStock": 1,
-              "epuise": false
-            },
-            {
               "id": "abajourts-en-bambou-58x58x22-mv2m7o3o3aik",
               "nom": "Abajourts en bambou 58x58x22",
               "prix": 155.25,
@@ -45814,6 +45795,25 @@
               "stripeMode": "live",
               "stripeNom": "Aba jour bois",
               "stripeDesc": "Cet aba jour en bois artisanal apporte une touche naturelle et chaleureuse à votre intérieur. Ses motifs entrelacés et son design organique créent une ambiance apaisante, propice à la détente et à la méditation. Traditionnellement, les objets en bois sont associés à la connexion avec la terre et à l'équilibre des énergies, favorisant ainsi un espace harmonieux et serein.",
+              "stripeStock": 1,
+              "epuise": false
+            },
+            {
+              "id": "abajourts-muqzmbaxbc7a",
+              "nom": "Abajourts",
+              "prix": 41.5,
+              "description": "Les Abajourts sont des lampes artisanales en fibres naturelles, souvent utilisées pour créer une ambiance chaleureuse et apaisante dans un intérieur. Selon les croyances en lithothérapie et en bien-être énergétique, ces pièces en matériaux bruts favoriseraient une connexion avec la nature et une énergie positive, aidant à apaiser les émotions et à favoriser la détente. Leur design unique en fait aussi un objet de décoration original et inspirant.",
+              "photo": "images/articles/abajourts-muqzmbaxbn0s.jpg",
+              "prixBoutique": 39.9,
+              "stock": 1,
+              "stripe": "https://buy.stripe.com/28EdRa5ZUfw9d2U35n28G3h",
+              "stripeProductId": "prod_VMsxyAErbEEKWV",
+              "stripePriceId": "price_1UM9BaLOfCA5mATuJxOsRP3q",
+              "stripeLinkId": "plink_1UM9BaLOfCA5mATu6wp40IeN",
+              "stripePrix": 41.5,
+              "stripeMode": "live",
+              "stripeNom": "Abajourts",
+              "stripeDesc": "Les Abajourts sont des lampes artisanales en fibres naturelles, souvent utilisées pour créer une ambiance chaleureuse et apaisante dans un intérieur. Selon les croyances en lithothérapie et en bien-être énergétique, ces pièces en matériaux bruts favoriseraient une connexion avec la nature et une énergie positive, aidant à apaiser les émotions et à favoriser la détente. Leur design unique en fait aussi un objet de décoration original et inspirant.",
               "stripeStock": 1,
               "epuise": false
             }

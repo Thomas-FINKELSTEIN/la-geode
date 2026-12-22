@@ -1737,6 +1737,7 @@
   $('btn-menu').onclick = function (e) {
     e.stopPropagation();
     ouvrirMenu($('btn-menu'), [
+      { label: '🧮  Inventaire chiffré', action: ouvrirInventaire },
       { label: '📋  Exporter l\'inventaire (Excel)', action: exporterInventaire },
       { label: '❔  Comment ça marche', action: ouvrirAide },
       { label: '🔑  Changer le mot de passe', action: ouvrirMotDePasse },
@@ -1775,6 +1776,227 @@
     var d = new Date();
     var nomFichier = 'inventaire-la-geode-' + d.getFullYear() + '-' +
       String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') + '.csv';
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    a.download = nomFichier;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  /* ---------- Inventaire chiffré ----------
+     Ce qu'il y a en magasin, rayon par rayon : nombre d'articles, de pièces, et
+     valeur au prix de vente en boutique. Lecture seule : rien n'est modifié. */
+
+  function euros(centimes) {
+    return (centimes / 100).toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
+  }
+  function entier(n) { return Number(n).toLocaleString('fr-FR'); }
+
+  function calculInventaire() {
+    var inv = { univers: [], valeur: 0, pieces: 0, fiches: 0, epuises: 0, sansPrix: [], sansQte: [] };
+    UNIVERS.forEach(function (u) {
+      if (u.key === '__actus') return;
+      var theme = state.catalogue.themes[u.key];
+      if (!theme) return;
+      var U = { nom: u.nom, couleur: u.couleur, rayons: [], valeur: 0, pieces: 0, fiches: 0 };
+      (theme.familles || []).forEach(function (fam) {
+        var R = { nom: fam.nom, lignes: [], valeur: 0, pieces: 0, fiches: 0 };
+        (fam.articles || []).forEach(function (art) {
+          var pb = art.prixBoutique != null ? art.prixBoutique : art.prix;
+          var prixC = pb == null || isNaN(Number(pb)) ? null : Math.round(Number(pb) * 100);
+          var q = art.epuise ? 0 : (art.stock == null || isNaN(Number(art.stock)) ? null : Number(art.stock));
+          if (art.epuise) inv.epuises++;
+          else if (q === null) inv.sansQte.push({ art: art, fam: fam });
+          if (prixC === null && q !== 0) inv.sansPrix.push({ art: art, fam: fam });
+          var val = prixC !== null && q ? prixC * q : 0;
+          R.lignes.push({ nom: art.nom, code: art.codeBarres || '', prixC: prixC, q: q, val: val, epuise: !!art.epuise });
+          R.fiches++; R.pieces += q || 0; R.valeur += val;
+        });
+        U.rayons.push(R);
+        U.fiches += R.fiches; U.pieces += R.pieces; U.valeur += R.valeur;
+      });
+      inv.univers.push(U);
+      inv.fiches += U.fiches; inv.pieces += U.pieces; inv.valeur += U.valeur;
+    });
+    return inv;
+  }
+
+  function dateInventaire(d) {
+    return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) +
+      ' à ' + d.getHours() + ' h ' + String(d.getMinutes()).padStart(2, '0');
+  }
+
+  function lignesDetailHtml(R) {
+    return R.lignes.map(function (l) {
+      return '<tr><td>' + esc(l.nom) + (l.epuise ? ' <i>(épuisé)</i>' : '') + '</td>' +
+        '<td class="code">' + esc(l.code) + '</td>' +
+        '<td class="num">' + (l.prixC === null ? 'sans prix' : euros(l.prixC)) + '</td>' +
+        '<td class="num">' + (l.q === null ? '?' : entier(l.q)) + '</td>' +
+        '<td class="num">' + euros(l.val) + '</td></tr>';
+    }).join('');
+  }
+
+  function ouvrirInventaire() {
+    var inv = calculInventaire();
+    var quand = new Date();
+    var ht = Math.round(inv.valeur / 1.2);
+
+    var corps = '';
+    inv.univers.forEach(function (U, iu) {
+      corps += '<tr class="inv-univers"><td><span class="pastille" style="background:' + esc(U.couleur) + '"></span>' + esc(U.nom) + '</td>' +
+        '<td class="num">' + entier(U.fiches) + '</td><td class="num">' + entier(U.pieces) + '</td><td class="num">' + euros(U.valeur) + '</td></tr>';
+      U.rayons.forEach(function (R, ir) {
+        corps += '<tr class="inv-rayon" data-u="' + iu + '" data-r="' + ir + '" tabindex="0" role="button" aria-expanded="false" title="Voir le détail du rayon">' +
+          '<td><span class="chevron">▸</span> ' + esc(R.nom) + '</td>' +
+          '<td class="num">' + entier(R.fiches) + '</td><td class="num">' + entier(R.pieces) + '</td><td class="num">' + euros(R.valeur) + '</td></tr>' +
+          '<tr class="inv-detail hidden"><td colspan="4"></td></tr>';
+      });
+    });
+
+    var alertes = '';
+    function blocAlerte(liste, id, texte) {
+      if (!liste.length) return;
+      alertes += '<details class="inv-alerte" id="' + id + '"><summary>⚠ ' + pluriel(liste.length, 'article') + ' ' + texte + '</summary><div class="inv-alerte-liste"></div></details>';
+    }
+    blocAlerte(inv.sansQte, 'inv-sans-qte', 'sans quantité : non comptés dans l\'inventaire. Cliquez pour les voir.');
+    blocAlerte(inv.sansPrix, 'inv-sans-prix', 'sans prix : comptés en pièces, mais pour 0 €. Cliquez pour les voir.');
+
+    var box = openModal(
+      '<div class="inv-tete"><h2>Inventaire du magasin</h2>' +
+      '<button type="button" class="btn-menu discret" id="inv-fermer" aria-label="Fermer l\'inventaire">✕</button></div>' +
+      '<p class="hint" style="margin-top:0">Au ' + esc(dateInventaire(quand)) + '. Valeurs au prix de vente en boutique, toutes taxes comprises.</p>' +
+      '<div class="inv-tuiles">' +
+      '<div class="inv-tuile principale"><div class="etiq">Valeur du stock</div><div class="val">' + euros(inv.valeur) + '</div>' +
+      '<div class="sous">soit ' + euros(ht) + ' hors taxes (TVA 20 %)</div></div>' +
+      '<div class="inv-tuile"><div class="etiq">Pièces en magasin</div><div class="val">' + entier(inv.pieces) + '</div>' +
+      '<div class="sous">' + pluriel(inv.fiches, 'article') + ' différents</div></div>' +
+      '<div class="inv-tuile"><div class="etiq">Articles épuisés</div><div class="val">' + entier(inv.epuises) + '</div>' +
+      '<div class="sous">comptés pour 0</div></div>' +
+      '</div>' +
+      alertes +
+      '<div class="inv-scroll"><table class="inv-table"><thead><tr><th>Rayon</th><th class="num">Articles</th><th class="num">Pièces</th><th class="num">Valeur</th></tr></thead>' +
+      '<tbody>' + corps + '</tbody>' +
+      '<tfoot><tr><td>Total du magasin</td><td class="num">' + entier(inv.fiches) + '</td><td class="num">' + entier(inv.pieces) + '</td><td class="num">' + euros(inv.valeur) + '</td></tr></tfoot>' +
+      '</table></div>' +
+      '<p class="hint">Cliquez sur un rayon pour voir ses articles un par un.</p>' +
+      '<div class="form-actions">' +
+      '<button type="button" id="inv-imprimer">🖨  Imprimer le résumé</button>' +
+      '<button type="button" id="inv-imprimer-detail">🖨  Imprimer le détail</button>' +
+      '<button type="button" id="inv-excel">📋  Télécharger (Excel)</button>' +
+      '<span class="spacer"></span>' +
+      '<button type="button" class="primary" id="inv-ok">Fermer</button>' +
+      '</div>', 'inventaire');
+
+    // Détail d'un rayon : rempli au premier clic seulement (rapide même avec 2 500 articles).
+    function basculer(tr) {
+      var det = tr.nextElementSibling;
+      var ouvert = det.classList.contains('hidden');
+      if (ouvert && !det.firstChild.firstChild) {
+        var R = inv.univers[Number(tr.getAttribute('data-u'))].rayons[Number(tr.getAttribute('data-r'))];
+        det.firstChild.innerHTML = R.lignes.length
+          ? '<table class="inv-sous"><thead><tr><th>Article</th><th>Code-barres</th><th class="num">Prix</th><th class="num">Qté</th><th class="num">Valeur</th></tr></thead><tbody>' +
+            lignesDetailHtml(R) + '</tbody></table>'
+          : '<p class="hint" style="margin:4px 0">Ce rayon est vide.</p>';
+      }
+      det.classList.toggle('hidden', !ouvert);
+      tr.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+      tr.querySelector('.chevron').textContent = ouvert ? '▾' : '▸';
+    }
+    Array.prototype.forEach.call(box.querySelectorAll('.inv-rayon'), function (tr) {
+      tr.onclick = function () { basculer(tr); };
+      tr.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); basculer(tr); } };
+    });
+
+    // Articles à compléter : un clic ouvre la fiche pour corriger.
+    function remplirAlerte(id, liste) {
+      var d = box.querySelector('#' + id);
+      if (!d) return;
+      var cont = d.querySelector('.inv-alerte-liste');
+      liste.forEach(function (e) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'mini';
+        b.textContent = e.art.nom + ' (' + e.fam.nom + ')';
+        b.title = 'Ouvrir la fiche pour la compléter';
+        b.onclick = function () { openArticleForm(e.fam, e.art); };
+        cont.appendChild(b);
+      });
+    }
+    remplirAlerte('inv-sans-qte', inv.sansQte);
+    remplirAlerte('inv-sans-prix', inv.sansPrix);
+
+    box.querySelector('#inv-fermer').onclick = closeModal;
+    box.querySelector('#inv-ok').onclick = closeModal;
+    box.querySelector('#inv-imprimer').onclick = function () { imprimerInventaire(inv, quand, false); };
+    box.querySelector('#inv-imprimer-detail').onclick = function () { imprimerInventaire(inv, quand, true); };
+    box.querySelector('#inv-excel').onclick = function () { telechargerInventaireChiffre(inv, quand); };
+  }
+
+  // Page blanche prête à imprimer (ou à enregistrer en PDF), ouverte dans un nouvel onglet.
+  function imprimerInventaire(inv, quand, detail) {
+    var h = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Inventaire La Géode, ' + esc(dateInventaire(quand)) + '</title><style>' +
+      'body{font-family:Arial,Helvetica,sans-serif;color:#111;margin:24px;font-size:12px}' +
+      'h1{font-size:22px;margin:0 0 2px}h2{font-size:15px;margin:22px 0 6px;border-bottom:2px solid #111;padding-bottom:3px}' +
+      '.sous{color:#555;margin:0 0 14px}.tot{display:flex;gap:28px;margin:12px 0 4px}.tot div{border:1px solid #999;border-radius:6px;padding:8px 14px}' +
+      '.tot b{display:block;font-size:17px}' +
+      'table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:3px 6px;border-bottom:1px solid #ccc;vertical-align:top}' +
+      'th{font-size:11px;text-transform:uppercase;color:#555}.num{text-align:right;white-space:nowrap}.code{white-space:nowrap;color:#555}' +
+      'tr.r td{font-weight:bold;background:#eee}tr.u td{font-weight:bold;border-top:2px solid #111}tfoot td{font-weight:bold;border-top:2px solid #111;font-size:13px}' +
+      'thead{display:table-header-group}tr{page-break-inside:avoid}' +
+      '</style></head><body>' +
+      '<h1>La Géode, le showroom</h1>' +
+      '<p class="sous">Inventaire ' + (detail ? 'détaillé' : 'résumé') + ' au ' + esc(dateInventaire(quand)) + '. Valeurs au prix de vente en boutique, toutes taxes comprises.</p>' +
+      '<div class="tot"><div>Valeur du stock<b>' + euros(inv.valeur) + '</b></div>' +
+      '<div>Hors taxes (TVA 20 %)<b>' + euros(Math.round(inv.valeur / 1.2)) + '</b></div>' +
+      '<div>Pièces<b>' + entier(inv.pieces) + '</b></div><div>Articles<b>' + entier(inv.fiches) + '</b></div></div>';
+    if (inv.sansQte.length || inv.sansPrix.length) {
+      h += '<p class="sous">À noter : ' + inv.sansQte.length + ' article(s) sans quantité ne sont pas comptés, ' +
+        inv.sansPrix.length + ' article(s) sans prix sont comptés pour 0 €.</p>';
+    }
+    inv.univers.forEach(function (U) {
+      h += '<h2>' + esc(U.nom) + '</h2><table><thead><tr><th>' + (detail ? 'Article' : 'Rayon') + '</th>' +
+        (detail ? '<th>Code-barres</th><th class="num">Prix</th><th class="num">Qté</th>' : '<th class="num">Articles</th><th class="num">Pièces</th>') +
+        '<th class="num">Valeur</th></tr></thead><tbody>';
+      U.rayons.forEach(function (R) {
+        if (detail) {
+          h += '<tr class="r"><td colspan="3">' + esc(R.nom) + ' (' + pluriel(R.fiches, 'article') + ')</td><td class="num">' + entier(R.pieces) + '</td><td class="num">' + euros(R.valeur) + '</td></tr>' +
+            lignesDetailHtml(R);
+        } else {
+          h += '<tr><td>' + esc(R.nom) + '</td><td class="num">' + entier(R.fiches) + '</td><td class="num">' + entier(R.pieces) + '</td><td class="num">' + euros(R.valeur) + '</td></tr>';
+        }
+      });
+      h += '</tbody><tfoot><tr><td' + (detail ? ' colspan="3"' : '') + '>Total ' + esc(U.nom) + '</td>' +
+        (detail ? '' : '<td class="num">' + entier(U.fiches) + '</td>') +
+        '<td class="num">' + entier(U.pieces) + '</td><td class="num">' + euros(U.valeur) + '</td></tr></tfoot></table>';
+    });
+    h += '<h2>Total du magasin</h2><table><tfoot><tr><td>' + pluriel(inv.fiches, 'article') + ', ' + entier(inv.pieces) + ' pièces</td><td class="num">' + euros(inv.valeur) + '</td></tr></tfoot></table>' +
+      '</body></html>';
+    var w = window.open('', '_blank');
+    if (!w) { alert('Le navigateur a bloqué la fenêtre d\'impression. Autorisez les fenêtres pour ce site, puis recommencez.'); return; }
+    w.document.open(); w.document.write(h); w.document.close();
+    w.focus();
+    setTimeout(function () { try { w.print(); } catch (e) {} }, 400);
+  }
+
+  // Détail complet pour Excel : une ligne par article, avec la valeur et les totaux.
+  function telechargerInventaireChiffre(inv, quand) {
+    var nb = function (c) { return c === null ? '' : (c / 100).toFixed(2).replace('.', ','); };
+    var lignes = [['Univers', 'Rayon', 'Article', 'Code-barres', 'Prix boutique (€)', 'Quantité', 'Valeur (€)']];
+    inv.univers.forEach(function (U) {
+      U.rayons.forEach(function (R) {
+        R.lignes.forEach(function (l) {
+          lignes.push([U.nom, R.nom, l.nom, l.code ? '="' + l.code + '"' : '', nb(l.prixC), l.q === null ? '' : l.q, nb(l.val)]);
+        });
+        lignes.push([U.nom, 'TOTAL ' + R.nom, '', '', '', R.pieces, nb(R.valeur)]);
+      });
+      lignes.push(['TOTAL ' + U.nom, '', '', '', '', U.pieces, nb(U.valeur)]);
+    });
+    lignes.push(['TOTAL DU MAGASIN', '', '', '', '', inv.pieces, nb(inv.valeur)]);
+    var csv = '\ufeff' + lignes.map(function (l) {
+      return l.map(function (c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(';');
+    }).join('\r\n');
+    var nomFichier = 'inventaire-chiffre-la-geode-' + quand.getFullYear() + '-' +
+      String(quand.getMonth() + 1).padStart(2, '0') + '-' + String(quand.getDate()).padStart(2, '0') + '.csv';
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
     a.download = nomFichier;

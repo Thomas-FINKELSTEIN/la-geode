@@ -173,6 +173,41 @@
     .form-actions { display: flex; gap: 12px; margin-top: 24px; align-items: center; flex-wrap: wrap; }
     .form-actions .spacer { flex: 1; }
 
+    /* ---- Inventaire chiffré ---- */
+    .modal-box.inventaire { max-width: 900px; }
+    .inv-tete { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .inv-tuiles { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 12px; margin: 16px 0 14px; }
+    .inv-tuile { background: var(--panel2); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; }
+    .inv-tuile.principale { border-color: var(--accent); }
+    .inv-tuile .etiq { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--faded); }
+    .inv-tuile .val { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 34px; line-height: 1.15; margin-top: 4px; white-space: nowrap; }
+    .inv-tuile.principale .val { color: var(--accent-soft); }
+    .inv-tuile .sous { font-size: 13.5px; color: var(--faded); margin-top: 2px; }
+    .inv-alerte { border: 1px solid rgba(224, 163, 168, 0.5); border-radius: 12px; padding: 10px 14px; margin: 0 0 10px; font-size: 14.5px; }
+    .inv-alerte summary { cursor: pointer; color: #e8b9bd; }
+    .inv-alerte-liste { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; max-height: 220px; overflow: auto; }
+    .inv-scroll { overflow-x: auto; }
+    .inv-table, .inv-sous { width: 100%; border-collapse: collapse; font-size: 15px; }
+    .inv-table th, .inv-sous th { text-align: left; font-weight: 400; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faded); padding: 8px 10px; }
+    .inv-table td { padding: 9px 10px; border-top: 1px solid var(--border); }
+    .inv-table .num, .inv-sous .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .inv-univers td { background: var(--panel2); font-weight: 500; font-size: 16px; }
+    .inv-univers .pastille { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 9px; }
+    .inv-rayon { cursor: pointer; }
+    .inv-rayon:hover td, .inv-rayon:focus td { background: rgba(183, 149, 227, 0.08); }
+    .inv-rayon .chevron { color: var(--faded); display: inline-block; width: 14px; }
+    .inv-detail > td { padding: 4px 6px 14px 26px; background: rgba(0, 0, 0, 0.18); }
+    .inv-sous { font-size: 14px; }
+    .inv-sous td { padding: 5px 10px; border-top: 1px solid var(--border); }
+    .inv-sous .code { color: var(--faded); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .inv-table tfoot td { border-top: 2px solid var(--accent); font-weight: 500; font-size: 16.5px; padding-top: 12px; }
+    @media (max-width: 640px) {
+      .inv-tuiles { grid-template-columns: 1fr; }
+      .inv-tuile .val { font-size: 30px; }
+      .inv-table { font-size: 14px; }
+      .inv-table td, .inv-table th { padding: 8px 6px; }
+    }
+
     /* Fiche article : boutons toujours visibles en bas, plein écran sur téléphone */
     .modal.modal-fiche { padding: 2.5vh 14px; }
     .modal-box.fiche { max-width: 640px; padding: 0; display: flex; flex-direction: column; max-height: 95vh; }

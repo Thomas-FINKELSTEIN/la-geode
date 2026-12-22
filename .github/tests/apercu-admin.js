@@ -35,7 +35,7 @@ http.createServer((req, res) => {
   if (p.startsWith('/images/')) { res.writeHead(302, { Location: 'https://lageode66.fr' + p }); return res.end(); }
   let fichier = null, type = 'text/plain; charset=utf-8';
   if (p === '/apercu/' || p === '/apercu/index.html') {
-    const html = fs.readFileSync(path.join(ADMIN, 'index.html'), 'utf8').replace('<script src="admin.js"></script>', MOCK + '<script src="admin.js"></script>');
+    const html = fs.readFileSync(path.join(ADMIN, 'index.html'), 'utf8').replace('<script>document.write(', () => MOCK + '<script>document.write(');
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' }); return res.end(html);
   }
   if (p === '/apercu/admin.js') { fichier = path.join(ADMIN, 'admin.js'); type = 'application/javascript; charset=utf-8'; }

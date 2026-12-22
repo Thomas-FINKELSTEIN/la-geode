@@ -43805,15 +43805,15 @@
               "stock": 1
             },
             {
-              "stripe": "https://buy.stripe.com/6oU8wQfAu5Vze6Y6hz2a73z",
+              "stripe": "https://buy.stripe.com/bJedRa73Y1Fj4wofS92a92r",
               "stripeProductId": "prod_VhS5WBGCqnheu2",
               "stripePriceId": "price_1Ug3BgLOfCA5mATulWjBsQTk",
-              "stripeLinkId": "plink_1Ug3BgLOfCA5mATuuL3NI6jm",
+              "stripeLinkId": "plink_1UpVupLOfCA5mATu0RUh9Tbw",
               "stripePrix": 3.26,
               "stripeMode": "live",
               "stripeNom": "Lingettes personnalisés fleur de vie",
               "stripeDesc": "Ces lingettes personnalisés fleur de vie présentent un imprimé géométrique sacré coloré sur un tissu doux. En lithothérapie, le motif de la fleur de vie est traditionnellement associé à l'harmonisation des énergies, au bien-être général et au renforcement de la vitalité intérieure. Ce produit convient parfaitement aux personnes souhaitant intégrer un symbole protecteur dans leur quotidien.",
-              "stripeStock": 3,
+              "stripeStock": 2,
               "epuise": false,
               "id": "lingettes-personnalises-fleur-de-vie-mwxmadgsokb7",
               "nom": "Lingettes personnalisés fleur de vie",
@@ -43824,10 +43824,10 @@
               "stock": 2
             },
             {
-              "stripe": "https://buy.stripe.com/00wbJ22NI3Nr3skdK12a92q",
+              "stripe": "https://buy.stripe.com/28E9AU2NIfw9gf621j2a92s",
               "stripeProductId": "prod_VhSAyZ9dwH7DIz",
               "stripePriceId": "price_1Ug3G9LOfCA5mATuYMh5DPSq",
-              "stripeLinkId": "plink_1UpVuELOfCA5mATuQEmcbaVx",
+              "stripeLinkId": "plink_1UpVuqLOfCA5mATuszHe09eY",
               "stripePrix": 3.26,
               "stripeMode": "live",
               "stripeNom": "Lingettes fleur de vie",
@@ -44001,7 +44001,17 @@
               "description": "Cette lingette arbre de vie beige présente un joli motif inspirant et chaleureux. En lithothérapie, elle est souvent associée à l'harmonie, à l'ancrage et à l'équilibre énergétique. Son usage pratique et doux en fait un accessoire idéal pour le quotidien.",
               "photo": "images/articles/lingette-arbre-de-vie-beige-mwxmx5pf6lsh.jpg",
               "prixBoutique": 2.9,
-              "stock": 4
+              "stock": 4,
+              "stripe": "https://buy.stripe.com/5kQeVefAu0Bf2og9tL2a92t",
+              "stripeProductId": "prod_VrEN1E7PzdxDWw",
+              "stripePriceId": "price_1UpVuqLOfCA5mATuYZHxIOqL",
+              "stripeLinkId": "plink_1UpVurLOfCA5mATuBhL62BxT",
+              "stripePrix": 3.26,
+              "stripeMode": "live",
+              "stripeNom": "Lingette arbre de vie beige",
+              "stripeDesc": "Cette lingette arbre de vie beige présente un joli motif inspirant et chaleureux. En lithothérapie, elle est souvent associée à l'harmonie, à l'ancrage et à l'équilibre énergétique. Son usage pratique et doux en fait un accessoire idéal pour le quotidien.",
+              "stripeStock": 4,
+              "epuise": false
             }
           ]
         },

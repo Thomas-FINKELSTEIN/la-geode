@@ -470,10 +470,7 @@
      Pendant que la gérante travaille, les robots (ventes Stripe, stock) peuvent
      modifier le catalogue sur GitHub. Ils ne touchent qu'à ces champs-là : */
   var CHAMPS_ROBOT = ['stripe', 'stripeProductId', 'stripePriceId', 'stripeLinkId',
-    'stripePrix', 'stripeMode', 'stripeNom', 'stripeDesc', 'stripeStock', 'epuise',
-    // Code-barres de la caisse : posé hors de l'admin (jamais saisi ici), donc
-    // traité comme un champ « robot » : la version en ligne fait toujours foi.
-    'codeBarres'];
+    'stripePrix', 'stripeMode', 'stripeNom', 'stripeDesc', 'stripeStock', 'epuise'];
 
   function chaqueArticle(cat, cb) {
     Object.keys(cat.themes || {}).forEach(function (t) {
@@ -1294,6 +1291,8 @@
       '<p class="hint" id="af-prix-hint"></p>' +
       '<label for="af-rayon">Rayon</label>' +
       '<select id="af-rayon">' + options + '</select>' +
+      '<label for="af-code">Code-barres de la caisse <span style="color:var(--faded);font-weight:300">(facultatif, jamais affiché sur le site)</span></label>' +
+      '<input id="af-code" inputmode="numeric" autocomplete="off" placeholder="Tapez-le ou scannez l\'étiquette" value="' + esc(source && source.codeBarres ? source.codeBarres : '') + '">' +
       '</div>' +
       '<div class="fiche-pied">' + pied + '</div>' +
       '</form>', 'fiche');
@@ -1347,6 +1346,8 @@
     });
     $('af-photo').addEventListener('change', function () { prendrePhoto($('af-photo').files[0]); });
     $('af-prix').addEventListener('input', majPrix);
+    // Une douchette envoie « Entrée » après le code : ne pas valider la fiche pour autant.
+    $('af-code').addEventListener('keydown', function (e) { if (e.key === 'Enter') e.preventDefault(); });
 
     // ✨ IA : envoie la photo au relais Cloudflare, remplit le nom et la description.
     var btnIa = box.querySelector('#af-ia');
@@ -1423,6 +1424,9 @@
       // Quantité obligatoire avec un prix (évite un stock illimité par oubli).
       if (ps !== '' && ss === '') { alert('Indiquez la quantité en stock. Si vous en avez beaucoup, mettez un grand nombre (par exemple 50).'); $('af-stock').focus(); return; }
 
+      var code = $('af-code').value.replace(/\s/g, '');
+      if (code !== '' && !/^\d{4,14}$/.test(code)) { alert('Code-barres invalide : il ne contient que des chiffres (souvent 13). Laissez la case vide si vous ne le connaissez pas.'); $('af-code').focus(); return; }
+
       var cible = rayonChoisi();
       var target = art || { id: slug(nom) + '-' + uid(), nom: '', prix: null, description: '', photo: null };
       target.nom = nom;
@@ -1431,6 +1435,7 @@
       target.prix = prixSite(pb);      // prix affiché/encaissé en ligne (frais inclus)
       target.stock = ss === '' ? null : Number(ss);
       target.description = $('af-desc').value.trim();
+      if (code) target.codeBarres = code; else delete target.codeBarres;   // admin seulement, jamais montré sur la vitrine
       if (photoTemp) {
         var path = 'images/articles/' + slug(nom) + '-' + uid() + '.jpg';
         state.pendingPhotos[path] = photoTemp;

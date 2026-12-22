@@ -470,7 +470,10 @@
      Pendant que la gérante travaille, les robots (ventes Stripe, stock) peuvent
      modifier le catalogue sur GitHub. Ils ne touchent qu'à ces champs-là : */
   var CHAMPS_ROBOT = ['stripe', 'stripeProductId', 'stripePriceId', 'stripeLinkId',
-    'stripePrix', 'stripeMode', 'stripeNom', 'stripeDesc', 'stripeStock', 'epuise'];
+    'stripePrix', 'stripeMode', 'stripeNom', 'stripeDesc', 'stripeStock', 'epuise',
+    // Code-barres de la caisse : posé hors de l'admin (jamais saisi ici), donc
+    // traité comme un champ « robot » : la version en ligne fait toujours foi.
+    'codeBarres'];
 
   function chaqueArticle(cat, cb) {
     Object.keys(cat.themes || {}).forEach(function (t) {
@@ -1097,9 +1100,16 @@
           var nomN = norm(art.nom);
           var score = 0;
           if (tokens.length) {
-            var hay = nomN + ' ' + norm(fam.nom) + ' ' + norm(theme.nom) + ' ' + norm(art.description || '');
+            // Code-barres de la caisse (admin seulement) : tapé ou scanné, avec
+            // ou sans les zéros du début.
+            var code = String(art.codeBarres || '');
+            var codeNu = code.replace(/^0+/, '');
+            var hay = nomN + ' ' + norm(fam.nom) + ' ' + norm(theme.nom) + ' ' + norm(art.description || '') + ' ' + code;
             // Recherche précise : TOUS les mots tapés doivent être présents.
-            if (!tokens.every(function (x) { return hay.indexOf(x) !== -1; })) return;
+            if (!tokens.every(function (x) {
+              return hay.indexOf(x) !== -1 || (codeNu && /^\d{6,}$/.test(x) && x.replace(/^0+/, '') === codeNu);
+            })) return;
+            if (codeNu && /^\d+$/.test(qJoin) && qJoin.replace(/^0+/, '') === codeNu) score += 2000;
             // Score : on remonte les correspondances dans le nom (les plus utiles).
             if (nomN === qJoin) score += 1000;
             else if (nomN.indexOf(qJoin) === 0) score += 500;

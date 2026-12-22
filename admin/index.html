@@ -352,6 +352,8 @@
     </div>
   </div>
 
-  <script src="admin.js"></script>
+  <!-- Toujours la derniere version du programme : sans ce numero, le navigateur
+       garde l'ancienne en memoire pendant 10 minutes apres une mise a jour. -->
+  <script>document.write('<script src="admin.js?v=' + Date.now() + '"><\/script>');</script>
 </body>
 </html>

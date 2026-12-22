@@ -208,6 +208,26 @@
       .inv-table td, .inv-table th { padding: 8px 6px; }
     }
 
+    /* ---- Ventes en magasin ---- */
+    button.btn-vendu { background: var(--ok); color: #0f241b; font-weight: 500; border-color: transparent; white-space: nowrap; }
+    button.btn-vendu:hover { background: var(--ok); filter: brightness(1.1); }
+    button.btn-vendu.grand { width: 100%; font-size: 19px; padding: 15px; border-radius: 14px; margin-bottom: 14px; }
+    .vente-art { margin: 10px 0 18px; font-size: 18px; line-height: 1.35; }
+    .vente-art span { display: block; font-size: 15px; color: var(--faded); margin-top: 2px; }
+    .vente-qte { display: flex; gap: 10px; align-items: stretch; }
+    .vente-qte input { flex: 1; text-align: center; font-size: 30px; padding: 10px; font-variant-numeric: tabular-nums; }
+    .vente-qte button { width: 64px; font-size: 28px; flex-shrink: 0; }
+    .inv-onglets { display: flex; gap: 8px; margin: 14px 0 16px; border-bottom: 1px solid var(--border); }
+    .inv-onglets button { background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0; color: var(--faded); font-size: 17px; padding: 10px 16px; margin-bottom: -1px; }
+    .inv-onglets button:hover { background: transparent; color: var(--ink); }
+    .inv-onglets button.actif { color: var(--ink); border-bottom-color: var(--accent); font-weight: 500; }
+    .inv-periodes { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+    .inv-periodes button.actif { background: var(--accent); color: #16131a; font-weight: 500; }
+    .inv-table.ventes .heure { color: var(--faded); white-space: nowrap; font-variant-numeric: tabular-nums; width: 1%; }
+    .vente-rayon { font-size: 13px; color: var(--faded); }
+    .inv-vide { text-align: center; padding: 34px 10px; font-size: 17px; }
+    .inv-vide span { font-size: 14.5px; color: var(--faded); }
+
     /* Fiche article : boutons toujours visibles en bas, plein écran sur téléphone */
     .modal.modal-fiche { padding: 2.5vh 14px; }
     .modal-box.fiche { max-width: 640px; padding: 0; display: flex; flex-direction: column; max-height: 95vh; }

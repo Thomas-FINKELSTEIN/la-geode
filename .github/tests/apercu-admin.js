@@ -21,6 +21,8 @@ localStorage.removeItem('geode-brouillon');
       if (/contents\\/data\\/catalogue\\.json/.test(u) && !(opts && opts.method)) {
         return charger().then(function (t) { return rep({ sha: 'apercu', encoding: 'base64', content: btoa(unescape(encodeURIComponent(t))) }); });
       }
+      // Ventes en magasin : aucune en ligne dans l'aperçu (fichier « absent »).
+      if (/contents\\/data\\/ventes\\.json/.test(u) && !(opts && opts.method)) return rep({ message: 'Not Found' }, 404);
       return rep({ message: 'Apercu local : lecture seule' }, 403);
     }
     if (u.indexOf('workers.dev') !== -1) return rep({ erreur: 'Apercu local' }, 403);

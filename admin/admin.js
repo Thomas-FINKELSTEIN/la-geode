@@ -16,6 +16,8 @@
   var RAW = 'https://raw.githubusercontent.com/' + OWNER + '/' + REPO + '/' + BRANCH + '/';
   var CATALOGUE_PATH = 'data/catalogue.json';
   var ACCES_PATH = 'admin/acces.json';
+  var VENTES_PATH = 'data/ventes.json';          // ventes en magasin (contenu chiffré)
+  var VENTES_KEY = 'geode-ventes-attente';       // ventes pas encore en ligne (dans le navigateur)
   var PBKDF2_ITERATIONS = 1000000;
   var PHOTO_MAX = 1200;
   var PHOTO_QUALITY = 0.82;
@@ -65,7 +67,14 @@
     limiteDate: 100,
     limiteRayon: {},      // nombre d'articles affichés par rayon (par paquets de 50)
     filtreRayon: {},      // texte du filtre de chaque gros rayon
-    dernierFamId: null    // rayon de la dernière fiche (rayon par défaut de « ＋ Nouvel article »)
+    dernierFamId: null,   // rayon de la dernière fiche (rayon par défaut de « ＋ Nouvel article »)
+    ventes: [],           // ventes en magasin déjà en ligne (déchiffrées)
+    ventesAttente: [],    // ventes saisies ici, pas encore en ligne
+    ventesAnnulees: [],   // identifiants de ventes en ligne à retirer
+    ventesChargees: false,
+    ventesErreur: false,
+    ventesPromesse: null,
+    ventesPeriode: '7j'
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -770,6 +779,14 @@
     row.onclick = function () { openArticleForm(fam, art); };
     var actions = document.createElement('div');
     actions.className = 'art-actions';
+    var vendu = document.createElement('button');
+    vendu.type = 'button';
+    vendu.className = 'mini btn-vendu';
+    vendu.textContent = '✓ Vendu';
+    vendu.title = 'Vendu en magasin : enregistrer la vente et retirer du stock';
+    vendu.setAttribute('aria-label', 'Vendu : « ' + art.nom + ' »');
+    vendu.onclick = function (e) { e.stopPropagation(); vendreArticle(fam, art); };
+    actions.appendChild(vendu);
     var dup = document.createElement('button');
     dup.type = 'button';
     dup.className = 'mini';
@@ -1271,6 +1288,7 @@
       '<button type="button" class="btn-menu discret" id="af-fermer" aria-label="Fermer la fiche">✕</button></div>' +
       '<form id="article-form" class="fiche-form" novalidate>' +
       '<div class="fiche-corps">' +
+      (art ? '<button type="button" id="af-vendu" class="btn-vendu grand">✓ Vendu</button>' : '') +
       '<div class="zone-photo" id="af-zone" tabindex="0" role="button" aria-label="Ajouter ou changer la photo">' +
       '<div id="af-zone-contenu" style="display:contents"></div></div>' +
       '<input id="af-photo" type="file" accept="image/*" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">' +
@@ -1460,6 +1478,8 @@
 
     box.querySelector('#af-cancel').onclick = closeModal;
     box.querySelector('#af-fermer').onclick = closeModal;
+    var btnVendu = box.querySelector('#af-vendu');
+    if (btnVendu) btnVendu.onclick = function () { vendreArticle(fam, art); };
     var del = box.querySelector('#af-delete');
     if (del) del.onclick = function () {
       if (confirm('Supprimer définitivement « ' + art.nom + ' » ?')) {
@@ -1579,13 +1599,18 @@
     function enregistrer() {
       var json = JSON.stringify(state.catalogue, null, 2);
       var photos = Object.keys(state.pendingPhotos);
-      instantane = { json: json, photos: photos, rev: state.rev };
+      var inst = { json: json, photos: photos, rev: state.rev };
+      instantane = inst;
       var fichiers = photos.map(function (p) { return { path: p, base64: state.pendingPhotos[p] }; });
       fichiers.push({ path: CATALOGUE_PATH, base64: b64EncodeUtf8(json) });
-      return committerFichiers(fichiers, auto
-        ? 'Catalogue : mise en ligne automatique depuis l\'administration'
-        : 'Catalogue : mise à jour depuis l\'administration',
-        { path: CATALOGUE_PATH, sha: state.sha });
+      // Ventes en magasin : jointes au même envoi (voir fichierVentes).
+      return fichierVentes(inst).then(function (fv) {
+        if (fv) fichiers.push(fv);
+        return committerFichiers(fichiers, auto
+          ? 'Catalogue : mise en ligne automatique depuis l\'administration'
+          : 'Catalogue : mise à jour depuis l\'administration',
+          { path: CATALOGUE_PATH, sha: state.sha });
+      });
     }
     // Le catalogue a bougé en ligne (robot Stripe/stock) : on fusionne puis on réessaie.
     function estConflit(e) { return /PAS_A_JOUR|fast forward|fast-forward|does not match|not match|409|422/i.test(e.message); }
@@ -1604,6 +1629,7 @@
       state.sha = res.shas[CATALOGUE_PATH];
       state.empreinte = empreinteSansRobot(JSON.parse(instantane.json));
       instantane.photos.forEach(function (p) { delete state.pendingPhotos[p]; });
+      ventesMisesEnLigne(instantane);
       state.nbModifs = Math.max(0, state.rev - instantane.rev);
       state.premiereModif = state.nbModifs ? Date.now() : null;
       state.autoEssaiApres = 0;
@@ -1648,6 +1674,10 @@
       $('statusbar').classList.remove('hidden');
       $('fab-nouvel-article').classList.remove('hidden');
       restaurerBrouillon();
+      // Ventes en magasin : celles restées en attente repartent, les autres se chargent en fond.
+      restaurerVentesLocales();
+      if ((state.ventesAttente.length || state.ventesAnnulees.length) && !state.nbModifs) markDirty();
+      chargerVentes();
       updateStatusbar();
       render();
     }).catch(function (e) {
@@ -1737,7 +1767,8 @@
   $('btn-menu').onclick = function (e) {
     e.stopPropagation();
     ouvrirMenu($('btn-menu'), [
-      { label: '🧮  Inventaire chiffré', action: ouvrirInventaire },
+      { label: '🧮  Inventaire chiffré', action: function () { ouvrirInventaire('stock'); } },
+      { label: '🧾  Ventes du magasin', action: function () { ouvrirInventaire('ventes'); } },
       { label: '📋  Exporter l\'inventaire (Excel)', action: exporterInventaire },
       { label: '❔  Comment ça marche', action: ouvrirAide },
       { label: '🔑  Changer le mot de passe', action: ouvrirMotDePasse },
@@ -1836,7 +1867,222 @@
     }).join('');
   }
 
-  function ouvrirInventaire() {
+  /* ---------- Ventes en magasin ----------
+     Le bouton « Vendu » d'un article demande la quantité, la retire du stock et
+     note la vente. Les ventes sont gardées dans data/ventes.json, CHIFFRÉES
+     (le dépôt est public : personne d'autre que l'admin ne peut les lire).
+     La clé vient du code d'accès : si ce code change un jour, il faut relire
+     le fichier avec l'ancien code puis le réécrire avec le nouveau. */
+
+  function octetsVersB64(u8) {
+    var s = '';
+    for (var i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+    return btoa(s);
+  }
+  function b64VersOctets(b64) {
+    var s = atob(b64), u = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+    return u;
+  }
+  function cleVentes() {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode('geode-ventes|' + state.token)).then(function (h) {
+      return crypto.subtle.importKey('raw', h, { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']);
+    });
+  }
+  function chiffrerVentes(liste) {
+    var iv = crypto.getRandomValues(new Uint8Array(12));
+    return cleVentes().then(function (cle) {
+      return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, cle, new TextEncoder().encode(JSON.stringify(liste)));
+    }).then(function (d) {
+      return { v: 1, info: 'Ventes en magasin. Contenu chiffre, lisible uniquement depuis l administration.',
+        maj: new Date().toISOString(), iv: octetsVersB64(iv), data: octetsVersB64(new Uint8Array(d)) };
+    });
+  }
+  function dechiffrerVentes(obj) {
+    if (!obj || !obj.data) return Promise.resolve([]);
+    return cleVentes().then(function (cle) {
+      return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64VersOctets(obj.iv) }, cle, b64VersOctets(obj.data));
+    }).then(function (d) {
+      var l = JSON.parse(new TextDecoder().decode(d));
+      return Array.isArray(l) ? l : [];
+    });
+  }
+  // Liste des ventes en ligne ([] si le fichier n'existe pas encore). Rejette si illisible.
+  function lireVentesEnLigne() {
+    return gh(VENTES_PATH).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error('Erreur ' + r.status);
+      return r.json().then(contenuDepuisMeta).then(function (t) { return JSON.parse(t); });
+    }).then(dechiffrerVentes);
+  }
+  function chargerVentes() {
+    if (state.ventesPromesse) return state.ventesPromesse;
+    state.ventesPromesse = lireVentesEnLigne().then(function (l) {
+      state.ventes = l; state.ventesChargees = true; state.ventesErreur = false;
+    }).catch(function () { state.ventesErreur = true; state.ventesPromesse = null; });
+    return state.ventesPromesse;
+  }
+
+  // Ventes pas encore en ligne : gardées dans le navigateur, jamais perdues.
+  function sauverVentesLocales() {
+    try {
+      if (!state.ventesAttente.length && !state.ventesAnnulees.length) localStorage.removeItem(VENTES_KEY);
+      else localStorage.setItem(VENTES_KEY, JSON.stringify({ attente: state.ventesAttente, annulees: state.ventesAnnulees }));
+    } catch (e) {}
+  }
+  function restaurerVentesLocales() {
+    try {
+      var b = JSON.parse(localStorage.getItem(VENTES_KEY) || 'null');
+      if (b) { state.ventesAttente = b.attente || []; state.ventesAnnulees = b.annulees || []; }
+    } catch (e) {}
+  }
+
+  /* Prépare le fichier des ventes à joindre à la mise en ligne : la liste en
+     ligne (relue à l'instant), moins les ventes annulées, plus les nouvelles.
+     Si la liste en ligne est illisible, on n'écrit RIEN (jamais d'écrasement) :
+     les ventes restent en attente et repartiront à la prochaine mise en ligne. */
+  function fichierVentes(inst) {
+    inst.ventesIds = []; inst.annulees = []; inst.ventesFusion = null;
+    if (!state.ventesAttente.length && !state.ventesAnnulees.length) return Promise.resolve(null);
+    var attente = state.ventesAttente.slice(), annulees = state.ventesAnnulees.slice();
+    return lireVentesEnLigne().then(function (enLigne) {
+      var vus = {};
+      var fusion = enLigne.filter(function (v) { return annulees.indexOf(v.id) === -1; });
+      fusion.forEach(function (v) { vus[v.id] = 1; });
+      attente.forEach(function (v) { if (!vus[v.id]) fusion.push(v); });
+      return chiffrerVentes(fusion).then(function (obj) {
+        inst.ventesIds = attente.map(function (v) { return v.id; });
+        inst.annulees = annulees;
+        inst.ventesFusion = fusion;
+        return { path: VENTES_PATH, base64: b64EncodeUtf8(JSON.stringify(obj)) };
+      });
+    }).catch(function () { state.ventesErreur = true; return null; });
+  }
+  function ventesMisesEnLigne(inst) {
+    if (!inst.ventesFusion) return;
+    state.ventes = inst.ventesFusion; state.ventesChargees = true; state.ventesErreur = false;
+    state.ventesAttente = state.ventesAttente.filter(function (v) { return inst.ventesIds.indexOf(v.id) === -1; });
+    state.ventesAnnulees = state.ventesAnnulees.filter(function (id) { return inst.annulees.indexOf(id) === -1; });
+    sauverVentesLocales();
+  }
+
+  // Toutes les ventes connues (en ligne + en attente, sans les annulées), la plus récente d'abord.
+  function toutesLesVentes() {
+    var vus = {}, l = [];
+    state.ventes.forEach(function (v) { if (state.ventesAnnulees.indexOf(v.id) === -1) { vus[v.id] = 1; l.push(v); } });
+    state.ventesAttente.forEach(function (v) { if (!vus[v.id]) l.push(v); });
+    return l.sort(function (a, b) { return b.t - a.t; });
+  }
+  function enAttente(v) { return state.ventesAttente.some(function (x) { return x.id === v.id; }); }
+  function centimesVente(v) { return v.prix == null ? 0 : Math.round(Number(v.prix) * 100) * v.q; }
+
+  /* Fenêtre « Vendu » : quantité, puis c'est retiré du stock. */
+  function vendreArticle(fam, art) {
+    var pb = art.prixBoutique != null ? art.prixBoutique : art.prix;
+    var prixC = pb == null || isNaN(Number(pb)) ? null : Math.round(Number(pb) * 100);
+    var stock = art.stock == null || isNaN(Number(art.stock)) ? null : Number(art.stock);
+    var box = openModal(
+      '<div class="inv-tete"><h2>Vendu</h2>' +
+      '<button type="button" class="btn-menu discret" id="vente-fermer" aria-label="Fermer">✕</button></div>' +
+      '<p class="vente-art"><b>' + esc(art.nom) + '</b><span>' +
+      (prixC === null ? 'Sans prix' : euros(prixC) + ' l\'unité') +
+      (stock === null ? '' : ' · en stock : ' + entier(stock)) + '</span></p>' +
+      '<form id="vente-form" novalidate>' +
+      '<label for="vente-q">Quantité vendue ?</label>' +
+      '<div class="vente-qte">' +
+      '<button type="button" id="vente-moins" aria-label="Une de moins">−</button>' +
+      '<input id="vente-q" inputmode="numeric" autocomplete="off" value="1">' +
+      '<button type="button" id="vente-plus" aria-label="Une de plus">＋</button>' +
+      '</div>' +
+      '<p class="hint" id="vente-hint"></p>' +
+      '<div class="form-actions">' +
+      '<button type="button" id="vente-annuler">Annuler</button>' +
+      '<span class="spacer"></span>' +
+      '<button type="submit" class="primary">✓ Valider la vente</button>' +
+      '</div></form>');
+    var champ = box.querySelector('#vente-q');
+    function quantite() {
+      var s = champ.value.replace(/\s/g, '');
+      return /^\d+$/.test(s) && Number(s) >= 1 ? Number(s) : null;
+    }
+    function maj() {
+      var q = quantite(), hint = box.querySelector('#vente-hint');
+      if (q === null) { hint.textContent = 'Écrivez un nombre entier, par exemple 1.'; hint.style.color = ''; return; }
+      var txt = prixC === null ? '' : 'Total : ' + euros(prixC * q);
+      if (stock !== null) {
+        if (q > stock) {
+          hint.textContent = '⚠ Il n\'y en a que ' + entier(stock) + ' en stock d\'après la boutique : le stock passera à 0.';
+          hint.style.color = '#e8b9bd';
+          return;
+        }
+        txt += (txt ? ' · ' : '') + 'il en restera ' + entier(stock - q) + ' en stock';
+      }
+      hint.textContent = txt; hint.style.color = '';
+    }
+    box.querySelector('#vente-moins').onclick = function () { champ.value = Math.max(1, (quantite() || 1) - 1); maj(); };
+    box.querySelector('#vente-plus').onclick = function () { champ.value = (quantite() || 0) + 1; maj(); };
+    champ.addEventListener('input', maj);
+    box.querySelector('#vente-fermer').onclick = closeModal;
+    box.querySelector('#vente-annuler').onclick = closeModal;
+    box.querySelector('#vente-form').onsubmit = function (ev) {
+      ev.preventDefault();
+      var q = quantite();
+      if (q === null) { alert('Quantité invalide : écrivez un nombre entier, par exemple 1.'); champ.focus(); return; }
+      var univers = '';
+      Object.keys(state.catalogue.themes).forEach(function (k) {
+        if ((state.catalogue.themes[k].familles || []).indexOf(fam) !== -1) univers = uInfo(k).nom;
+      });
+      state.ventesAttente.push({ id: uid(), t: Date.now(), art: art.id, nom: art.nom, rayon: fam.nom, univers: univers,
+        prix: prixC === null ? null : prixC / 100, q: q, code: art.codeBarres || '' });
+      var reste = null;
+      if (stock !== null) { reste = Math.max(0, stock - q); art.stock = reste; }
+      sauverVentesLocales();
+      markDirty(); closeModal(); render();
+      setStatus('✓ Vendu : ' + q + ' × ' + art.nom + (prixC === null ? '' : ' (' + euros(prixC * q) + ')') +
+        (reste === null ? '' : '. Reste ' + entier(reste) + ' en stock.'), true);
+      // Prêt pour l'article suivant : la recherche est sélectionnée (on peut scanner tout de suite).
+      var rech = $('admin-search');
+      if (rech && rech.value) { rech.focus(); rech.select(); }
+    };
+    maj();
+    champ.focus(); champ.select();
+  }
+
+  function annulerVente(v, apres) {
+    if (state.publication) { alert('Une mise en ligne est en cours : réessayez dans quelques secondes.'); return; }
+    if (!confirm('Annuler cette vente ?\n\n' + v.q + ' × ' + v.nom + '\n\nLa quantité est remise en stock.')) return;
+    var trouve = null;
+    chaqueArticle(state.catalogue, function (a) { if (a.id === v.art) trouve = a; });
+    if (trouve && trouve.stock != null && !isNaN(Number(trouve.stock))) trouve.stock = Number(trouve.stock) + v.q;
+    var i = -1;
+    state.ventesAttente.forEach(function (x, k) { if (x.id === v.id) i = k; });
+    if (i !== -1) state.ventesAttente.splice(i, 1);
+    else state.ventesAnnulees.push(v.id);
+    sauverVentesLocales();
+    markDirty(); render();
+    if (apres) apres();
+  }
+
+  /* ---------- Inventaire : fenêtre à deux onglets (Stock / Ventes) ---------- */
+
+  function ouvrirInventaire(onglet) {
+    onglet = onglet === 'ventes' ? 'ventes' : 'stock';
+    var box = openModal(
+      '<div class="inv-tete"><h2>Inventaire du magasin</h2>' +
+      '<button type="button" class="btn-menu discret" id="inv-fermer" aria-label="Fermer l\'inventaire">✕</button></div>' +
+      '<div class="inv-onglets" role="tablist">' +
+      '<button type="button" role="tab" id="inv-tab-stock" class="' + (onglet === 'stock' ? 'actif' : '') + '" aria-selected="' + (onglet === 'stock') + '">📦  Stock</button>' +
+      '<button type="button" role="tab" id="inv-tab-ventes" class="' + (onglet === 'ventes' ? 'actif' : '') + '" aria-selected="' + (onglet === 'ventes') + '">🧾  Ventes</button>' +
+      '</div>' +
+      '<div id="inv-corps"></div>', 'inventaire');
+    box.querySelector('#inv-fermer').onclick = closeModal;
+    box.querySelector('#inv-tab-stock').onclick = function () { if (onglet !== 'stock') ouvrirInventaire('stock'); };
+    box.querySelector('#inv-tab-ventes').onclick = function () { if (onglet !== 'ventes') ouvrirInventaire('ventes'); };
+    var corps = box.querySelector('#inv-corps');
+    if (onglet === 'stock') remplirStock(corps); else remplirVentes(corps);
+  }
+
+  function remplirStock(box) {
     var inv = calculInventaire();
     var quand = new Date();
     var ht = Math.round(inv.valeur / 1.2);
@@ -1861,9 +2107,7 @@
     blocAlerte(inv.sansQte, 'inv-sans-qte', 'sans quantité : non comptés dans l\'inventaire. Cliquez pour les voir.');
     blocAlerte(inv.sansPrix, 'inv-sans-prix', 'sans prix : comptés en pièces, mais pour 0 €. Cliquez pour les voir.');
 
-    var box = openModal(
-      '<div class="inv-tete"><h2>Inventaire du magasin</h2>' +
-      '<button type="button" class="btn-menu discret" id="inv-fermer" aria-label="Fermer l\'inventaire">✕</button></div>' +
+    box.innerHTML =
       '<p class="hint" style="margin-top:0">Au ' + esc(dateInventaire(quand)) + '. Valeurs au prix de vente en boutique, toutes taxes comprises.</p>' +
       '<div class="inv-tuiles">' +
       '<div class="inv-tuile principale"><div class="etiq">Valeur du stock</div><div class="val">' + euros(inv.valeur) + '</div>' +
@@ -1885,7 +2129,7 @@
       '<button type="button" id="inv-excel">📋  Télécharger (Excel)</button>' +
       '<span class="spacer"></span>' +
       '<button type="button" class="primary" id="inv-ok">Fermer</button>' +
-      '</div>', 'inventaire');
+      '</div>';
 
     // Détail d'un rayon : rempli au premier clic seulement (rapide même avec 2 500 articles).
     function basculer(tr) {
@@ -1925,11 +2169,187 @@
     remplirAlerte('inv-sans-qte', inv.sansQte);
     remplirAlerte('inv-sans-prix', inv.sansPrix);
 
-    box.querySelector('#inv-fermer').onclick = closeModal;
     box.querySelector('#inv-ok').onclick = closeModal;
     box.querySelector('#inv-imprimer').onclick = function () { imprimerInventaire(inv, quand, false); };
     box.querySelector('#inv-imprimer-detail').onclick = function () { imprimerInventaire(inv, quand, true); };
     box.querySelector('#inv-excel').onclick = function () { telechargerInventaireChiffre(inv, quand); };
+  }
+
+  /* ----- Onglet Ventes ----- */
+
+  var PERIODES = [
+    { cle: 'jour', nom: 'Aujourd\'hui' },
+    { cle: '7j', nom: '7 derniers jours' },
+    { cle: 'mois', nom: 'Ce mois-ci' },
+    { cle: 'tout', nom: 'Tout' }
+  ];
+  function debutPeriode(cle) {
+    var d = new Date();
+    var minuit = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    if (cle === 'jour') return minuit;
+    if (cle === '7j') return new Date(d.getFullYear(), d.getMonth(), d.getDate() - 6).getTime();
+    if (cle === 'mois') return new Date(d.getFullYear(), d.getMonth(), 1).getTime();
+    return 0;
+  }
+  function sommeVentes(liste) {
+    var s = { ca: 0, pieces: 0, n: liste.length };
+    liste.forEach(function (v) { s.ca += centimesVente(v); s.pieces += v.q; });
+    return s;
+  }
+  function jourLong(t) {
+    var s = new Date(t).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  // Regroupe par jour : [{ jour, t, ventes, somme }], du plus récent au plus ancien.
+  function ventesParJour(liste) {
+    var jours = [], courant = null;
+    liste.forEach(function (v) {
+      var cle = new Date(v.t).toDateString();
+      if (!courant || courant.cle !== cle) { courant = { cle: cle, t: v.t, ventes: [] }; jours.push(courant); }
+      courant.ventes.push(v);
+    });
+    jours.forEach(function (j) { j.somme = sommeVentes(j.ventes); });
+    return jours;
+  }
+
+  var VENTES_MAX = 400;   // lignes affichées à l'écran (l'export et l'impression ont tout)
+
+  function remplirVentes(corps) {
+    if (!state.ventesChargees && !state.ventesErreur) {
+      corps.innerHTML = '<p class="hint">Chargement des ventes…</p>';
+      chargerVentes().then(function () { if (document.body.contains(corps)) remplirVentes(corps); });
+      return;
+    }
+    var toutes = toutesLesVentes();
+    var periode = state.ventesPeriode;
+    var debut = debutPeriode(periode);
+    var liste = toutes.filter(function (v) { return v.t >= debut; });
+    var total = sommeVentes(liste);
+    var nomPeriode = PERIODES.filter(function (p) { return p.cle === periode; })[0].nom;
+
+    function tuile(titre, cle, principale) {
+      var d = debutPeriode(cle);
+      var s = sommeVentes(toutes.filter(function (v) { return v.t >= d; }));
+      return '<div class="inv-tuile' + (principale ? ' principale' : '') + '"><div class="etiq">' + titre + '</div>' +
+        '<div class="val">' + euros(s.ca) + '</div>' +
+        '<div class="sous">' + pluriel(s.pieces, 'pièce') + ' · ' + pluriel(s.n, 'vente') + '</div></div>';
+    }
+
+    var lignes = '', affichees = 0;
+    ventesParJour(liste).forEach(function (j) {
+      if (affichees >= VENTES_MAX) return;
+      lignes += '<tr class="inv-univers"><td colspan="2">' + esc(jourLong(j.t)) + '</td>' +
+        '<td class="num">' + entier(j.somme.pieces) + '</td><td></td><td class="num">' + euros(j.somme.ca) + '</td><td></td></tr>';
+      j.ventes.forEach(function (v) {
+        if (affichees >= VENTES_MAX) return;
+        affichees++;
+        lignes += '<tr><td class="heure">' + esc(heureAjout(v.t)) + '</td>' +
+          '<td>' + esc(v.nom) + '<div class="vente-rayon">' + esc(v.rayon || '') +
+          (enAttente(v) ? ' · <i>pas encore en ligne</i>' : '') + '</div></td>' +
+          '<td class="num">' + entier(v.q) + '</td>' +
+          '<td class="num">' + (v.prix == null ? 'sans prix' : euros(Math.round(Number(v.prix) * 100))) + '</td>' +
+          '<td class="num">' + euros(centimesVente(v)) + '</td>' +
+          '<td class="num"><button type="button" class="mini discret vente-annuler" data-id="' + esc(v.id) + '" title="Annuler cette vente et remettre la quantité en stock">Annuler</button></td></tr>';
+      });
+    });
+
+    corps.innerHTML =
+      '<p class="hint" style="margin-top:0">Ventes en magasin enregistrées avec le bouton « Vendu », au prix boutique. Les paiements faits sur le site n\'y figurent pas.</p>' +
+      (state.ventesErreur
+        ? '<div class="inv-alerte" style="padding:12px 14px">⚠ Les ventes déjà en ligne n\'ont pas pu être lues (connexion ?). Seules celles de cet appareil sont affichées. ' +
+          '<button type="button" class="mini" id="ventes-reessayer">Réessayer</button></div>'
+        : '') +
+      '<div class="inv-tuiles">' + tuile('Aujourd\'hui', 'jour', true) + tuile('7 derniers jours', '7j') + tuile('Ce mois-ci', 'mois') + '</div>' +
+      '<div class="inv-periodes">' + PERIODES.map(function (p) {
+        return '<button type="button" class="mini' + (p.cle === periode ? ' actif' : '') + '" data-periode="' + p.cle + '">' + esc(p.nom) + '</button>';
+      }).join('') + '</div>' +
+      (liste.length
+        ? '<div class="inv-scroll"><table class="inv-table ventes"><thead><tr><th>Heure</th><th>Article</th><th class="num">Qté</th><th class="num">Prix</th><th class="num">Total</th><th></th></tr></thead>' +
+          '<tbody>' + lignes + '</tbody>' +
+          '<tfoot><tr><td colspan="2">Total · ' + esc(nomPeriode.toLowerCase()) + '</td><td class="num">' + entier(total.pieces) + '</td><td></td><td class="num">' + euros(total.ca) + '</td><td></td></tr></tfoot>' +
+          '</table></div>' +
+          (liste.length > VENTES_MAX ? '<p class="hint">Les ' + VENTES_MAX + ' ventes les plus récentes sont affichées. Tout est dans le fichier Excel et dans l\'impression.</p>' : '')
+        : '<p class="inv-vide">Aucune vente sur cette période.<br><span>Pour en enregistrer une : bouton « ✓ Vendu » sur la ligne de l\'article.</span></p>') +
+      '<div class="form-actions">' +
+      '<button type="button" id="ventes-imprimer"' + (liste.length ? '' : ' disabled') + '>🖨  Imprimer</button>' +
+      '<button type="button" id="ventes-excel"' + (liste.length ? '' : ' disabled') + '>📋  Télécharger (Excel)</button>' +
+      '<span class="spacer"></span>' +
+      '<button type="button" class="primary" id="inv-ok">Fermer</button>' +
+      '</div>';
+
+    Array.prototype.forEach.call(corps.querySelectorAll('[data-periode]'), function (b) {
+      b.onclick = function () { state.ventesPeriode = b.getAttribute('data-periode'); remplirVentes(corps); };
+    });
+    Array.prototype.forEach.call(corps.querySelectorAll('.vente-annuler'), function (b) {
+      b.onclick = function () {
+        var id = b.getAttribute('data-id');
+        var v = toutes.filter(function (x) { return x.id === id; })[0];
+        if (v) annulerVente(v, function () { remplirVentes(corps); });
+      };
+    });
+    var re = corps.querySelector('#ventes-reessayer');
+    if (re) re.onclick = function () { state.ventesErreur = false; remplirVentes(corps); };
+    corps.querySelector('#inv-ok').onclick = closeModal;
+    corps.querySelector('#ventes-imprimer').onclick = function () { imprimerVentes(liste, nomPeriode); };
+    corps.querySelector('#ventes-excel').onclick = function () { telechargerVentes(liste); };
+  }
+
+  function imprimerVentes(liste, nomPeriode) {
+    var total = sommeVentes(liste);
+    var h = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Ventes La Géode, ' + esc(nomPeriode) + '</title><style>' +
+      'body{font-family:Arial,Helvetica,sans-serif;color:#111;margin:24px;font-size:12px}' +
+      'h1{font-size:22px;margin:0 0 2px}.sous{color:#555;margin:0 0 14px}' +
+      '.tot{display:flex;gap:28px;margin:12px 0 14px}.tot div{border:1px solid #999;border-radius:6px;padding:8px 14px}.tot b{display:block;font-size:17px}' +
+      'table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:3px 6px;border-bottom:1px solid #ccc;vertical-align:top}' +
+      'th{font-size:11px;text-transform:uppercase;color:#555}.num{text-align:right;white-space:nowrap}.gris{color:#555}' +
+      'tr.j td{font-weight:bold;background:#eee;border-top:2px solid #111}tfoot td{font-weight:bold;border-top:2px solid #111;font-size:13px}' +
+      'thead{display:table-header-group}tr{page-break-inside:avoid}' +
+      '</style></head><body>' +
+      '<h1>La Géode, le showroom</h1>' +
+      '<p class="sous">Ventes en magasin · ' + esc(nomPeriode.toLowerCase()) + ' · imprimé le ' + esc(dateInventaire(new Date())) + '. Montants au prix boutique, toutes taxes comprises.</p>' +
+      '<div class="tot"><div>Total des ventes<b>' + euros(total.ca) + '</b></div>' +
+      '<div>Hors taxes (TVA 20 %)<b>' + euros(Math.round(total.ca / 1.2)) + '</b></div>' +
+      '<div>Pièces vendues<b>' + entier(total.pieces) + '</b></div><div>Ventes<b>' + entier(total.n) + '</b></div></div>' +
+      '<table><thead><tr><th>Heure</th><th>Article</th><th>Rayon</th><th class="num">Qté</th><th class="num">Prix</th><th class="num">Total</th></tr></thead><tbody>';
+    ventesParJour(liste).forEach(function (j) {
+      h += '<tr class="j"><td colspan="3">' + esc(jourLong(j.t)) + '</td><td class="num">' + entier(j.somme.pieces) + '</td><td></td><td class="num">' + euros(j.somme.ca) + '</td></tr>';
+      j.ventes.forEach(function (v) {
+        h += '<tr><td>' + esc(heureAjout(v.t)) + '</td><td>' + esc(v.nom) + '</td><td class="gris">' + esc(v.rayon || '') + '</td>' +
+          '<td class="num">' + entier(v.q) + '</td><td class="num">' + (v.prix == null ? '' : euros(Math.round(Number(v.prix) * 100))) + '</td>' +
+          '<td class="num">' + euros(centimesVente(v)) + '</td></tr>';
+      });
+    });
+    h += '</tbody><tfoot><tr><td colspan="3">Total</td><td class="num">' + entier(total.pieces) + '</td><td></td><td class="num">' + euros(total.ca) + '</td></tr></tfoot></table></body></html>';
+    var w = window.open('', '_blank');
+    if (!w) { alert('Le navigateur a bloqué la fenêtre d\'impression. Autorisez les fenêtres pour ce site, puis recommencez.'); return; }
+    w.document.open(); w.document.write(h); w.document.close();
+    w.focus();
+    setTimeout(function () { try { w.print(); } catch (e) {} }, 400);
+  }
+
+  function telechargerVentes(liste) {
+    var nb = function (c) { return (c / 100).toFixed(2).replace('.', ','); };
+    var lignes = [['Date', 'Heure', 'Article', 'Rayon', 'Univers', 'Code-barres', 'Quantité', 'Prix boutique (€)', 'Total (€)']];
+    liste.forEach(function (v) {
+      var d = new Date(v.t);
+      lignes.push([
+        String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear(),
+        String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'),
+        v.nom, v.rayon || '', v.univers || '', v.code ? '="' + v.code + '"' : '', v.q,
+        v.prix == null ? '' : nb(Math.round(Number(v.prix) * 100)), nb(centimesVente(v))
+      ]);
+    });
+    var total = sommeVentes(liste);
+    lignes.push(['TOTAL', '', '', '', '', '', total.pieces, '', nb(total.ca)]);
+    var csv = '\ufeff' + lignes.map(function (l) {
+      return l.map(function (c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(';');
+    }).join('\r\n');
+    var d = new Date();
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    a.download = 'ventes-la-geode-' + d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') + '.csv';
+    a.click();
+    URL.revokeObjectURL(a.href);
   }
 
   // Page blanche prête à imprimer (ou à enregistrer en PDF), ouverte dans un nouvel onglet.

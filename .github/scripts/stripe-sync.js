@@ -104,6 +104,22 @@ async function syncArticle(art) {
   const desc = art.description || '';
   const stock = stockValeur(art.stock);
 
+  // Stock à 0 (tout est vendu, par exemple en magasin) : plus de vente en ligne.
+  // Sans cette règle, 0 serait lu comme « stock illimité ».
+  if (art.stock !== null && art.stock !== undefined && art.stock !== '' && Number(art.stock) === 0) {
+    if (art.stripeStock !== 0 || !art.epuise) {
+      if (art.stripeLinkId) {
+        await stripe('POST', 'payment_links/' + art.stripeLinkId, { active: 'false' })
+          .catch((e) => console.warn(`  (désactivation du lien impossible : ${e.message})`));
+      }
+      art.stripeStock = 0;
+      art.epuise = true;
+      changed = true;
+      console.log(`- « ${art.nom} » : stock à 0, vente en ligne arrêtée`);
+    }
+    return changed;
+  }
+
   // Produit
   if (!art.stripeProductId) {
     const params = { name: art.nom };

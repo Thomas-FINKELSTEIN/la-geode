@@ -13499,13 +13499,6 @@
               "codeBarres": "000556688523"
             },
             {
-              "id": "unakite-donut-3cm-mtcr4m4ljigb",
-              "nom": "Unakite 3 cm",
-              "prix": 9.57,
-              "description": "Ce pendentif en unakite de 3 cm allie la douceur des tons verts et roses pour un équilibre harmonieux. Pierre de paix et de réconfort, elle est souvent utilisée en lithothérapie pour apaiser les émotions, favoriser la sérénité et renforcer la connexion à la nature. Parfaite pour une énergie apaisante au quotidien, elle s’accorde aussi bien avec les styles bohèmes que minimalistes. Apaise les chagrins et les peines, pierre d'instropection .",
-              "photo": "images/articles/unakite-donut-3cm-mtcr4m4lag34.jpg",
-              "prixBoutique": 9,
-              "stock": 4,
               "stripe": "https://buy.stripe.com/5kQ8wQ882do1aUMgWd2a92E",
               "stripeProductId": "prod_V9fSnsCHHdcRop",
               "stripePriceId": "price_1U9M7yLOfCA5mATuzCvtyZtv",
@@ -13515,7 +13508,14 @@
               "stripeNom": "Unakite 3 cm",
               "stripeDesc": "Ce pendentif en unakite de 3 cm allie la douceur des tons verts et roses pour un équilibre harmonieux. Pierre de paix et de réconfort, elle est souvent utilisée en lithothérapie pour apaiser les émotions, favoriser la sérénité et renforcer la connexion à la nature. Parfaite pour une énergie apaisante au quotidien, elle s’accorde aussi bien avec les styles bohèmes que minimalistes. Apaise les chagrins et les peines, pierre d'instropection .",
               "stripeStock": 4,
-              "epuise": false
+              "epuise": false,
+              "id": "unakite-donut-3cm-mtcr4m4ljigb",
+              "nom": "Unakite 3 cm",
+              "prix": 9.57,
+              "description": "Ce pendentif en unakite de 3 cm allie la douceur des tons verts et roses pour un équilibre harmonieux. Pierre de paix et de réconfort, elle est souvent utilisée en lithothérapie pour apaiser les émotions, favoriser la sérénité et renforcer la connexion à la nature. Parfaite pour une énergie apaisante au quotidien, elle s’accorde aussi bien avec les styles bohèmes que minimalistes. Apaise les chagrins et les peines, pierre d'instropection .",
+              "photo": "images/articles/unakite-donut-3cm-mtcr4m4lag34.jpg",
+              "prixBoutique": 9,
+              "stock": 4
             },
             {
               "id": "jaspe-dalmatien-donut-3cm-mtcr7yppvra2",
@@ -14124,26 +14124,6 @@
               "stripeStock": 1,
               "epuise": false,
               "codeBarres": "0000000039475"
-            },
-            {
-              "id": "agate-mousse-donut-3cm-mtd69yr7zhte",
-              "nom": "Agate mousse 3 cm",
-              "prix": 12.67,
-              "description": "Ce pendentif en forme de donut de 3 cm met en valeur l'agate mousse, une pierre douce et apaisante aux reflets bleutés et verts. Connue en lithothérapie pour ses vertus équilibrantes, elle favorise la sérénité et aide à apaiser les émotions. Parfaite pour ceux qui cherchent à retrouver calme et harmonie au quotidien, elle est idéale à porter près du cœur pour en ressentir pleinement les bienfaits.",
-              "photo": "images/articles/agate-mousse-donut-3cm-mtd69yr76ix9.jpg",
-              "prixBoutique": 12,
-              "stock": 1,
-              "stripe": "https://buy.stripe.com/8x23cw9c697LbYQ21j2881X",
-              "stripeProductId": "prod_V9mIhiAzpvrSrn",
-              "stripePriceId": "price_1U9SkOLOfCA5mATuMiHO1v7e",
-              "stripeLinkId": "plink_1U9SkOLOfCA5mATujEKFW1nD",
-              "stripePrix": 12.67,
-              "stripeMode": "live",
-              "stripeNom": "Agate mousse 3 cm",
-              "stripeDesc": "Ce pendentif en forme de donut de 3 cm met en valeur l'agate mousse, une pierre douce et apaisante aux reflets bleutés et verts. Connue en lithothérapie pour ses vertus équilibrantes, elle favorise la sérénité et aide à apaiser les émotions. Parfaite pour ceux qui cherchent à retrouver calme et harmonie au quotidien, elle est idéale à porter près du cœur pour en ressentir pleinement les bienfaits.",
-              "stripeStock": 1,
-              "epuise": false,
-              "codeBarres": "8720088294918"
             },
             {
               "id": "pendentif-obsidienne-donut-3cm-mtd6dy8jxjf5",
@@ -25707,13 +25687,6 @@
               "codeBarres": "0012374583843"
             },
             {
-              "id": "bracelet-unakite-10-mm-mtll56euhep2",
-              "nom": "Bracelet unakite 10 mm",
-              "prix": 12.15,
-              "description": "Ce bracelet en unakite allie des reflets noirs profonds et des éclats dorés pour un équilibre visuel harmonieux. La pierre unakite est souvent associée à la stabilité émotionnelle et à la protection, aidant à apaiser les tensions et à renforcer la confiance en soi. Parfait pour une utilisation quotidienne, ce bracelet apporte une touche élégante tout en favorisant un sentiment de calme et de sérénité.",
-              "photo": "images/articles/bracelet-unakite-10-mm-mtllfhsnjv9d.jpg",
-              "prixBoutique": 11.5,
-              "stock": 4,
               "stripe": "https://buy.stripe.com/aFabJ23RMfw91kc7lD2a92F",
               "stripeProductId": "prod_VBz3IKC7Gvpx5t",
               "stripePriceId": "price_1UBb5HLOfCA5mATudf0XRUUM",
@@ -25724,6 +25697,13 @@
               "stripeDesc": "Ce bracelet en unakite allie des reflets noirs profonds et des éclats dorés pour un équilibre visuel harmonieux. La pierre unakite est souvent associée à la stabilité émotionnelle et à la protection, aidant à apaiser les tensions et à renforcer la confiance en soi. Parfait pour une utilisation quotidienne, ce bracelet apporte une touche élégante tout en favorisant un sentiment de calme et de sérénité.",
               "stripeStock": 4,
               "epuise": false,
+              "id": "bracelet-unakite-10-mm-mtll56euhep2",
+              "nom": "Bracelet unakite 10 mm",
+              "prix": 12.15,
+              "description": "Ce bracelet en unakite allie des reflets noirs profonds et des éclats dorés pour un équilibre visuel harmonieux. La pierre unakite est souvent associée à la stabilité émotionnelle et à la protection, aidant à apaiser les tensions et à renforcer la confiance en soi. Parfait pour une utilisation quotidienne, ce bracelet apporte une touche élégante tout en favorisant un sentiment de calme et de sérénité.",
+              "photo": "images/articles/bracelet-unakite-10-mm-mtllfhsnjv9d.jpg",
+              "prixBoutique": 11.5,
+              "stock": 4,
               "codeBarres": "0001249162139"
             },
             {

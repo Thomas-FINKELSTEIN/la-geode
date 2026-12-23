@@ -45,13 +45,6 @@
               "codeBarres": "0012492165891"
             },
             {
-              "id": "bracelet-trio-tigre-taureau-faucon-6-mm-mugl9vzylsyc",
-              "nom": "Bracelet trio tigre taureau faucon 6 mm",
-              "prix": 13.18,
-              "description": "Ce bracelet en pierres naturelles associe les énergies puissantes du tigre, du taureau et du faucon pour un équilibre harmonieux. Parfait pour renforcer la confiance en soi, la stabilité et la détermination, il est idéal pour porter au quotidien. Ses pierres aux couleurs variées apportent une touche d'élégance et de dynamisme à votre style.",
-              "photo": "images/articles/bracelet-trio-tigre-taureau-faucon-6-mm-mugl9vzyc3ft.jpg",
-              "prixBoutique": 12.5,
-              "stock": 1,
               "stripeProductId": "prod_VK6z6hOcDSCQq4",
               "stripeMode": "live",
               "stripeNom": "Bracelet trio tigre taureau faucon 6 mm",
@@ -61,7 +54,14 @@
               "stripeLinkId": "plink_1UprMhLOfCA5mATun4I2tDxb",
               "stripe": "https://buy.stripe.com/eVq6oIbke3Nr7IA6hz2a92J",
               "stripeStock": 1,
-              "epuise": false
+              "epuise": false,
+              "id": "bracelet-trio-tigre-taureau-faucon-6-mm-mugl9vzylsyc",
+              "nom": "Bracelet trio tigre taureau faucon 6 mm",
+              "prix": 13.18,
+              "description": "Ce bracelet en pierres naturelles associe les énergies puissantes du tigre, du taureau et du faucon pour un équilibre harmonieux. Parfait pour renforcer la confiance en soi, la stabilité et la détermination, il est idéal pour porter au quotidien. Ses pierres aux couleurs variées apportent une touche d'élégance et de dynamisme à votre style.",
+              "photo": "images/articles/bracelet-trio-tigre-taureau-faucon-6-mm-mugl9vzyc3ft.jpg",
+              "prixBoutique": 12.5,
+              "stock": 1
             },
             {
               "id": "bracelet-phrenite-10-mm-mugljsho608z",
@@ -14242,13 +14242,6 @@
               "codeBarres": "0007788389884"
             },
             {
-              "id": "pendentif-cristal-de-roche-goutte-mttx02hu8e2f",
-              "nom": "Pendentif cristal de roche goutte",
-              "prix": 18.87,
-              "description": "Ce pendentif en cristal de roche goutte est une pièce élégante et intemporelle qui capte la lumière pour créer une douce énergie apaisante. En lithothérapie, le cristal de roche est souvent associé à l’amplification des intentions, à la purification des énergies et à l’harmonisation des émotions. Parfait pour porter au quotidien, il est idéal pour ceux qui cherchent à renforcer leur connexion spirituelle ou simplement à ajouter une touche de pureté et de clarté à leur quotidien.",
-              "photo": "images/articles/pendentif-cristal-de-roche-goutte-mttx02humes7.jpg",
-              "prixBoutique": 18,
-              "stock": 2,
               "stripe": "https://buy.stripe.com/00wbJ25ZUbfT2ogdK12a92O",
               "stripeProductId": "prod_VEARqD7e50wmTQ",
               "stripePriceId": "price_1UDi6cLOfCA5mATuRyDxyVcU",
@@ -14258,7 +14251,14 @@
               "stripeNom": "Pendentif cristal de roche goutte",
               "stripeDesc": "Ce pendentif en cristal de roche goutte est une pièce élégante et intemporelle qui capte la lumière pour créer une douce énergie apaisante. En lithothérapie, le cristal de roche est souvent associé à l’amplification des intentions, à la purification des énergies et à l’harmonisation des émotions. Parfait pour porter au quotidien, il est idéal pour ceux qui cherchent à renforcer leur connexion spirituelle ou simplement à ajouter une touche de pureté et de clarté à leur quotidien.",
               "stripeStock": 2,
-              "epuise": false
+              "epuise": false,
+              "id": "pendentif-cristal-de-roche-goutte-mttx02hu8e2f",
+              "nom": "Pendentif cristal de roche goutte",
+              "prix": 18.87,
+              "description": "Ce pendentif en cristal de roche goutte est une pièce élégante et intemporelle qui capte la lumière pour créer une douce énergie apaisante. En lithothérapie, le cristal de roche est souvent associé à l’amplification des intentions, à la purification des énergies et à l’harmonisation des émotions. Parfait pour porter au quotidien, il est idéal pour ceux qui cherchent à renforcer leur connexion spirituelle ou simplement à ajouter une touche de pureté et de clarté à leur quotidien.",
+              "photo": "images/articles/pendentif-cristal-de-roche-goutte-mttx02humes7.jpg",
+              "prixBoutique": 18,
+              "stock": 2
             },
             {
               "id": "pendentif-cristal-de-roche-en-cercle-mttx6apv5l3q",
@@ -29102,26 +29102,6 @@
               "codeBarres": "0000096859889"
             },
             {
-              "id": "pendule-generateur-tourmaline-noire-7-cm-mtsewggnqgb0",
-              "nom": "Pendule générateur tourmaline noire 7 cm",
-              "prix": 24.97,
-              "description": "Pendule générateur tourmaline noire 7 cm",
-              "photo": "images/articles/pendule-generateur-tourmaline-noire-7-cm-mtsewggn9n71.jpg",
-              "prixBoutique": 23.9,
-              "stock": 1,
-              "stripeProductId": "prod_VDm1ybhodm7dcc",
-              "stripeMode": "live",
-              "stripeNom": "Pendule générateur tourmaline noire 7 cm",
-              "stripeDesc": "Pendule générateur tourmaline noire 7 cm",
-              "stripePriceId": "price_1UDKTYLOfCA5mATu4fDKU8HS",
-              "stripePrix": 24.97,
-              "stripeLinkId": "plink_1UDKTYLOfCA5mATuXCFX8JUX",
-              "stripe": "https://buy.stripe.com/00w5kE0FA6ZD3sk35n2892b",
-              "stripeStock": 1,
-              "epuise": false,
-              "codeBarres": "0000096859889"
-            },
-            {
               "id": "pendule-tourmaline-noire-5-cm-mtsm6pu2sabm",
               "nom": "Pendule tourmaline noire  5 cm",
               "prix": 20.83,
@@ -37626,13 +37606,6 @@
               "epuise": false
             },
             {
-              "id": "satya-arbre-de-vie-encens-mx67443kv01w",
-              "nom": "Satya arbre de vie encens",
-              "prix": 2.85,
-              "description": "Cet encens Satya arbre de vie diffuse un parfum délicat et enveloppant qui invite à la détente. En lithothérapie, il est souvent associé à la sérénité, à l'équilibre et au renouveau énergétique. Son usage quotidien en fait un allié précieux pour harmoniser votre espace et favoriser le bien-être.",
-              "photo": "images/articles/satya-arbre-de-vie-encens-mx67443k6sz6.jpg",
-              "prixBoutique": 2.5,
-              "stock": 27,
               "stripe": "https://buy.stripe.com/bJe6oI8826ZD6EweO52a92L",
               "stripeProductId": "prod_VjhXpI34xgiElq",
               "stripePriceId": "price_1UiE7zLOfCA5mATu65dkqWrT",
@@ -37642,7 +37615,14 @@
               "stripeNom": "Satya arbre de vie encens",
               "stripeDesc": "Cet encens Satya arbre de vie diffuse un parfum délicat et enveloppant qui invite à la détente. En lithothérapie, il est souvent associé à la sérénité, à l'équilibre et au renouveau énergétique. Son usage quotidien en fait un allié précieux pour harmoniser votre espace et favoriser le bien-être.",
               "stripeStock": 27,
-              "epuise": false
+              "epuise": false,
+              "id": "satya-arbre-de-vie-encens-mx67443kv01w",
+              "nom": "Satya arbre de vie encens",
+              "prix": 2.85,
+              "description": "Cet encens Satya arbre de vie diffuse un parfum délicat et enveloppant qui invite à la détente. En lithothérapie, il est souvent associé à la sérénité, à l'équilibre et au renouveau énergétique. Son usage quotidien en fait un allié précieux pour harmoniser votre espace et favoriser le bien-être.",
+              "photo": "images/articles/satya-arbre-de-vie-encens-mx67443k6sz6.jpg",
+              "prixBoutique": 2.5,
+              "stock": 27
             },
             {
               "id": "namaste-satya-encens-mx676q8xqn79",
@@ -39013,13 +38993,6 @@
               "epuise": false
             },
             {
-              "id": "krishan-reiki-encens-mx934n5tep1k",
-              "nom": "KRISHAN Reiki encens",
-              "prix": 2.85,
-              "description": "Cet encens KRISHAN Reiki est connu pour son parfum apaisant et enveloppant. En lithothérapie, il est traditionnellement utilisé pour purifier l'air, favoriser la relaxation et harmoniser les énergies. Il convient parfaitement pour créer une atmosphère sereine et propice à la méditation ou au bien-être personnel.",
-              "photo": "images/articles/krishan-reiki-encens-mx934n5tbmpz.jpg",
-              "prixBoutique": 2.5,
-              "stock": 4,
               "stripe": "https://buy.stripe.com/9B628sfAu3Nr3sk21j2a92M",
               "stripeProductId": "prod_VkSUHrCIa7nU13",
               "stripePriceId": "price_1UixZoLOfCA5mATuyQQ0urGT",
@@ -39029,7 +39002,14 @@
               "stripeNom": "KRISHAN Reiki encens",
               "stripeDesc": "Cet encens KRISHAN Reiki est connu pour son parfum apaisant et enveloppant. En lithothérapie, il est traditionnellement utilisé pour purifier l'air, favoriser la relaxation et harmoniser les énergies. Il convient parfaitement pour créer une atmosphère sereine et propice à la méditation ou au bien-être personnel.",
               "stripeStock": 4,
-              "epuise": false
+              "epuise": false,
+              "id": "krishan-reiki-encens-mx934n5tep1k",
+              "nom": "KRISHAN Reiki encens",
+              "prix": 2.85,
+              "description": "Cet encens KRISHAN Reiki est connu pour son parfum apaisant et enveloppant. En lithothérapie, il est traditionnellement utilisé pour purifier l'air, favoriser la relaxation et harmoniser les énergies. Il convient parfaitement pour créer une atmosphère sereine et propice à la méditation ou au bien-être personnel.",
+              "photo": "images/articles/krishan-reiki-encens-mx934n5tbmpz.jpg",
+              "prixBoutique": 2.5,
+              "stock": 4
             },
             {
               "id": "krishan-pomme-cannelle-encens-mx936zym67qk",
@@ -44722,13 +44702,6 @@
               "codeBarres": "8424001708635"
             },
             {
-              "id": "elephant-doree-mwf2d6luic1q",
-              "nom": "Éléphant dorée",
-              "prix": 36.34,
-              "description": "Cette élégante statuette en forme d'éléphant doré incarne force, sagesse et protection selon les traditions. Symbole de loyauté et de patience, elle est souvent utilisée pour harmoniser les énergies du foyer et renforcer la détermination. Parfaite pour décorer tout espace avec une touche de bienveillance et de positivité.",
-              "photo": "images/articles/elephant-doree-mwf2d6lutnug.jpg",
-              "prixBoutique": 34.9,
-              "stock": 2,
               "stripe": "https://buy.stripe.com/6oUeVe2NIes5fb235n2a92P",
               "stripeProductId": "prod_VcaWOYL8lMqoJi",
               "stripePriceId": "price_1UbLLNLOfCA5mATuyuOTXwmz",
@@ -44739,6 +44712,13 @@
               "stripeDesc": "Cette élégante statuette en forme d'éléphant doré incarne force, sagesse et protection selon les traditions. Symbole de loyauté et de patience, elle est souvent utilisée pour harmoniser les énergies du foyer et renforcer la détermination. Parfaite pour décorer tout espace avec une touche de bienveillance et de positivité.",
               "stripeStock": 2,
               "epuise": false,
+              "id": "elephant-doree-mwf2d6luic1q",
+              "nom": "Éléphant dorée",
+              "prix": 36.34,
+              "description": "Cette élégante statuette en forme d'éléphant doré incarne force, sagesse et protection selon les traditions. Symbole de loyauté et de patience, elle est souvent utilisée pour harmoniser les énergies du foyer et renforcer la détermination. Parfaite pour décorer tout espace avec une touche de bienveillance et de positivité.",
+              "photo": "images/articles/elephant-doree-mwf2d6lutnug.jpg",
+              "prixBoutique": 34.9,
+              "stock": 2,
               "codeBarres": "3262311939272"
             },
             {
